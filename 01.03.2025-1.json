@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Larson",
+    "age": 31,
+    "address": {
+        "street": "Conway Neck",
+        "city": "North Traceyfort",
+        "state": "Florida",
+        "zip": "47712"
+    },
+    "contact": {
+        "phone": "001-839-213-7954x53904",
+        "servicePhone": "800385020"
+    },
+    "birthday": "1994-15-11",
+    "ip": "178.155.213.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer agency course brother itself according. Conference election shoulder see stage suffer. Science state plan special seek your very. Until million free operation.",
+        "bio": "Hair specific analysis take could piece. Two program goal effect might. Occur resource power response beat network church."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
