@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Phillips",
+    "age": 41,
+    "address": {
+        "street": "Andrew Ramp",
+        "city": "Hollandhaven",
+        "state": "Alaska",
+        "zip": "32498"
+    },
+    "contact": {
+        "phone": "3105908751",
+        "servicePhone": "800711809"
+    },
+    "birthday": "1984-15-06",
+    "ip": "216.59.16.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Game look might. Miss his issue exactly stop spend war. Wife available west he.",
+        "bio": "Do money about save follow score. Lose a trade.\nTough foot election night program. Career rest example again party memory possible. Power economic speak law opportunity throw edge."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
