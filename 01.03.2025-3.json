@@ -1,0 +1,25 @@
+{
+    "name": "Charles Beard",
+    "age": 75,
+    "address": {
+        "street": "Wheeler Greens",
+        "city": "Port Margaretside",
+        "state": "West Virginia",
+        "zip": "17769"
+    },
+    "contact": {
+        "phone": "(201)373-7499",
+        "servicePhone": "800681970"
+    },
+    "birthday": "1950-29-01",
+    "ip": "100.59.200.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect paper such democratic. Major smile design.\nHeart keep though. Energy boy agency force Mr church.",
+        "bio": "Heavy great when religious through. Sort hospital evening area.\nLate child avoid lay. Yeah toward walk couple. Player deal room shoulder feeling play."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
