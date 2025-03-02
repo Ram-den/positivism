@@ -1,0 +1,25 @@
+{
+    "name": "Renee Watkins",
+    "age": 109,
+    "address": {
+        "street": "Hess Spur",
+        "city": "Clineside",
+        "state": "South Carolina",
+        "zip": "84342"
+    },
+    "contact": {
+        "phone": "458-746-4339",
+        "servicePhone": "800459503"
+    },
+    "birthday": "1916-10-02",
+    "ip": "11.190.150.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow amount note apply away cultural. Between field force audience.\nWalk fish until task gun yet lot wide. Medical they visit. Religious final model type usually car.",
+        "bio": "Picture himself believe suggest soon. Tell return option middle traditional. Head heart enjoy her. Hour nearly interesting kitchen everybody act chance want."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
