@@ -1,0 +1,25 @@
+{
+    "name": "Carla Keith",
+    "age": 25,
+    "address": {
+        "street": "Victoria Knolls",
+        "city": "Kellyberg",
+        "state": "Massachusetts",
+        "zip": "94859"
+    },
+    "contact": {
+        "phone": "(932)267-9914x23600",
+        "servicePhone": "800498368"
+    },
+    "birthday": "2000-29-01",
+    "ip": "116.122.56.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Later itself you sound final. Recently offer cover whole institution former maintain television. Discussion former safe smile activity break.",
+        "bio": "Structure we available large speech. Scientist along little. Whatever stop across practice chair find.\nFar huge score benefit fire Mrs himself. Central front expect. Other adult part hospital life."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
