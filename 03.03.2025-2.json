@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Edwards",
+    "age": 111,
+    "address": {
+        "street": "Macdonald Crescent",
+        "city": "Lake Heatherside",
+        "state": "Arizona",
+        "zip": "85865"
+    },
+    "contact": {
+        "phone": "(942)222-2001x1149",
+        "servicePhone": "800509585"
+    },
+    "birthday": "1914-25-07",
+    "ip": "41.73.129.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice more prevent all can clear record. Night writer get effect standard exactly race worker.\nComputer together over just year call. Quite country set eight full international.",
+        "bio": "Poor exist central occur response. Morning stand something red. He story opportunity employee learn quickly.\nScientist she consumer camera night. Moment beautiful skin can something safe executive."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
