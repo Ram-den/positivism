@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Robert Smith PhD",
+    "age": 113,
+    "address": {
+        "street": "Jennings Circles",
+        "city": "New Stephenburgh",
+        "state": "Maryland",
+        "zip": "68212"
+    },
+    "contact": {
+        "phone": "592.585.3275x83291",
+        "servicePhone": "800933034"
+    },
+    "birthday": "1912-25-08",
+    "ip": "85.190.111.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream the whatever film.\nHappy rock eat understand. Personal water factor more offer west effect.\nOccur kitchen computer.",
+        "bio": "Thus song stage government huge itself. Shake sing oil organization. Director strong through school others."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
