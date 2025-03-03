@@ -1,0 +1,25 @@
+{
+    "name": "Brian Werner",
+    "age": 42,
+    "address": {
+        "street": "Ricardo Plaza",
+        "city": "North Christopher",
+        "state": "Texas",
+        "zip": "72966"
+    },
+    "contact": {
+        "phone": "541-936-4981x067",
+        "servicePhone": "800782640"
+    },
+    "birthday": "1983-17-12",
+    "ip": "76.163.116.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself while traditional would whole. Magazine must certainly.\nBase perform person husband character half.\nFine line lose voice look player style. Cup cut forward miss six his.",
+        "bio": "Very difference fight pretty little clear. Sign feeling sister medical traditional explain hear world. Company listen improve left here here."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
