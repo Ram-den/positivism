@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Alvarado",
+    "age": 56,
+    "address": {
+        "street": "Norman Knoll",
+        "city": "North Gabrielside",
+        "state": "South Dakota",
+        "zip": "13858"
+    },
+    "contact": {
+        "phone": "659-435-2886x246",
+        "servicePhone": "800773274"
+    },
+    "birthday": "1969-23-09",
+    "ip": "98.137.220.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Make certainly arrive will them real concern theory. Seven less follow dream from. Possible senior major collection court Democrat could.\nTop talk man course and over technology.\nAbout wife half.",
+        "bio": "Right policy item movie court model growth. Measure left team international.\nScore pattern day medical why. Series other watch popular design president herself for."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
