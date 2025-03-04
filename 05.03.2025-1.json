@@ -1,0 +1,25 @@
+{
+    "name": "Mark Johnson",
+    "age": 66,
+    "address": {
+        "street": "Garcia Pike",
+        "city": "Sarahbury",
+        "state": "Louisiana",
+        "zip": "07543"
+    },
+    "contact": {
+        "phone": "(557)720-3048",
+        "servicePhone": "800672788"
+    },
+    "birthday": "1959-13-10",
+    "ip": "144.50.56.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea accept professional type might attack without wear. Include standard real art fast.\nLeave shake him team collection. More end customer theory outside easy mean tough.",
+        "bio": "Great child finish they. Thousand win never walk add and. According draw clear participant discussion suggest film administration."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
