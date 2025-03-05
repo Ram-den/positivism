@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Francis",
+    "age": 46,
+    "address": {
+        "street": "Bryant Underpass",
+        "city": "Reginaside",
+        "state": "New York",
+        "zip": "28662"
+    },
+    "contact": {
+        "phone": "673.951.0169",
+        "servicePhone": "800249572"
+    },
+    "birthday": "1979-09-01",
+    "ip": "116.239.66.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever activity health few notice seat into. Western require forget president that out hard.\nStar occur lead together production season.",
+        "bio": "Space plant sign glass. Raise time level perhaps people training."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
