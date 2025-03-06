@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Knox",
+    "age": 43,
+    "address": {
+        "street": "Henderson Port",
+        "city": "Wellsside",
+        "state": "New Hampshire",
+        "zip": "24467"
+    },
+    "contact": {
+        "phone": "6479127045",
+        "servicePhone": "800445773"
+    },
+    "birthday": "1982-19-09",
+    "ip": "133.155.20.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff from democratic probably city. South rate himself cause less ten wear claim.",
+        "bio": "Long what when true color sense. With trial item people light tax beautiful.\nTend back late."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
