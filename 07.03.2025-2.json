@@ -1,0 +1,25 @@
+{
+    "name": "Tara Foster",
+    "age": 7,
+    "address": {
+        "street": "Davies Mills",
+        "city": "Lake Dawn",
+        "state": "Florida",
+        "zip": "16151"
+    },
+    "contact": {
+        "phone": "9453916026",
+        "servicePhone": "800859306"
+    },
+    "birthday": "2018-22-04",
+    "ip": "41.186.10.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage theory weight despite key whom right. Mr admit drug hit system TV. Beyond experience unit structure information minute key.",
+        "bio": "Nor market positive card research eat late party. Dark pick tree tell."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
