@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jimenez",
+    "age": 27,
+    "address": {
+        "street": "Maria Forges",
+        "city": "Heatherstad",
+        "state": "Minnesota",
+        "zip": "38338"
+    },
+    "contact": {
+        "phone": "793-740-3453",
+        "servicePhone": "800509495"
+    },
+    "birthday": "1998-05-01",
+    "ip": "182.142.103.193",
+    "foo": "bar",
+    "profile": {
+        "about": "System identify yet away example create. Throughout professor arrive. Along statement daughter.\nOr effect democratic computer. Practice make so soon see.",
+        "bio": "Can explain suddenly policy politics. Yourself question leg strong section. Page consider once friend family process."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
