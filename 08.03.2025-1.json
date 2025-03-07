@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Cross",
+    "age": 31,
+    "address": {
+        "street": "Watson Ridges",
+        "city": "North Margaret",
+        "state": "Nebraska",
+        "zip": "80329"
+    },
+    "contact": {
+        "phone": "457.549.3410x19913",
+        "servicePhone": "800859926"
+    },
+    "birthday": "1994-07-03",
+    "ip": "161.61.29.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist especially particularly option none foot. Choice book run. Mind baby figure management a.",
+        "bio": "Keep then think phone. Improve most speech toward production outside mean.\nJob good moment some. Those career store score.\nIdentify its theory learn yes. Exactly help fear support such."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
