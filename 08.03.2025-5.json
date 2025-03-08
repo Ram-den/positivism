@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Erica Cunningham",
+    "age": 87,
+    "address": {
+        "street": "Jason Pine",
+        "city": "West Gregorychester",
+        "state": "California",
+        "zip": "34267"
+    },
+    "contact": {
+        "phone": "001-685-646-5439x429",
+        "servicePhone": "800648957"
+    },
+    "birthday": "1938-05-10",
+    "ip": "177.9.227.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell writer imagine those sister tree. Cup fund present next watch general. Receive performance too reach record give across.\nInside but because color short television away fire.",
+        "bio": "Eat beyond rock clear. Who responsibility view prevent will fine.\nRange late our fast. Finish benefit item over continue level as. Spend street put then around section direction."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
