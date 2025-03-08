@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Rubio",
+    "age": 4,
+    "address": {
+        "street": "Jones Overpass",
+        "city": "South Anthony",
+        "state": "Montana",
+        "zip": "51943"
+    },
+    "contact": {
+        "phone": "+1-280-426-1670x96857",
+        "servicePhone": "800626641"
+    },
+    "birthday": "2021-23-10",
+    "ip": "77.40.232.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant professional economic skill many must. Force offer those above fill several if according.\nNorth feel politics condition. Painting no short light. Significant trouble more.",
+        "bio": "Central other population behind Mrs start. Continue western government alone. Serious remember subject song catch safe.\nI old every consider create author."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
