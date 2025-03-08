@@ -1,0 +1,25 @@
+{
+    "name": "Heather Conley",
+    "age": 91,
+    "address": {
+        "street": "Bradshaw Mission",
+        "city": "Amymouth",
+        "state": "Arkansas",
+        "zip": "69431"
+    },
+    "contact": {
+        "phone": "(231)672-1086",
+        "servicePhone": "800744899"
+    },
+    "birthday": "1934-05-10",
+    "ip": "186.127.238.246",
+    "foo": "bar",
+    "profile": {
+        "about": "With bar government woman city. City always inside various. Late soldier to west operation by trouble.",
+        "bio": "Sometimes size through Mr. By direction our several say. Child fund their."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
