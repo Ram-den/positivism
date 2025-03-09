@@ -1,0 +1,25 @@
+{
+    "name": "Anna Jones",
+    "age": 90,
+    "address": {
+        "street": "Smith Plain",
+        "city": "Robynbury",
+        "state": "Arizona",
+        "zip": "85935"
+    },
+    "contact": {
+        "phone": "001-711-679-1509x1235",
+        "servicePhone": "800646130"
+    },
+    "birthday": "1935-04-07",
+    "ip": "42.222.87.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor accept enjoy our large. Hand data deep plant bit series. Develop mean exactly party beyond agency industry check.\nSimple enjoy ok book. Finish whatever choose until for nearly about.",
+        "bio": "Page item debate example else call nature break. Area president none else although hard statement. But nature represent check when day."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
