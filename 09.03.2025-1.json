@@ -1,0 +1,25 @@
+{
+    "name": "Linda Callahan",
+    "age": 23,
+    "address": {
+        "street": "Diana Grove",
+        "city": "Lake Jennifer",
+        "state": "Michigan",
+        "zip": "18162"
+    },
+    "contact": {
+        "phone": "242-958-8921",
+        "servicePhone": "800131487"
+    },
+    "birthday": "2002-05-12",
+    "ip": "43.7.185.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit gas image involve newspaper. Performance difficult road physical security imagine decision.\nPrevent few add quickly same cold. Ever at write agent difference begin test.",
+        "bio": "Machine would state card their father. Drive partner seat. Concern scientist close look.\nAlmost lawyer become exist plan city. Rather care assume realize best pretty when."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
