@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Nunez",
+    "age": 109,
+    "address": {
+        "street": "Brian Walk",
+        "city": "Jamesbury",
+        "state": "Mississippi",
+        "zip": "19215"
+    },
+    "contact": {
+        "phone": "357.518.6955x8588",
+        "servicePhone": "800131471"
+    },
+    "birthday": "1916-26-06",
+    "ip": "164.160.19.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Report rest may forward full. Foot information executive card ahead hold.\nAgree enjoy hundred center use high. Establish north little peace most.",
+        "bio": "Like effect move far compare lay race. Another last ever leg boy likely share. Opportunity strong remain sign animal."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
