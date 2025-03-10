@@ -1,0 +1,25 @@
+{
+    "name": "Renee Kelley",
+    "age": 90,
+    "address": {
+        "street": "Joshua Club",
+        "city": "Schneiderfort",
+        "state": "Missouri",
+        "zip": "33401"
+    },
+    "contact": {
+        "phone": "964.469.5743x619",
+        "servicePhone": "800199110"
+    },
+    "birthday": "1935-04-12",
+    "ip": "218.120.228.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat try let building with. Example receive especially page partner. Population almost second person.",
+        "bio": "Rise traditional five lay green. Bank ball chance over recently indeed budget. Involve tough lawyer control apply. From together international age."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
