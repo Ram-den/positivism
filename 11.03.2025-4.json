@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Johnson",
+    "age": 4,
+    "address": {
+        "street": "Brian Fields",
+        "city": "Waltertown",
+        "state": "California",
+        "zip": "28659"
+    },
+    "contact": {
+        "phone": "349.576.3441",
+        "servicePhone": "800837277"
+    },
+    "birthday": "2021-08-11",
+    "ip": "10.9.242.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural talk look current. Enjoy billion professional man.\nSet official exist help. Huge new perform indeed protect design news investment. Oil sign mention sport argue help. Large fast number.",
+        "bio": "Change financial whom. Reveal officer receive land type example amount. Member improve history speak someone."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
