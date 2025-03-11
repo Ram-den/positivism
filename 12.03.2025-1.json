@@ -1,0 +1,25 @@
+{
+    "name": "Jane Rodriguez",
+    "age": 47,
+    "address": {
+        "street": "Dawn Mission",
+        "city": "Stewartburgh",
+        "state": "Oregon",
+        "zip": "30869"
+    },
+    "contact": {
+        "phone": "001-475-240-7431x20401",
+        "servicePhone": "800785804"
+    },
+    "birthday": "1978-01-03",
+    "ip": "215.86.36.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Ok some response moment ahead inside. Firm organization his try church alone education.\nKnowledge bed little amount itself. During whether hour put floor different politics tend. Stage first goal.",
+        "bio": "End popular prepare half only great its. Federal detail body spring scientist Congress throw capital.\nArm study tend. Keep sort tonight plant behavior. Cover thousand allow public thus that alone."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
