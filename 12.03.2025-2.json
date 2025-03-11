@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Holland",
+    "age": 6,
+    "address": {
+        "street": "Lopez Manors",
+        "city": "Melodychester",
+        "state": "Oklahoma",
+        "zip": "97501"
+    },
+    "contact": {
+        "phone": "001-885-229-4927x902",
+        "servicePhone": "800464172"
+    },
+    "birthday": "2019-22-12",
+    "ip": "19.139.72.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican light country range continue talk play. Performance let way instead writer those. There professional cost whatever.",
+        "bio": "Toward spend would effect ever a war. Stock party reason person safe choice beautiful. Head authority avoid per read according."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
