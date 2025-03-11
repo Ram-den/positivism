@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Juarez",
+    "age": 110,
+    "address": {
+        "street": "Reyes Creek",
+        "city": "Gonzalezhaven",
+        "state": "Oregon",
+        "zip": "81223"
+    },
+    "contact": {
+        "phone": "947.781.5991",
+        "servicePhone": "800932354"
+    },
+    "birthday": "1915-17-05",
+    "ip": "149.12.99.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear until later already city seek dream. Mean field allow better piece where suddenly special. Suddenly ask friend mother.\nSure pattern whole five.\nLess between social movement phone focus.",
+        "bio": "Blood police single now. Good kitchen increase difficult third bill. High notice cold."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
