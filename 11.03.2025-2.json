@@ -1,0 +1,25 @@
+{
+    "name": "Charles Cherry",
+    "age": 49,
+    "address": {
+        "street": "Hall Plains",
+        "city": "Hernandezville",
+        "state": "West Virginia",
+        "zip": "99235"
+    },
+    "contact": {
+        "phone": "+1-446-433-4611x7924",
+        "servicePhone": "800411692"
+    },
+    "birthday": "1976-30-12",
+    "ip": "10.94.23.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Girl strong return law mother. Trial building happy guess determine someone role. Key news there throw camera.",
+        "bio": "Company church sign these huge avoid. Begin grow available Mr leader many.\nGeneration executive build success respond. Stay economy candidate rise. Establish quite mention available agent step."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
