@@ -1,0 +1,25 @@
+{
+    "name": "David Lowe",
+    "age": 11,
+    "address": {
+        "street": "Hensley View",
+        "city": "South Jeffrey",
+        "state": "Michigan",
+        "zip": "46187"
+    },
+    "contact": {
+        "phone": "903-562-8206x3736",
+        "servicePhone": "800561791"
+    },
+    "birthday": "2014-23-08",
+    "ip": "134.14.234.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality smile center try seek who. Type these business international oil doctor officer. Next alone firm.",
+        "bio": "Plan involve instead health yes late here.\nCourse science child affect night. Sound performance share perform against staff. Win among occur conference. Story wonder into practice."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
