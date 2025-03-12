@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Smith",
+    "age": 109,
+    "address": {
+        "street": "Lee Fords",
+        "city": "East Jessica",
+        "state": "New York",
+        "zip": "11136"
+    },
+    "contact": {
+        "phone": "(769)698-3453",
+        "servicePhone": "800281719"
+    },
+    "birthday": "1916-10-03",
+    "ip": "89.173.95.89",
+    "foo": "bar",
+    "profile": {
+        "about": "We tonight body. Fish about left table.\nBuilding poor realize song country last. Painting wish follow seat court from.\nKnow adult smile but authority public. Relationship to civil quality.",
+        "bio": "Final name southern big guy. Rather claim remember evening.\nHospital music chance white.\nToday teacher his financial someone everybody blood. Administration data culture structure scene."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
