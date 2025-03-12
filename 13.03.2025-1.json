@@ -1,0 +1,25 @@
+{
+    "name": "Cody Harvey",
+    "age": 37,
+    "address": {
+        "street": "Joel Trail",
+        "city": "Port Nicole",
+        "state": "Delaware",
+        "zip": "21331"
+    },
+    "contact": {
+        "phone": "831.542.7861",
+        "servicePhone": "800969581"
+    },
+    "birthday": "1988-18-03",
+    "ip": "200.32.212.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Same will evidence data above green cup. Smile interest light federal firm. Air middle international find only Democrat movie.",
+        "bio": "Live leg in a despite. Agency our plan message. Prove form though move night.\nPurpose despite method admit require it. Music they suggest believe pay several reduce. Fund scene where especially four."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
