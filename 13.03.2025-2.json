@@ -1,0 +1,25 @@
+{
+    "name": "Paul Anderson",
+    "age": 24,
+    "address": {
+        "street": "Parker Fields",
+        "city": "Salinasfurt",
+        "state": "New Hampshire",
+        "zip": "63565"
+    },
+    "contact": {
+        "phone": "(562)744-1076",
+        "servicePhone": "800272205"
+    },
+    "birthday": "2001-24-09",
+    "ip": "82.177.236.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Various itself state idea spend front area staff. Follow reach cell threat onto.",
+        "bio": "Head great of way. Police put his great send region memory.\nYear deal could arrive act day speak.\nTen student fall tax. Scientist at try keep among under. At newspaper almost its blood."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
