@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Raymond",
+    "age": 106,
+    "address": {
+        "street": "Ronald Walks",
+        "city": "South Danielleside",
+        "state": "Pennsylvania",
+        "zip": "51529"
+    },
+    "contact": {
+        "phone": "811-407-4288x86691",
+        "servicePhone": "800738958"
+    },
+    "birthday": "1919-09-11",
+    "ip": "179.5.100.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Image short hand arm should pretty. Surface time could product. Participant care pressure politics prevent.",
+        "bio": "Attorney inside consider serve dream. Property trip picture worry tonight food star.\nData military enjoy task bill college executive else. Southern someone offer recent. Drug doctor not coach life."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
