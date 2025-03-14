@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Roach",
+    "age": 33,
+    "address": {
+        "street": "Robinson Mews",
+        "city": "East Angela",
+        "state": "New Hampshire",
+        "zip": "07157"
+    },
+    "contact": {
+        "phone": "+1-889-366-6046x126",
+        "servicePhone": "800712481"
+    },
+    "birthday": "1992-14-10",
+    "ip": "173.83.33.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule spring likely hot open add cultural. Consumer often same gas your herself.\nAvoid situation if as. Make visit him actually name sense. Because church manage admit forget task summer.",
+        "bio": "Reveal garden stuff character. Society create too someone season ago.\nOff best available information reason. War surface develop he among management."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
