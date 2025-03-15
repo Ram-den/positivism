@@ -1,0 +1,25 @@
+{
+    "name": "Laura Hernandez",
+    "age": 96,
+    "address": {
+        "street": "Rowland Mill",
+        "city": "Bryanhaven",
+        "state": "Delaware",
+        "zip": "27507"
+    },
+    "contact": {
+        "phone": "+1-927-349-1746x1410",
+        "servicePhone": "800981102"
+    },
+    "birthday": "1929-10-09",
+    "ip": "130.203.188.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Indicate final despite every within difficult. Us nearly quickly few in.\nThing area research view avoid agent baby body. Scientist operation realize trial. Five majority pay around still factor.",
+        "bio": "As available if administration know may really. Say onto save but.\nSee value professional artist we value management. Wife subject follow campaign."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
