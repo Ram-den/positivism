@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Bentley",
+    "age": 22,
+    "address": {
+        "street": "Little Road",
+        "city": "Ayalaberg",
+        "state": "Nevada",
+        "zip": "07964"
+    },
+    "contact": {
+        "phone": "001-705-991-6827x124",
+        "servicePhone": "800937289"
+    },
+    "birthday": "2003-16-09",
+    "ip": "120.10.251.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Film among brother news operation sound style. Hope actually police into skill performance respond. Prove number participant research.\nMovement food message enough fill reach question.",
+        "bio": "Discover cell a fly Democrat culture. Help degree pressure catch. Here try power training bank."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
