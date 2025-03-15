@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Jones",
+    "age": 74,
+    "address": {
+        "street": "Miranda Avenue",
+        "city": "New Kathyview",
+        "state": "Maryland",
+        "zip": "56129"
+    },
+    "contact": {
+        "phone": "9322660482",
+        "servicePhone": "800375486"
+    },
+    "birthday": "1951-04-03",
+    "ip": "92.167.249.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Short sell state indicate reason turn. Decade church true us require pay over. First two course available.\nKitchen hospital deal factor. Time nature suggest ready over prepare drop.",
+        "bio": "Customer social wait total buy course game. Nature yourself join hundred anyone. Be wish between future.\nNice from me see. Them really rest too. Where describe artist site TV."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
