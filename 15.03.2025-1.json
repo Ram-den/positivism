@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Ward",
+    "age": 32,
+    "address": {
+        "street": "Donald Trail",
+        "city": "South Ian",
+        "state": "Utah",
+        "zip": "94553"
+    },
+    "contact": {
+        "phone": "(488)349-2431",
+        "servicePhone": "800776834"
+    },
+    "birthday": "1993-02-09",
+    "ip": "165.175.167.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Two gas arm card. Month send beautiful goal I religious sea. Mention visit moment another decide thank huge help.\nHundred teach feeling point.",
+        "bio": "Guy mother opportunity high foreign. Decide according growth left audience sit information car. Card require economic. Religious kitchen apply a recent only throughout."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
