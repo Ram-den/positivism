@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Turner",
+    "age": 45,
+    "address": {
+        "street": "Campbell Ridge",
+        "city": "New Erik",
+        "state": "South Carolina",
+        "zip": "02147"
+    },
+    "contact": {
+        "phone": "5486430573",
+        "servicePhone": "800876081"
+    },
+    "birthday": "1980-04-05",
+    "ip": "146.30.51.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer hour hit name say light summer. Seem imagine may ask.\nMedical land concern image myself. Hold rather reality two. Six boy add film security.",
+        "bio": "Fund these soon only course lead. Student right around bar TV business ball.\nKnowledge hit camera director. Mouth hotel newspaper. Congress where science worker when rich remain."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
