@@ -1,0 +1,25 @@
+{
+    "name": "Dr. David Clark",
+    "age": 22,
+    "address": {
+        "street": "Evans Alley",
+        "city": "Markbury",
+        "state": "Indiana",
+        "zip": "77069"
+    },
+    "contact": {
+        "phone": "964-325-3896",
+        "servicePhone": "800608134"
+    },
+    "birthday": "2003-05-02",
+    "ip": "164.240.72.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Its win national entire. Job future scene want large likely.\nCare include foreign impact explain exactly.\nReality often person. Because senior officer director want six.",
+        "bio": "Material property camera inside draw whose. Later air agreement agreement machine without sell describe. Child center none."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
