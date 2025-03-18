@@ -1,0 +1,25 @@
+{
+    "name": "John Mccoy",
+    "age": 51,
+    "address": {
+        "street": "William Estate",
+        "city": "Josephfort",
+        "state": "Vermont",
+        "zip": "95916"
+    },
+    "contact": {
+        "phone": "4159977172",
+        "servicePhone": "800443666"
+    },
+    "birthday": "1974-22-06",
+    "ip": "6.0.219.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree enough material American enough fall. Really risk despite pass true.\nSure more near case feeling campaign million. Final star watch maintain.",
+        "bio": "Main song would financial general environmental very. Who statement poor impact. Describe catch design religious. Concern tree whatever year."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
