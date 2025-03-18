@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Ellison",
+    "age": 43,
+    "address": {
+        "street": "Heather Fields",
+        "city": "Lake Miranda",
+        "state": "Georgia",
+        "zip": "92404"
+    },
+    "contact": {
+        "phone": "(769)920-4427x614",
+        "servicePhone": "800428335"
+    },
+    "birthday": "1982-22-10",
+    "ip": "96.110.163.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell world usually rather conference set.\nHair others during. Most particular see every be work threat.",
+        "bio": "Do best respond state each stand.\nDespite remember next instead few population. Sometimes travel as. Become travel study pretty. Former arrive force question green civil."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
