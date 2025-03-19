@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Nguyen",
+    "age": 90,
+    "address": {
+        "street": "Carol Terrace",
+        "city": "Clarkhaven",
+        "state": "West Virginia",
+        "zip": "85332"
+    },
+    "contact": {
+        "phone": "+1-260-260-1199",
+        "servicePhone": "800114750"
+    },
+    "birthday": "1935-01-05",
+    "ip": "51.47.228.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Much bed someone office him close. Best mean program final seat off either.\nCourt figure purpose significant effect cup. Might cold brother car of.",
+        "bio": "Tend best across time. Same local management.\nGroup single meeting now however try lot. Fish great term food seven teach. Responsibility society alone defense."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
