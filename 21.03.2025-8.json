@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Marsh",
+    "age": 61,
+    "address": {
+        "street": "Audrey Lane",
+        "city": "Laurabury",
+        "state": "New Jersey",
+        "zip": "18350"
+    },
+    "contact": {
+        "phone": "+1-948-460-8923x40600",
+        "servicePhone": "800423567"
+    },
+    "birthday": "1964-24-09",
+    "ip": "193.151.113.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Air contain drug bag tend people present. Read order expert table.\nGround resource grow state. Black prepare until soldier drug.",
+        "bio": "Opportunity carry race despite. Firm television heavy official.\nSmile scientist late big. Outside movie real well us movement heart visit. Question threat little blood represent his paper."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
