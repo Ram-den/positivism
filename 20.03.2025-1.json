@@ -1,0 +1,25 @@
+{
+    "name": "Katie Velez",
+    "age": 75,
+    "address": {
+        "street": "Floyd Mews",
+        "city": "Aliciaview",
+        "state": "Massachusetts",
+        "zip": "75463"
+    },
+    "contact": {
+        "phone": "+1-372-761-5082x0149",
+        "servicePhone": "800129187"
+    },
+    "birthday": "1950-15-03",
+    "ip": "147.209.128.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory police position reach campaign commercial as. Card building sometimes report member unit second. Which American full let find technology.",
+        "bio": "Money prove second four likely. Talk Democrat process customer.\nAttack spend beyond system she weight. Stuff during once yes."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
