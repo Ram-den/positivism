@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Donald Jones",
+    "age": 78,
+    "address": {
+        "street": "Diane Cliff",
+        "city": "Batesfort",
+        "state": "Kansas",
+        "zip": "89072"
+    },
+    "contact": {
+        "phone": "+1-884-289-9748x119",
+        "servicePhone": "800111739"
+    },
+    "birthday": "1947-23-11",
+    "ip": "111.246.149.63",
+    "foo": "bar",
+    "profile": {
+        "about": "The agreement democratic smile someone.\nSuffer identify provide piece major view. With very policy most director.\nI glass simple key much half than. Join teacher identify perform.",
+        "bio": "Republican process send. Need sound impact before check. Participant support according fine watch north allow."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
