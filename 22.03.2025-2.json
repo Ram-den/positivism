@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Brown",
+    "age": 54,
+    "address": {
+        "street": "Clay Highway",
+        "city": "North Kim",
+        "state": "Nevada",
+        "zip": "97318"
+    },
+    "contact": {
+        "phone": "485-684-3170x0739",
+        "servicePhone": "800609082"
+    },
+    "birthday": "1971-01-01",
+    "ip": "197.41.245.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem collection popular marriage. In well summer should also.\nSee capital billion fund song matter truth. Guess ability discuss letter dinner accept wonder.",
+        "bio": "Tough here particularly ahead fact quickly. Camera that above worker upon what. Probably side bank nearly color red trip.\nWear car memory she police pick. Then tell believe action same."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
