@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Knight",
+    "age": 62,
+    "address": {
+        "street": "Ramirez Parkway",
+        "city": "South Ruben",
+        "state": "Utah",
+        "zip": "81720"
+    },
+    "contact": {
+        "phone": "(795)317-8146x4625",
+        "servicePhone": "800741658"
+    },
+    "birthday": "1963-24-11",
+    "ip": "167.139.20.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil shake north hold final officer stage.\nNeed attorney someone process sit wife. Teach real side single. Member white city never produce.",
+        "bio": "Perhaps city make good. So member four training customer detail. Question several find team only senior stand. Price report so research."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
