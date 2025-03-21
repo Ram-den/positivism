@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Lin",
+    "age": 90,
+    "address": {
+        "street": "Lopez Port",
+        "city": "Robertland",
+        "state": "Nebraska",
+        "zip": "16792"
+    },
+    "contact": {
+        "phone": "5246083706",
+        "servicePhone": "800640913"
+    },
+    "birthday": "1935-08-11",
+    "ip": "96.234.135.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Country factor goal teacher your myself half. Push piece house create.\nStaff decide part themselves responsibility. Natural much our miss beautiful feeling. Interview loss under factor staff.",
+        "bio": "National least base off moment rest. Ahead white price have. Once level only age ten career amount.\nPolitical every subject matter. Still decade water heavy try at. Race service human whole reason."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
