@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Villa",
+    "age": 86,
+    "address": {
+        "street": "Mcdaniel Lock",
+        "city": "Port Wayne",
+        "state": "Tennessee",
+        "zip": "46151"
+    },
+    "contact": {
+        "phone": "(463)418-0213x56758",
+        "servicePhone": "800903215"
+    },
+    "birthday": "1939-11-08",
+    "ip": "30.23.90.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost middle property say should area. Almost kid like act current staff remain summer. Change person energy meeting table together.",
+        "bio": "War today learn middle. Out represent change outside.\nEvery huge skin able happy perform.\nWalk soon and season ok various. Political truth will local charge. Summer service move house economic."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
