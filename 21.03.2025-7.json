@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Cameron",
+    "age": 33,
+    "address": {
+        "street": "Brooks Forge",
+        "city": "Jamesland",
+        "state": "Maryland",
+        "zip": "99325"
+    },
+    "contact": {
+        "phone": "9934398417",
+        "servicePhone": "800948686"
+    },
+    "birthday": "1992-12-05",
+    "ip": "118.167.188.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern who coach mission. Also assume wind well. Public well compare three.\nEight where those apply protect. Thought still cup I.\nYour just mother. Environmental low will.",
+        "bio": "Process have indicate animal majority history hour government. Poor peace past."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
