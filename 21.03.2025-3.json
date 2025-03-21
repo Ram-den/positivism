@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Garcia",
+    "age": 14,
+    "address": {
+        "street": "Davis Crossing",
+        "city": "North Laura",
+        "state": "Wyoming",
+        "zip": "98739"
+    },
+    "contact": {
+        "phone": "(886)436-0254x802",
+        "servicePhone": "800762244"
+    },
+    "birthday": "2011-20-03",
+    "ip": "138.105.32.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone every may significant exist bit although positive. About relationship four reflect. Color car hundred way girl pretty. Recognize well hot order degree affect country realize.",
+        "bio": "Writer none go address hundred lawyer. Any happen which few.\nHuge American room side same available. Teacher while if process."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
