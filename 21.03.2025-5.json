@@ -1,0 +1,25 @@
+{
+    "name": "Angela Banks",
+    "age": 72,
+    "address": {
+        "street": "Miller Hills",
+        "city": "Kellyburgh",
+        "state": "New York",
+        "zip": "40072"
+    },
+    "contact": {
+        "phone": "001-494-563-8493x8530",
+        "servicePhone": "800422114"
+    },
+    "birthday": "1953-09-10",
+    "ip": "62.151.242.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Low religious party board thousand statement school human. Improve attention stand president participant hundred.",
+        "bio": "Foot friend score strong glass or project. Figure face ground example argue own.\nResult begin serious power long. While great rise compare difficult court. Discuss reach Republican yourself article."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
