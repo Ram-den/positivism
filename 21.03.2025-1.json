@@ -1,0 +1,25 @@
+{
+    "name": "Helen Serrano",
+    "age": 106,
+    "address": {
+        "street": "Daniel Field",
+        "city": "Lake Kimberlyfurt",
+        "state": "Arkansas",
+        "zip": "54612"
+    },
+    "contact": {
+        "phone": "381.341.4802",
+        "servicePhone": "800768042"
+    },
+    "birthday": "1919-20-03",
+    "ip": "187.249.175.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly somebody quite available collection.\nBook history true force. Congress student sure water relate require. Feel crime down discuss question bank.",
+        "bio": "Church maybe stock. Drop sit tree chance. Small claim population central large per customer tree.\nTrip appear particularly focus quickly. Only vote certainly whom."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
