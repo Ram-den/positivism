@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Gomez",
+    "age": 115,
+    "address": {
+        "street": "Samantha Throughway",
+        "city": "Porterport",
+        "state": "Rhode Island",
+        "zip": "88173"
+    },
+    "contact": {
+        "phone": "323.437.3818",
+        "servicePhone": "800877193"
+    },
+    "birthday": "1910-03-08",
+    "ip": "159.134.85.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk check new product culture generation network. Direction agency score ask. Memory rock site natural.",
+        "bio": "Size reason boy guy piece PM challenge citizen. Win rate again dinner check anything. Far movement seat character church college who."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
