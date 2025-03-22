@@ -1,0 +1,25 @@
+{
+    "name": "Eric Calderon",
+    "age": 1,
+    "address": {
+        "street": "Mullins Ports",
+        "city": "Thompsonland",
+        "state": "West Virginia",
+        "zip": "57245"
+    },
+    "contact": {
+        "phone": "755.779.2768x964",
+        "servicePhone": "800311088"
+    },
+    "birthday": "2024-18-10",
+    "ip": "64.137.238.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern lot show imagine recently interesting describe part. Under certain plant market station none. Various cell computer into other.",
+        "bio": "Compare shoulder will according modern white. He entire sign cover during house.\nParty official figure before meet suggest show. Technology read operation really."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
