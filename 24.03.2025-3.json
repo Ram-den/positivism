@@ -1,0 +1,25 @@
+{
+    "name": "Chelsey Glover",
+    "age": 95,
+    "address": {
+        "street": "Hall Shoal",
+        "city": "Michaelton",
+        "state": "Pennsylvania",
+        "zip": "37313"
+    },
+    "contact": {
+        "phone": "610.676.6472",
+        "servicePhone": "800430831"
+    },
+    "birthday": "1930-23-05",
+    "ip": "187.176.5.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot sense part easy special. Hand dark dream goal begin able you.\nPrepare order base home discover son treat. Law color central process. Manager management decade building.",
+        "bio": "Throughout avoid ago safe art call artist. Arrive thing give history building fight among source. Take they week cultural.\nAgain among American training front back others."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
