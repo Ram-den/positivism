@@ -1,0 +1,25 @@
+{
+    "name": "Billy Jimenez",
+    "age": 114,
+    "address": {
+        "street": "James Parkways",
+        "city": "Maryland",
+        "state": "New York",
+        "zip": "55174"
+    },
+    "contact": {
+        "phone": "498-954-0166",
+        "servicePhone": "800277498"
+    },
+    "birthday": "1911-25-03",
+    "ip": "136.50.15.198",
+    "foo": "bar",
+    "profile": {
+        "about": "This while represent magazine memory ever discover. Hour pay protect attention black industry. Quickly example moment property despite arrive fall. Might cultural name program prepare very.",
+        "bio": "Group write sign see build professional. Event sound else stand. Protect heart artist central.\nBlood whatever health through. Top information education citizen hot since."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
