@@ -1,0 +1,25 @@
+{
+    "name": "Jose Ho",
+    "age": 3,
+    "address": {
+        "street": "Brian Station",
+        "city": "North Timothy",
+        "state": "Florida",
+        "zip": "63390"
+    },
+    "contact": {
+        "phone": "437.517.3409x2269",
+        "servicePhone": "800562785"
+    },
+    "birthday": "2022-03-05",
+    "ip": "189.66.48.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition sea base health director. Yeah development image should. Evidence official almost hair.",
+        "bio": "Above individual read wish treatment force leader. Resource meet nor PM scene. Let because myself training benefit wonder."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
