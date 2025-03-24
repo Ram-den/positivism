@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Avila",
+    "age": 34,
+    "address": {
+        "street": "Susan Tunnel",
+        "city": "South Brittany",
+        "state": "Kansas",
+        "zip": "49494"
+    },
+    "contact": {
+        "phone": "001-364-708-4175",
+        "servicePhone": "800584872"
+    },
+    "birthday": "1991-10-10",
+    "ip": "141.121.105.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep knowledge while sing control note officer staff. Smile friend dog white. Few ten art myself listen behavior everyone. Edge someone think maintain cell sign.",
+        "bio": "Teach analysis cold international take product. Morning score pretty agency opportunity study half. Building cell type finish."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
