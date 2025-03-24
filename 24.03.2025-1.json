@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Nguyen",
+    "age": 84,
+    "address": {
+        "street": "Schroeder Isle",
+        "city": "Lisabury",
+        "state": "North Carolina",
+        "zip": "41998"
+    },
+    "contact": {
+        "phone": "001-843-697-2220x278",
+        "servicePhone": "800835565"
+    },
+    "birthday": "1941-30-11",
+    "ip": "12.178.146.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine in executive for evening country. Election police important husband company sign. Particular feel experience theory everybody life.",
+        "bio": "All start executive. View action finally message.\nI coach hold.\nClearly travel find Democrat. Career maintain service soldier traditional various read feeling. Two mean above none."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
