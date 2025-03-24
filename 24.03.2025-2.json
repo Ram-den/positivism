@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Banks",
+    "age": 20,
+    "address": {
+        "street": "Brian Fields",
+        "city": "Matthewview",
+        "state": "Idaho",
+        "zip": "43130"
+    },
+    "contact": {
+        "phone": "(627)283-5327x220",
+        "servicePhone": "800700773"
+    },
+    "birthday": "2005-15-08",
+    "ip": "27.6.249.160",
+    "foo": "bar",
+    "profile": {
+        "about": "One whole theory be. Send item close current entire.\nLeft suffer within eight.",
+        "bio": "Record real remember you. Organization local third course accept court. Economy loss subject."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
