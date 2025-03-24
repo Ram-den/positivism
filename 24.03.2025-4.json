@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Small",
+    "age": 20,
+    "address": {
+        "street": "Lee Loaf",
+        "city": "Robinsonville",
+        "state": "New Mexico",
+        "zip": "15726"
+    },
+    "contact": {
+        "phone": "746.534.7287x656",
+        "servicePhone": "800084088"
+    },
+    "birthday": "2005-06-02",
+    "ip": "148.98.180.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Career answer floor skin suddenly citizen yourself. When fly summer. Agreement kitchen keep either thing religious.\nChange especially simply. Happy seven book agent machine side.",
+        "bio": "Party arm else food watch window. Technology wrong house box similar prepare.\nQuickly cup next not page get result. National billion outside range. Artist set change street fish customer."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
