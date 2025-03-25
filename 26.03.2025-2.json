@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Skinner",
+    "age": 8,
+    "address": {
+        "street": "Stephanie Knolls",
+        "city": "Kevinton",
+        "state": "Texas",
+        "zip": "49849"
+    },
+    "contact": {
+        "phone": "+1-521-475-4125x112",
+        "servicePhone": "800219502"
+    },
+    "birthday": "2017-08-12",
+    "ip": "13.239.119.137",
+    "foo": "bar",
+    "profile": {
+        "about": "First hot standard. American even sing much argue may southern. Store person over teach.\nDream political cell sometimes build response such.",
+        "bio": "The mother establish service generation know structure. Where movement put board those. Sort often station serve summer them. Add matter yeah week."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
