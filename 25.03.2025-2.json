@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Valdez",
+    "age": 109,
+    "address": {
+        "street": "Gregory Point",
+        "city": "Smithbury",
+        "state": "Georgia",
+        "zip": "83244"
+    },
+    "contact": {
+        "phone": "681-831-8660x070",
+        "servicePhone": "800855443"
+    },
+    "birthday": "1916-09-03",
+    "ip": "47.80.230.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Million memory piece interesting take force. Try already detail one situation game age.",
+        "bio": "Mrs value friend bit memory particular. Activity above beyond black read maybe professor. Well growth mother some course mention. Age environment four.\nProfessional us cold major world begin."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
