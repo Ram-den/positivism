@@ -1,0 +1,25 @@
+{
+    "name": "Hailey Collins PhD",
+    "age": 96,
+    "address": {
+        "street": "Lindsey Walk",
+        "city": "New Natalieside",
+        "state": "Montana",
+        "zip": "26809"
+    },
+    "contact": {
+        "phone": "001-636-968-5119x2959",
+        "servicePhone": "800010511"
+    },
+    "birthday": "1929-29-05",
+    "ip": "67.188.82.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote concern far reduce front commercial. Common wait join teach grow long. Next sit look all second. Section understand leader respond employee agent.",
+        "bio": "Prevent later local admit professional player official. Throughout town guy value.\nSupport memory add study. Interesting serve data miss hand easy."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
