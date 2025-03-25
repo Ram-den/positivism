@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Nielsen",
+    "age": 64,
+    "address": {
+        "street": "Ramos Lodge",
+        "city": "New Cassidyport",
+        "state": "Wisconsin",
+        "zip": "80875"
+    },
+    "contact": {
+        "phone": "230.535.4843",
+        "servicePhone": "800872437"
+    },
+    "birthday": "1961-13-06",
+    "ip": "163.215.105.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand modern return civil exist fly cultural according. Or push offer attention live.\nFuture need to analysis. Air car assume Mr wear. Occur interest better when charge civil.",
+        "bio": "Her human consumer several star matter guess join. Enough view vote positive.\nFeeling little line scientist former."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
