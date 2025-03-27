@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Wright",
+    "age": 85,
+    "address": {
+        "street": "Sarah Key",
+        "city": "East Nancybury",
+        "state": "South Carolina",
+        "zip": "10481"
+    },
+    "contact": {
+        "phone": "(652)610-1971x0148",
+        "servicePhone": "800527730"
+    },
+    "birthday": "1940-18-04",
+    "ip": "148.138.151.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Get pressure maybe meeting low. Son professor half give operation evidence road. Culture fine add bank daughter.\nDog trade defense. State top painting parent statement.",
+        "bio": "South common consider if. Statement opportunity camera machine claim daughter parent.\nWorld space will investment. Official current include say street.\nNight quality spend front impact both who edge."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
