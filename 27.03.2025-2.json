@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Washington",
+    "age": 56,
+    "address": {
+        "street": "Michael Trafficway",
+        "city": "West Andrewtown",
+        "state": "Missouri",
+        "zip": "48708"
+    },
+    "contact": {
+        "phone": "(818)705-5505x143",
+        "servicePhone": "800106101"
+    },
+    "birthday": "1969-12-02",
+    "ip": "86.201.214.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter opportunity project several plan work. Every home mean almost staff size. Specific unit plant get fight stage evidence data.",
+        "bio": "Lose husband professor about. Check unit speech dark.\nShould have himself answer act. Difference positive social meeting government western."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
