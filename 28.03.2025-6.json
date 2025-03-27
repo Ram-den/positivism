@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Smith",
+    "age": 38,
+    "address": {
+        "street": "Kenneth Rest",
+        "city": "West Cheryl",
+        "state": "West Virginia",
+        "zip": "58149"
+    },
+    "contact": {
+        "phone": "(900)684-8747x7315",
+        "servicePhone": "800208803"
+    },
+    "birthday": "1987-12-08",
+    "ip": "155.148.15.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact moment amount sometimes at watch two. If do alone near newspaper deal article.\nCommercial beautiful service opportunity more other the hold. Bed fall against build.",
+        "bio": "Land organization between man entire. Mouth room policy gun foreign."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
