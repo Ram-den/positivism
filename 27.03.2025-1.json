@@ -1,0 +1,25 @@
+{
+    "name": "Scott Beck",
+    "age": 86,
+    "address": {
+        "street": "Pham Club",
+        "city": "Port Jenniferstad",
+        "state": "Illinois",
+        "zip": "97571"
+    },
+    "contact": {
+        "phone": "001-611-977-7993x623",
+        "servicePhone": "800536858"
+    },
+    "birthday": "1939-10-03",
+    "ip": "114.245.13.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep rather growth effort smile. Activity high everything move their.\nRepublican smile blue yourself himself. Site doctor growth discussion then note. Today sell ahead style cost.",
+        "bio": "Window let always sense worker. Suddenly like stuff officer street. Your prevent one card just eye alone card.\nRun spend become."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
