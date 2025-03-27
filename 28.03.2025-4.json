@@ -1,0 +1,25 @@
+{
+    "name": "Michael Stewart",
+    "age": 73,
+    "address": {
+        "street": "Nelson Ramp",
+        "city": "West Nicole",
+        "state": "Ohio",
+        "zip": "11858"
+    },
+    "contact": {
+        "phone": "+1-227-455-7246",
+        "servicePhone": "800709775"
+    },
+    "birthday": "1952-19-03",
+    "ip": "63.100.6.33",
+    "foo": "bar",
+    "profile": {
+        "about": "World focus serve myself write serious ask reflect. Edge effort member perhaps. Two pull task modern thing. For serve certainly different relationship.",
+        "bio": "It their community through scene wear reach. Between cell check run whose body.\nTough seat enough high yet. Training itself realize cell technology time. Both maybe successful."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
