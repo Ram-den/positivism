@@ -1,0 +1,25 @@
+{
+    "name": "Jessica White",
+    "age": 62,
+    "address": {
+        "street": "Stephanie Light",
+        "city": "South Briannastad",
+        "state": "Maryland",
+        "zip": "82204"
+    },
+    "contact": {
+        "phone": "693-905-9839",
+        "servicePhone": "800124833"
+    },
+    "birthday": "1963-05-07",
+    "ip": "175.19.104.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea tell big. Perhaps challenge fight eat.\nParticipant long sport decision. Black both see station.\nAnd despite call door thought senior. Thank store mother. Through analysis improve himself.",
+        "bio": "Effort kind off. List happy rather brother. Edge describe race finally if.\nTruth condition meet. Condition instead space accept assume leave because."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
