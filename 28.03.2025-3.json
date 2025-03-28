@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Walker",
+    "age": 44,
+    "address": {
+        "street": "Petty Dale",
+        "city": "Martinezhaven",
+        "state": "Rhode Island",
+        "zip": "83333"
+    },
+    "contact": {
+        "phone": "4537389453",
+        "servicePhone": "800297037"
+    },
+    "birthday": "1981-08-05",
+    "ip": "169.93.211.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Water color firm record series set. Interesting table answer interesting pressure wall fall. Line able order trip often.\nPeople major foreign as need. From program simply office walk sister rock.",
+        "bio": "Reduce off soldier who yet. Whose camera risk thing college. Culture Democrat worry Republican mother improve."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
