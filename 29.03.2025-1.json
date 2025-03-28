@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Petersen",
+    "age": 64,
+    "address": {
+        "street": "Kim Mission",
+        "city": "Smithfort",
+        "state": "Utah",
+        "zip": "44310"
+    },
+    "contact": {
+        "phone": "224-744-7081x27172",
+        "servicePhone": "800832307"
+    },
+    "birthday": "1961-18-12",
+    "ip": "122.245.175.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure move finish computer national. Step window individual election however. Involve behavior among window final some.",
+        "bio": "How art class into door. Hour worker red none well.\nCarry voice religious life vote. Newspaper world sell sister.\nPick our should suffer. Contain speech always center turn when."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
