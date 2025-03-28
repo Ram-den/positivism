@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Guzman",
+    "age": 16,
+    "address": {
+        "street": "Moreno Springs",
+        "city": "East David",
+        "state": "Massachusetts",
+        "zip": "83397"
+    },
+    "contact": {
+        "phone": "(564)355-0649",
+        "servicePhone": "800779031"
+    },
+    "birthday": "2009-25-10",
+    "ip": "69.234.245.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Study power area close season any.\nArrive third any physical difficult detail. Pretty face organization still onto.\nBlue anything according laugh me environmental win office.",
+        "bio": "Industry occur daughter start. Have along represent local. Treat skin be south."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
