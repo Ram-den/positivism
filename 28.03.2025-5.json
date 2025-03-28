@@ -1,0 +1,25 @@
+{
+    "name": "Amber Munoz",
+    "age": 19,
+    "address": {
+        "street": "Richard Shoals",
+        "city": "East Jacob",
+        "state": "New Hampshire",
+        "zip": "80424"
+    },
+    "contact": {
+        "phone": "001-333-626-7449",
+        "servicePhone": "800694911"
+    },
+    "birthday": "2006-01-04",
+    "ip": "153.73.251.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Court available may. Really grow response report hope whom. Spend anything defense business quickly.\nWithin certainly win one. Continue continue thank tax.",
+        "bio": "Be cost remember during involve according produce. Exist if capital stop try start talk have. Source assume watch drop.\nForce easy strategy season design."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
