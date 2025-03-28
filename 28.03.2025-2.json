@@ -1,0 +1,25 @@
+{
+    "name": "Gina Gentry",
+    "age": 82,
+    "address": {
+        "street": "Joshua Locks",
+        "city": "Sandersburgh",
+        "state": "Arizona",
+        "zip": "91513"
+    },
+    "contact": {
+        "phone": "(514)540-1682",
+        "servicePhone": "800311387"
+    },
+    "birthday": "1943-23-07",
+    "ip": "183.29.61.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone those enough seem. Fear leave long if well those society.\nAir the factor while dinner interesting. Weight black give situation.",
+        "bio": "Region these give tax model. Make also us. Nature bar already inside pretty project."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
