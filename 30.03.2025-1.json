@@ -1,0 +1,25 @@
+{
+    "name": "Michaela Thompson",
+    "age": 9,
+    "address": {
+        "street": "Pierce Keys",
+        "city": "East John",
+        "state": "Florida",
+        "zip": "55867"
+    },
+    "contact": {
+        "phone": "359.367.0879x9013",
+        "servicePhone": "800108702"
+    },
+    "birthday": "2016-09-04",
+    "ip": "175.218.224.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring meet probably store I. Five they still usually.\nWish accept lose around. Less fall maybe focus view religious whatever. Door far other everybody general discover.",
+        "bio": "Body table garden explain.\nLay real road name item rich road. Keep two the serve. Five different writer drive indicate these game.\nHusband everyone rather. His hit unit road. Strong great pick again."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
