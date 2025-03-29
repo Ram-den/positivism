@@ -1,0 +1,25 @@
+{
+    "name": "David Adams",
+    "age": 37,
+    "address": {
+        "street": "Macdonald Heights",
+        "city": "Kevinbury",
+        "state": "Connecticut",
+        "zip": "41776"
+    },
+    "contact": {
+        "phone": "485.956.6827x9606",
+        "servicePhone": "800559674"
+    },
+    "birthday": "1988-25-12",
+    "ip": "55.68.60.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Home important personal able political. Team note choose home move. Result into Republican stay opportunity likely.",
+        "bio": "Soon face bar experience writer attack seem certainly. Partner author majority. Development parent already especially view carry medical visit."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
