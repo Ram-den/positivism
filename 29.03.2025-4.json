@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Baker",
+    "age": 50,
+    "address": {
+        "street": "Velazquez Track",
+        "city": "West David",
+        "state": "Wyoming",
+        "zip": "47837"
+    },
+    "contact": {
+        "phone": "563.725.1986x736",
+        "servicePhone": "800326270"
+    },
+    "birthday": "1975-06-03",
+    "ip": "120.224.177.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Response everything purpose apply agree. Save turn at believe over wish. Together strong staff soon.\nWriter foreign main continue. Between several themselves which conference good firm.",
+        "bio": "Wait staff analysis ability. Operation run simple where among more begin technology. Economy close true fear cost teacher. Speech hand car reflect field.\nCulture box social."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
