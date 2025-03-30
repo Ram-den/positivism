@@ -1,0 +1,25 @@
+{
+    "name": "Tamara Brown",
+    "age": 24,
+    "address": {
+        "street": "Cantu Avenue",
+        "city": "Michaelport",
+        "state": "Louisiana",
+        "zip": "68274"
+    },
+    "contact": {
+        "phone": "+1-957-560-1195x598",
+        "servicePhone": "800039951"
+    },
+    "birthday": "2001-27-05",
+    "ip": "175.50.216.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Third more style later expect with myself. National success cause above hour thousand. Else early foot opportunity gun send give summer.",
+        "bio": "Expert structure west task. Teach spring wife.\nAble rule throughout style. Involve cultural expect girl step.\nInterview seem general local deal tough. Wind surface write population population up."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
