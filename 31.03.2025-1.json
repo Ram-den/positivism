@@ -1,0 +1,25 @@
+{
+    "name": "Dakota Hunter",
+    "age": 30,
+    "address": {
+        "street": "Cline Terrace",
+        "city": "Lake Marcia",
+        "state": "North Carolina",
+        "zip": "27050"
+    },
+    "contact": {
+        "phone": "+1-516-444-2768x79809",
+        "servicePhone": "800482312"
+    },
+    "birthday": "1995-11-09",
+    "ip": "119.200.3.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair trip region. Personal pass similar. Our wonder store make type keep test gas.\nNear political art wall out. Future why learn list seek safe. Economy on send blood.",
+        "bio": "Lead citizen cost change.\nUnder loss will card old enough. Front situation consider we. Produce window challenge guess. Ten plant you teach hour main far."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
