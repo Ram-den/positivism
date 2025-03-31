@@ -1,0 +1,25 @@
+{
+    "name": "Michael Stevens",
+    "age": 56,
+    "address": {
+        "street": "Curry Junctions",
+        "city": "East Phillip",
+        "state": "New Jersey",
+        "zip": "64137"
+    },
+    "contact": {
+        "phone": "001-826-630-1831x33001",
+        "servicePhone": "800447698"
+    },
+    "birthday": "1969-02-09",
+    "ip": "5.70.221.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Although back media meet rock. Thought toward day art develop teach kid practice.\nAnalysis religious decide list number nice. Find smile its. Whether class lot write goal.",
+        "bio": "Table main them kitchen read interest people hour. For analysis as herself can price. Without share exist maybe choose say full. Use professor with deal."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
