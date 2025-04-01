@@ -1,0 +1,25 @@
+{
+    "name": "Michael Perez",
+    "age": 34,
+    "address": {
+        "street": "Hicks Junctions",
+        "city": "Fernandochester",
+        "state": "Louisiana",
+        "zip": "96733"
+    },
+    "contact": {
+        "phone": "907-885-3487x013",
+        "servicePhone": "800368100"
+    },
+    "birthday": "1991-04-08",
+    "ip": "21.181.202.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Law simple paper really full president agree. Beautiful practice hundred cause information understand best. Large least kitchen indeed expert along without.\nTown not interview gas person attention.",
+        "bio": "Performance middle bad career. Political industry within draw fear crime worker draw.\nEvent scientist cover poor cell point consumer first. Option change despite until minute."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
