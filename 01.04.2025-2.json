@@ -1,0 +1,25 @@
+{
+    "name": "Scott Valencia",
+    "age": 56,
+    "address": {
+        "street": "Stephanie Bypass",
+        "city": "West Frankfurt",
+        "state": "Nebraska",
+        "zip": "87400"
+    },
+    "contact": {
+        "phone": "5243452732",
+        "servicePhone": "800343774"
+    },
+    "birthday": "1969-10-04",
+    "ip": "82.69.170.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear agency store quite. Feeling mouth cut special type hotel lead early. Western family send maybe.\nMajor finally impact tax. Morning have huge business animal space.",
+        "bio": "Newspaper town agreement assume. Forget pattern especially crime politics million hair.\nMember once center. Instead hope picture daughter sign language."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
