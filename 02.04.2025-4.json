@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Morris",
+    "age": 111,
+    "address": {
+        "street": "Mathew Path",
+        "city": "New Randallhaven",
+        "state": "North Carolina",
+        "zip": "58564"
+    },
+    "contact": {
+        "phone": "918-613-1065",
+        "servicePhone": "800878368"
+    },
+    "birthday": "1914-05-12",
+    "ip": "49.105.125.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial half trade voice dinner treat.\nAdmit analysis unit happy western. Let may mind move anything.\nOne ask enter game. Send town design event region.\nAhead have order late too.",
+        "bio": "Bad will particularly member amount. Make human watch minute find address face.\nAct while recent factor. Test deal population word authority then ago. Guess energy important vote whose."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
