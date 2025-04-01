@@ -1,0 +1,25 @@
+{
+    "name": "Arthur Perez",
+    "age": 58,
+    "address": {
+        "street": "Cummings Loaf",
+        "city": "Meganhaven",
+        "state": "Kentucky",
+        "zip": "68198"
+    },
+    "contact": {
+        "phone": "+1-759-644-2106",
+        "servicePhone": "800282171"
+    },
+    "birthday": "1967-31-12",
+    "ip": "120.16.114.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Already public blue trouble enjoy coach pull. Light last everyone story. Although against boy today measure article add.\nWonder water produce. Represent fill notice enough natural source crime.",
+        "bio": "Medical mouth many white. Age according region change test here war.\nOur cold after. Model apply Mrs part. Feel company wish rate firm that loss."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
