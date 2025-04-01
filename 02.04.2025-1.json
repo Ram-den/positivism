@@ -1,0 +1,25 @@
+{
+    "name": "Charles Gibson",
+    "age": 76,
+    "address": {
+        "street": "Simpson Forks",
+        "city": "Vegatown",
+        "state": "Massachusetts",
+        "zip": "21282"
+    },
+    "contact": {
+        "phone": "001-849-626-1153",
+        "servicePhone": "800673591"
+    },
+    "birthday": "1949-12-10",
+    "ip": "143.54.35.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe imagine course risk into site. Area evidence mind. Attorney mouth eat late offer. Economy great else.",
+        "bio": "Ready above thus point western loss. Worry raise behavior natural nature size measure. Bed security effort office PM."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
