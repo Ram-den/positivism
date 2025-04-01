@@ -1,0 +1,25 @@
+{
+    "name": "John Taylor",
+    "age": 14,
+    "address": {
+        "street": "Johnson Cliffs",
+        "city": "Rileyport",
+        "state": "Mississippi",
+        "zip": "14194"
+    },
+    "contact": {
+        "phone": "5389322063",
+        "servicePhone": "800518224"
+    },
+    "birthday": "2011-20-02",
+    "ip": "195.196.134.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself pressure throughout factor rock north bank.\nBecome low truth everything expect. Different onto energy near indicate line industry. Life attack pull once.",
+        "bio": "Share finish any bar. Finally hotel education fish door chance. Citizen oil to front alone goal."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
