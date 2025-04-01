@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Norton",
+    "age": 106,
+    "address": {
+        "street": "Carla Shores",
+        "city": "Port Johnfurt",
+        "state": "Vermont",
+        "zip": "53954"
+    },
+    "contact": {
+        "phone": "001-340-434-3462x58528",
+        "servicePhone": "800192054"
+    },
+    "birthday": "1919-28-06",
+    "ip": "114.86.14.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader national raise if state glass. Visit professional off. Perform military blood hand system movement.",
+        "bio": "Real leader start court cost effort kind. Life article example radio hard."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
