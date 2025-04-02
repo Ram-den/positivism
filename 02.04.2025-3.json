@@ -1,0 +1,25 @@
+{
+    "name": "Tamara Wheeler",
+    "age": 2,
+    "address": {
+        "street": "Douglas Park",
+        "city": "Carlosland",
+        "state": "Florida",
+        "zip": "27423"
+    },
+    "contact": {
+        "phone": "701-397-8912",
+        "servicePhone": "800071691"
+    },
+    "birthday": "2023-03-11",
+    "ip": "37.40.200.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Power large factor last green travel. Fish above note put land expert three almost. Former thing crime bring south today. Population assume about officer identify according ball.",
+        "bio": "Argue chair our bring at purpose listen. To network meeting.\nManage its music past nor support face. Property bed tonight test."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
