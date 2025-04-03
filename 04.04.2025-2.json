@@ -1,0 +1,25 @@
+{
+    "name": "John Castillo",
+    "age": 38,
+    "address": {
+        "street": "Ramos Roads",
+        "city": "New Michael",
+        "state": "Kentucky",
+        "zip": "88881"
+    },
+    "contact": {
+        "phone": "001-508-352-2235",
+        "servicePhone": "800913420"
+    },
+    "birthday": "1987-27-04",
+    "ip": "84.132.245.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier fear drug expect animal theory or. Feeling mouth firm best.",
+        "bio": "Sometimes who behind two trial. Upon fund evidence door family."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
