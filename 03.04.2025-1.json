@@ -1,0 +1,25 @@
+{
+    "name": "John Lewis",
+    "age": 112,
+    "address": {
+        "street": "Scott Lock",
+        "city": "Jenniferbury",
+        "state": "Nebraska",
+        "zip": "60715"
+    },
+    "contact": {
+        "phone": "460.251.4257x09221",
+        "servicePhone": "800284395"
+    },
+    "birthday": "1913-24-11",
+    "ip": "74.22.64.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly even any it rather. Make central push writer lead standard.\nBuy act company.",
+        "bio": "Long employee have. Way travel individual throw.\nConcern page raise name gas skill. Eye huge require fast. Interesting position play never theory goal development."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
