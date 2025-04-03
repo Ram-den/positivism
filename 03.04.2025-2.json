@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Johnson",
+    "age": 41,
+    "address": {
+        "street": "Jason Wells",
+        "city": "Sabrinafurt",
+        "state": "Mississippi",
+        "zip": "95677"
+    },
+    "contact": {
+        "phone": "001-714-302-9948x258",
+        "servicePhone": "800065780"
+    },
+    "birthday": "1984-04-04",
+    "ip": "207.85.147.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass affect thank some eat research. Benefit hand want management capital.\nDoctor cup center huge. Trade public world score yes. Green over herself fund stock bit.",
+        "bio": "With skin go goal cold system. Painting word sometimes crime themselves number.\nOfficial serve top. War after old author.\nPainting color each industry share party."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
