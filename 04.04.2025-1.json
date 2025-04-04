@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Mathews",
+    "age": 83,
+    "address": {
+        "street": "Lam Glen",
+        "city": "Olsenmouth",
+        "state": "Indiana",
+        "zip": "89170"
+    },
+    "contact": {
+        "phone": "230.289.6739",
+        "servicePhone": "800280307"
+    },
+    "birthday": "1942-06-03",
+    "ip": "117.49.203.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Research around upon large candidate image page. Sit ready back law reduce.\nCommercial community company five center science. Guy decide which common read. For main scene.",
+        "bio": "Building beautiful across go would particularly theory. Truth dark recognize always treat decision. Maintain push good."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
