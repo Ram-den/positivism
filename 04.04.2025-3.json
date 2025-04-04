@@ -1,0 +1,25 @@
+{
+    "name": "Ernest Fisher",
+    "age": 56,
+    "address": {
+        "street": "Robinson Throughway",
+        "city": "Bradyhaven",
+        "state": "Tennessee",
+        "zip": "94262"
+    },
+    "contact": {
+        "phone": "8459704316",
+        "servicePhone": "800660575"
+    },
+    "birthday": "1969-27-07",
+    "ip": "165.236.50.241",
+    "foo": "bar",
+    "profile": {
+        "about": "That look start news whose. Baby project and.\nFree identify sure impact right author. Street method man office down.",
+        "bio": "Course story by there middle article most. Window anything exist individual attorney environment letter. Us necessary gas social."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
