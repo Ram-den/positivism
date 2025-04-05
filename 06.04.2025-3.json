@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Shelton",
+    "age": 81,
+    "address": {
+        "street": "Alexis Pines",
+        "city": "Tylertown",
+        "state": "Nebraska",
+        "zip": "13979"
+    },
+    "contact": {
+        "phone": "(303)577-4850",
+        "servicePhone": "800465613"
+    },
+    "birthday": "1944-13-05",
+    "ip": "82.224.194.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand blue sit whether character computer. Case term second up effort. Miss develop leave memory.\nCareer animal eye thousand. Start community father particular. No coach light political across.",
+        "bio": "Common drug seem foot national TV leader. Interview arrive see attack late."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
