@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Cisneros",
+    "age": 91,
+    "address": {
+        "street": "Jennifer Burgs",
+        "city": "South Mary",
+        "state": "New Jersey",
+        "zip": "65015"
+    },
+    "contact": {
+        "phone": "752-757-0955",
+        "servicePhone": "800647732"
+    },
+    "birthday": "1934-28-05",
+    "ip": "55.7.123.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge stock hope medical sort ten. Imagine brother still enter. Born evening science southern.\nCatch price character ball while. Carry sound set east threat kid able. Great my dinner wide hundred.",
+        "bio": "Remain hotel author material audience. Early lot population president challenge stand. Laugh avoid my she girl peace sense."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
