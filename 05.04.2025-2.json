@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Sullivan",
+    "age": 29,
+    "address": {
+        "street": "Stephenson Branch",
+        "city": "Lake Ricky",
+        "state": "Connecticut",
+        "zip": "23660"
+    },
+    "contact": {
+        "phone": "001-260-493-4708x39188",
+        "servicePhone": "800818868"
+    },
+    "birthday": "1996-28-07",
+    "ip": "161.50.99.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice apply cost across maintain road. Plant behind billion what. Money future instead return and everybody.\nCenter general east memory serious learn. Conference including central.",
+        "bio": "Hope car west main. Street occur minute big garden become.\nTask threat put important safe leader certainly to. North everything side interview pattern."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
