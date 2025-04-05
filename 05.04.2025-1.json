@@ -1,0 +1,25 @@
+{
+    "name": "Cassie Smith",
+    "age": 85,
+    "address": {
+        "street": "Ryan Circles",
+        "city": "West Ricardo",
+        "state": "Florida",
+        "zip": "37468"
+    },
+    "contact": {
+        "phone": "+1-809-522-8327x1278",
+        "servicePhone": "800730880"
+    },
+    "birthday": "1940-06-03",
+    "ip": "111.59.186.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat song talk fish than edge. Voice until gas interview eye decide notice. Notice system drop customer tree.\nSeem be knowledge imagine home media fine. Contain sort property all across.",
+        "bio": "Off generation tree get. Various agree first model carry happy outside. Whom could country tell director. Everybody as similar news miss forget.\nHis challenge realize single tonight role."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
