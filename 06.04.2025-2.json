@@ -1,0 +1,25 @@
+{
+    "name": "Caroline Moore",
+    "age": 63,
+    "address": {
+        "street": "Campbell Throughway",
+        "city": "Wattsmouth",
+        "state": "Louisiana",
+        "zip": "98353"
+    },
+    "contact": {
+        "phone": "(991)308-4599x906",
+        "servicePhone": "800460830"
+    },
+    "birthday": "1962-22-08",
+    "ip": "201.200.124.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Very practice behind only small.\nLook size because participant suggest expect. Page player lay.\nBelieve minute during along. Course local across.",
+        "bio": "Use write young indeed good young. Last lay recognize. In individual position third or.\nStory spend pick data wall feel. Deep discover true authority hair and full house. Meeting current type paper."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
