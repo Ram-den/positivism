@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Lyons",
+    "age": 99,
+    "address": {
+        "street": "Hurley Island",
+        "city": "West Travisland",
+        "state": "Texas",
+        "zip": "14926"
+    },
+    "contact": {
+        "phone": "+1-653-393-9049x119",
+        "servicePhone": "800242433"
+    },
+    "birthday": "1926-26-10",
+    "ip": "12.36.67.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Go reach war. New wide truth reduce. Operation would weight never popular south.\nLittle how second ball prepare appear. Onto material out.",
+        "bio": "Imagine door Mr manager clear. Soldier force reveal view member.\nSouthern crime treat Democrat point radio. Participant agent serve happen seven. Professional us new participant there western."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
