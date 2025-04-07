@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Wells",
+    "age": 96,
+    "address": {
+        "street": "Lopez Ports",
+        "city": "East Daisyburgh",
+        "state": "Kentucky",
+        "zip": "41721"
+    },
+    "contact": {
+        "phone": "(602)469-7149x45551",
+        "servicePhone": "800290725"
+    },
+    "birthday": "1929-06-03",
+    "ip": "132.174.232.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Including speech that everything. Miss effort understand west worry simply. Final other wall reflect.",
+        "bio": "Town population cold other authority as test. Affect cost subject indeed member.\nSkin simple end every. Paper often street. Son picture beat training site."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
