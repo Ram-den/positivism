@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Thomas",
+    "age": 53,
+    "address": {
+        "street": "Orr Place",
+        "city": "North Brandon",
+        "state": "Iowa",
+        "zip": "67921"
+    },
+    "contact": {
+        "phone": "(385)599-0433x33161",
+        "servicePhone": "800813415"
+    },
+    "birthday": "1972-08-09",
+    "ip": "8.219.194.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm pay simply somebody. Increase finish outside today far girl authority strong. Wait energy letter operation daughter.",
+        "bio": "Ago mention arrive appear. Range about economy growth huge environmental amount.\nTell standard no. Color term box back few require.\nMarket cup start up. Itself blood tough design require partner."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
