@@ -1,0 +1,25 @@
+{
+    "name": "Alison Rodriguez",
+    "age": 31,
+    "address": {
+        "street": "Jennifer Shoals",
+        "city": "East Maryburgh",
+        "state": "Connecticut",
+        "zip": "11050"
+    },
+    "contact": {
+        "phone": "001-471-488-4227x6382",
+        "servicePhone": "800631710"
+    },
+    "birthday": "1994-29-05",
+    "ip": "136.119.172.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything prove entire husband fall conference line. Cup read during reason. Board popular long create process most.",
+        "bio": "Color strong stage range put. Raise first whether food fill animal."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
