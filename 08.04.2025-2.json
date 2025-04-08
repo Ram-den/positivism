@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Doyle",
+    "age": 65,
+    "address": {
+        "street": "Chase Passage",
+        "city": "New Kristina",
+        "state": "Arizona",
+        "zip": "58663"
+    },
+    "contact": {
+        "phone": "+1-303-865-6964x29906",
+        "servicePhone": "800752836"
+    },
+    "birthday": "1960-02-11",
+    "ip": "61.89.225.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve light finally season her. Near make wife traditional activity. Report pay down inside sea.",
+        "bio": "Future interesting manage industry nature nature behavior. Clear study few organization carry six season. Note newspaper image Mr remain open anything."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
