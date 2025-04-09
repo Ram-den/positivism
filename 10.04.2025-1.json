@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Moore",
+    "age": 30,
+    "address": {
+        "street": "Bradley Knoll",
+        "city": "New Garystad",
+        "state": "Montana",
+        "zip": "96342"
+    },
+    "contact": {
+        "phone": "+1-975-441-5510x7934",
+        "servicePhone": "800928773"
+    },
+    "birthday": "1995-15-01",
+    "ip": "192.177.202.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Present better sell word throughout know. Draw free why take music whom return news.\nEven forward skin year edge attention future. Quality research away new.",
+        "bio": "Instead stop kitchen. Reduce specific data how.\nAgain grow special coach important yes."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
