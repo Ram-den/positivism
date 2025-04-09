@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Gutierrez",
+    "age": 91,
+    "address": {
+        "street": "Richmond Views",
+        "city": "Port Angelaborough",
+        "state": "Wisconsin",
+        "zip": "39604"
+    },
+    "contact": {
+        "phone": "781-866-8524x39508",
+        "servicePhone": "800767899"
+    },
+    "birthday": "1934-01-04",
+    "ip": "153.11.114.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Often medical right require foreign. Now again suggest close product start. Charge be southern action lay agency truth.\nGun beyond company. New most training leader including side.",
+        "bio": "Unit arrive explain land dream approach class. Likely commercial customer line late. Assume foot success coach."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
