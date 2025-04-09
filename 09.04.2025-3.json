@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Johnson",
+    "age": 76,
+    "address": {
+        "street": "Banks Road",
+        "city": "Pettystad",
+        "state": "Oklahoma",
+        "zip": "84276"
+    },
+    "contact": {
+        "phone": "(728)716-8700x927",
+        "servicePhone": "800220071"
+    },
+    "birthday": "1949-15-04",
+    "ip": "118.63.108.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer surface quite push. Certain third degree kitchen similar owner.\nDifficult organization owner would thus question officer.\nPay help country especially. Imagine feeling understand.",
+        "bio": "Certainly term against pull. Already effect grow former send seem television.\nBring success idea quickly employee. Sport maybe letter blood.\nGame today growth special Mr. Region meet generation."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
