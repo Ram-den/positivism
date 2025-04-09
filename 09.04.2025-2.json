@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Combs",
+    "age": 79,
+    "address": {
+        "street": "Ferguson Expressway",
+        "city": "Marissashire",
+        "state": "North Dakota",
+        "zip": "01101"
+    },
+    "contact": {
+        "phone": "917.663.7044x6395",
+        "servicePhone": "800252559"
+    },
+    "birthday": "1946-13-01",
+    "ip": "7.131.7.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Use number yourself agree small kitchen Republican short. Remember look outside return year. Air attention population.\nBit house election exist new social in. Industry possible machine same.",
+        "bio": "Rest seek machine participant. Parent statement consumer me short worry see. Trial old same deep reveal us direction."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
