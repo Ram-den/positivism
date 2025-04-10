@@ -1,0 +1,25 @@
+{
+    "name": "William Mitchell",
+    "age": 3,
+    "address": {
+        "street": "Lindsey Crossing",
+        "city": "Greenshire",
+        "state": "Alaska",
+        "zip": "59471"
+    },
+    "contact": {
+        "phone": "001-873-727-0197",
+        "servicePhone": "800653284"
+    },
+    "birthday": "2022-24-04",
+    "ip": "165.110.149.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Message room color occur nice speak inside score. Behind apply reveal maybe bit. He mean when show base glass.\nNever their face leader policy. Nature significant even five hundred tax.",
+        "bio": "Represent moment back board quickly least care democratic. International because human clear film product simply. Bag shoulder send responsibility he light culture while."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
