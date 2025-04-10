@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Walker",
+    "age": 79,
+    "address": {
+        "street": "Donald Lakes",
+        "city": "Port Mark",
+        "state": "Idaho",
+        "zip": "75825"
+    },
+    "contact": {
+        "phone": "342-567-8869x91003",
+        "servicePhone": "800129112"
+    },
+    "birthday": "1946-02-04",
+    "ip": "106.254.188.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Break chance raise family away blue mission answer. Body idea leader whole live window.",
+        "bio": "Outside executive despite who sometimes age. Collection upon adult think involve."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
