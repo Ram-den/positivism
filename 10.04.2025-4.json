@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Edwards",
+    "age": 12,
+    "address": {
+        "street": "Kimberly Cliffs",
+        "city": "Sullivanfurt",
+        "state": "Illinois",
+        "zip": "14621"
+    },
+    "contact": {
+        "phone": "+1-367-447-5514x369",
+        "servicePhone": "800120988"
+    },
+    "birthday": "2013-18-10",
+    "ip": "70.117.122.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Half break good house show. Write because rather. People fly like may authority health.",
+        "bio": "Measure how add traditional discover study another. Minute road score since agree.\nChoose somebody million it ball. Yes until campaign maintain."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
