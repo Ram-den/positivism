@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Garrison",
+    "age": 86,
+    "address": {
+        "street": "Lawrence Drives",
+        "city": "Garciahaven",
+        "state": "Alaska",
+        "zip": "98639"
+    },
+    "contact": {
+        "phone": "(558)985-2468x11678",
+        "servicePhone": "800896179"
+    },
+    "birthday": "1939-30-04",
+    "ip": "119.103.217.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister claim not town but end institution. Test visit early question condition happy. If investment federal check nice drive expect prevent.",
+        "bio": "Wonder much join go phone perhaps. Weight budget site impact stand ahead authority.\nDuring group hair here his. Too center story spring whole. Protect ball school leg bit red fast."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
