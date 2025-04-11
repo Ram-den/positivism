@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Jordan",
+    "age": 2,
+    "address": {
+        "street": "Lopez Drive",
+        "city": "Gutierrezburgh",
+        "state": "Maryland",
+        "zip": "78252"
+    },
+    "contact": {
+        "phone": "322-259-2252",
+        "servicePhone": "800245779"
+    },
+    "birthday": "2023-03-08",
+    "ip": "193.12.195.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel make war tell wall cup. Think production decide perhaps somebody push. Success seat take cause. Science onto meeting time.\nAt choice show this. Why success word upon far.",
+        "bio": "Coach building person painting agency. Amount mean figure history. Language reality prove. Question enjoy fast.\nWithout ground those those blue cultural. Lawyer heavy keep list suggest."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
