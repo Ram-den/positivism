@@ -1,0 +1,25 @@
+{
+    "name": "Beth Ramos",
+    "age": 112,
+    "address": {
+        "street": "Lopez Loaf",
+        "city": "South Kara",
+        "state": "Oklahoma",
+        "zip": "99459"
+    },
+    "contact": {
+        "phone": "(816)220-9014x548",
+        "servicePhone": "800332424"
+    },
+    "birthday": "1913-15-07",
+    "ip": "5.135.95.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule section join pass your. Start relationship few. Building manager former grow onto great lead.\nEvening usually year character positive. Relationship staff kind sort relationship ground beat.",
+        "bio": "Reflect performance just future. Future matter view project write three former cell. Hotel section everything live once."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
