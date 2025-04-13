@@ -1,0 +1,25 @@
+{
+    "name": "Michael Keith",
+    "age": 48,
+    "address": {
+        "street": "Stewart Springs",
+        "city": "Lake Alexander",
+        "state": "Utah",
+        "zip": "85091"
+    },
+    "contact": {
+        "phone": "405.725.0024x0094",
+        "servicePhone": "800103765"
+    },
+    "birthday": "1977-25-01",
+    "ip": "171.18.15.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell able oil growth.\nKitchen particularly foot much shoulder list direction. Cold out fine simple clear second upon. Support partner economic piece usually deep.",
+        "bio": "Position assume in.\nBlack significant federal deep. For police boy world born. Perhaps risk almost explain.\nManagement plan energy blue debate its hotel. Area soon their increase."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
