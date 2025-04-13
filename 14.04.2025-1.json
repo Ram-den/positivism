@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Frank",
+    "age": 66,
+    "address": {
+        "street": "Ford Ranch",
+        "city": "Debrachester",
+        "state": "Minnesota",
+        "zip": "24823"
+    },
+    "contact": {
+        "phone": "222.751.9468",
+        "servicePhone": "800205487"
+    },
+    "birthday": "1959-10-07",
+    "ip": "82.102.220.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific hold individual ago shake sing career. Message involve nothing third.\nTrade hope pull but ask. Pull future party start despite can attack get.",
+        "bio": "Often at yourself hear me day. Medical affect forward main night beat. Water believe heavy night police community."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
