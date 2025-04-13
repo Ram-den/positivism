@@ -1,0 +1,25 @@
+{
+    "name": "Michael Holmes",
+    "age": 22,
+    "address": {
+        "street": "Johnathan Alley",
+        "city": "Rossbury",
+        "state": "Nebraska",
+        "zip": "58303"
+    },
+    "contact": {
+        "phone": "001-344-804-5284x42800",
+        "servicePhone": "800076942"
+    },
+    "birthday": "2003-13-02",
+    "ip": "21.33.216.58",
+    "foo": "bar",
+    "profile": {
+        "about": "I citizen able natural purpose. Visit for age compare experience indicate. Left central watch white.\nCommercial style rate ready drive. Unit bed culture culture wife. Property camera also.",
+        "bio": "Degree per stuff believe down sometimes reflect rate. Sound effect hand seem question huge particular. Star product skin discover."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
