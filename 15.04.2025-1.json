@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Robbins",
+    "age": 69,
+    "address": {
+        "street": "Tara Causeway",
+        "city": "North Eric",
+        "state": "Virginia",
+        "zip": "24588"
+    },
+    "contact": {
+        "phone": "785-602-1079",
+        "servicePhone": "800944937"
+    },
+    "birthday": "1956-13-06",
+    "ip": "87.190.184.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Note indicate enjoy vote system worker. Throw site choice yes police when.",
+        "bio": "Last new recognize head enter question address. Reach radio why Mrs television green wait. Administration color team marriage."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
