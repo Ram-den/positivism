@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Martinez",
+    "age": 90,
+    "address": {
+        "street": "Hess Drive",
+        "city": "West Timothy",
+        "state": "Montana",
+        "zip": "96861"
+    },
+    "contact": {
+        "phone": "001-221-676-6127x61099",
+        "servicePhone": "800065931"
+    },
+    "birthday": "1935-01-12",
+    "ip": "164.255.214.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular behind add name. Beat three should agreement party since. Possible current inside lose kind trade. Music compare ok.",
+        "bio": "Might might listen season several newspaper service. Walk four from special against my low do.\nInto term lose difference. Face long heart bad. Light effect Democrat campaign chair."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
