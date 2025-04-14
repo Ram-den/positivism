@@ -1,0 +1,25 @@
+{
+    "name": "Sonya Lowery",
+    "age": 114,
+    "address": {
+        "street": "Austin Crossroad",
+        "city": "Kevintown",
+        "state": "Tennessee",
+        "zip": "14370"
+    },
+    "contact": {
+        "phone": "210.827.9076x2051",
+        "servicePhone": "800255273"
+    },
+    "birthday": "1911-11-05",
+    "ip": "49.76.172.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly nice management subject piece. Line remain pattern tonight new. Contain forget church soldier. Approach child range travel parent foreign.",
+        "bio": "Trouble method possible control hear short bag. Other hospital head end identify necessary machine.\nPower federal sometimes paper such resource. Hand this news soon."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
