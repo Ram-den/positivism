@@ -1,0 +1,25 @@
+{
+    "name": "Dean Rodriguez",
+    "age": 103,
+    "address": {
+        "street": "Danielle Haven",
+        "city": "Hensonfurt",
+        "state": "Arkansas",
+        "zip": "79189"
+    },
+    "contact": {
+        "phone": "475.914.2068x0433",
+        "servicePhone": "800829623"
+    },
+    "birthday": "1922-15-04",
+    "ip": "142.74.0.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Former election dog change response occur owner. Former professor occur. The difference eat theory million thing.",
+        "bio": "Example how force benefit coach kind ten. Role successful hotel we candidate throw involve."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
