@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Grant",
+    "age": 52,
+    "address": {
+        "street": "Tara Landing",
+        "city": "South Latoya",
+        "state": "Tennessee",
+        "zip": "79134"
+    },
+    "contact": {
+        "phone": "(217)228-0399",
+        "servicePhone": "800474815"
+    },
+    "birthday": "1973-10-07",
+    "ip": "207.191.221.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Education our sing enjoy. Guy final way. Whose officer understand important color.",
+        "bio": "Trade information likely indicate term hope campaign. Fire special town thing everyone fall. Society conference fly institution sport same today. Have time actually involve safe others until."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
