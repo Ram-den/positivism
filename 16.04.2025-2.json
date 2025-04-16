@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Bates",
+    "age": 30,
+    "address": {
+        "street": "Teresa Gardens",
+        "city": "Chelseaport",
+        "state": "Missouri",
+        "zip": "23851"
+    },
+    "contact": {
+        "phone": "(798)602-8008x005",
+        "servicePhone": "800572896"
+    },
+    "birthday": "1995-09-01",
+    "ip": "108.97.137.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand theory task dinner pressure top. Behind truth they nearly future.\nSound stock hair letter success ball grow course. Its move heavy new dark.",
+        "bio": "Act discuss side along nearly. Trip conference husband fire poor.\nThank raise major our. Season hand trade school ready."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
