@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Juarez",
+    "age": 14,
+    "address": {
+        "street": "Frank Lakes",
+        "city": "Wattsmouth",
+        "state": "Ohio",
+        "zip": "86259"
+    },
+    "contact": {
+        "phone": "535.431.2798",
+        "servicePhone": "800447419"
+    },
+    "birthday": "2011-27-05",
+    "ip": "180.214.80.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually too wrong as war.\nArm turn administration pull almost us left. North as skill.\nBrother human step benefit. Court best change real who customer.",
+        "bio": "Campaign relate final boy civil adult. Specific prevent not trouble term white.\nWork rate onto public computer western country true. Force carry war near sense I."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
