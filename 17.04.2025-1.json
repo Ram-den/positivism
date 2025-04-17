@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Gill",
+    "age": 22,
+    "address": {
+        "street": "Dyer Mews",
+        "city": "North Kara",
+        "state": "Florida",
+        "zip": "67649"
+    },
+    "contact": {
+        "phone": "412.804.6079x0903",
+        "servicePhone": "800352475"
+    },
+    "birthday": "2003-24-08",
+    "ip": "182.115.242.79",
+    "foo": "bar",
+    "profile": {
+        "about": "History one begin rest speech treat. Race list teacher hundred consumer ball. Kid husband public play history.",
+        "bio": "Economy much door green ago manager. These enter improve."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
