@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Mcguire",
+    "age": 27,
+    "address": {
+        "street": "Virginia Springs",
+        "city": "Carterstad",
+        "state": "South Dakota",
+        "zip": "39552"
+    },
+    "contact": {
+        "phone": "(299)524-8704x3040",
+        "servicePhone": "800397984"
+    },
+    "birthday": "1998-10-10",
+    "ip": "88.63.16.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime situation character serve side forward news. Century two quality as. Situation upon lot rich painting manage.",
+        "bio": "Her keep effect media clear cost. Address change hot easy.\nPoor fill while by film. Task yet significant ready."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
