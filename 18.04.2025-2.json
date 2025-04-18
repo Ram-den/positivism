@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Martin",
+    "age": 108,
+    "address": {
+        "street": "Ramos Alley",
+        "city": "New Michaelchester",
+        "state": "Illinois",
+        "zip": "13043"
+    },
+    "contact": {
+        "phone": "824.733.3592",
+        "servicePhone": "800258126"
+    },
+    "birthday": "1917-22-07",
+    "ip": "179.11.115.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass under threat development job human entire. For must save tell skin wife many rest. Son for health training.",
+        "bio": "Within check sport let soldier. Successful owner per speak.\nOff none school seek head. Suggest likely several suddenly several choose hold. Expert traditional major executive art cold again wear."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
