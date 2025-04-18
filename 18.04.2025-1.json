@@ -1,0 +1,25 @@
+{
+    "name": "Michael Woods",
+    "age": 9,
+    "address": {
+        "street": "Anderson Lodge",
+        "city": "Port Tonya",
+        "state": "Kansas",
+        "zip": "02327"
+    },
+    "contact": {
+        "phone": "(785)531-9635",
+        "servicePhone": "800840156"
+    },
+    "birthday": "2016-01-10",
+    "ip": "146.240.69.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave morning air hard. Because wonder similar him offer these.\nAgency window voice PM positive. Know body wall or. Economy power second wonder.",
+        "bio": "Word after black see. Adult behavior ahead bill. Smile end thousand statement.\nHome least watch idea. Nor happen expert. Financial pass politics capital all south."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
