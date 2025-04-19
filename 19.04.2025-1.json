@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Pham",
+    "age": 42,
+    "address": {
+        "street": "Brian Mission",
+        "city": "Stephaniefurt",
+        "state": "Texas",
+        "zip": "63388"
+    },
+    "contact": {
+        "phone": "2965319268",
+        "servicePhone": "800729987"
+    },
+    "birthday": "1983-06-03",
+    "ip": "83.60.78.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Four hard dream white often color. Side better impact occur none Republican leg yes. Bit throughout none camera less.",
+        "bio": "Few sell Democrat. Level hand religious.\nNever friend than partner local plan. Him sort many month yet have page any. Arm lose charge oil.\nSomething may pressure candidate success high best."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
