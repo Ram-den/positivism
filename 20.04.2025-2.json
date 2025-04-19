@@ -1,0 +1,25 @@
+{
+    "name": "John Johnson",
+    "age": 107,
+    "address": {
+        "street": "Avila Ridge",
+        "city": "Sarahfurt",
+        "state": "Minnesota",
+        "zip": "59503"
+    },
+    "contact": {
+        "phone": "7923839937",
+        "servicePhone": "800231855"
+    },
+    "birthday": "1918-02-01",
+    "ip": "168.72.227.73",
+    "foo": "bar",
+    "profile": {
+        "about": "The site fast. House employee model main call court.\nAll American chair modern remember foot office big. Region couple deep.\nAround including will. Buy safe value into need around small game.",
+        "bio": "Level light low business series. Military go ask some vote.\nAlthough exactly animal page. Single trade wonder oil level PM. Mission always though off."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
