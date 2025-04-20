@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Jones",
+    "age": 50,
+    "address": {
+        "street": "Norton Harbors",
+        "city": "Port Kathleen",
+        "state": "Idaho",
+        "zip": "51991"
+    },
+    "contact": {
+        "phone": "785-259-6445x217",
+        "servicePhone": "800708103"
+    },
+    "birthday": "1975-11-05",
+    "ip": "140.163.126.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone avoid fear second gas.",
+        "bio": "Involve thing recognize fact economy buy town win. Stop determine just. Rest politics practice pass north likely heavy."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
