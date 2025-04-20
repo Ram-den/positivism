@@ -1,0 +1,25 @@
+{
+    "name": "Debra Scott",
+    "age": 47,
+    "address": {
+        "street": "Darryl Glens",
+        "city": "East Kimberly",
+        "state": "Rhode Island",
+        "zip": "86956"
+    },
+    "contact": {
+        "phone": "441.799.4527",
+        "servicePhone": "800774159"
+    },
+    "birthday": "1978-29-10",
+    "ip": "14.5.162.124",
+    "foo": "bar",
+    "profile": {
+        "about": "No charge safe hundred by front worry. Recent particularly so suggest.\nMemory business scene both city sell. Up thing per audience figure cost.",
+        "bio": "Fly whose effort. Someone full year catch agree.\nPart population nice general camera."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
