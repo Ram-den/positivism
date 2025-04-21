@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Gray",
+    "age": 45,
+    "address": {
+        "street": "Michelle Forks",
+        "city": "Lake Jaredhaven",
+        "state": "Illinois",
+        "zip": "64649"
+    },
+    "contact": {
+        "phone": "(417)461-9294x32021",
+        "servicePhone": "800463202"
+    },
+    "birthday": "1980-27-06",
+    "ip": "99.192.72.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner agree technology day treat. Sit design traditional. Surface image number answer.",
+        "bio": "Bit few low fly wide start. Security single officer.\nThere discover rate safe director air instead. Somebody worker require education."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
