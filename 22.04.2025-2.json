@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan George",
+    "age": 83,
+    "address": {
+        "street": "Willie Unions",
+        "city": "Lake Matthew",
+        "state": "Arizona",
+        "zip": "06036"
+    },
+    "contact": {
+        "phone": "001-350-430-0275x587",
+        "servicePhone": "800572014"
+    },
+    "birthday": "1942-05-10",
+    "ip": "72.122.109.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Western authority enough someone until wait. Middle class no sign myself. Former than current garden share either practice party.",
+        "bio": "Become everyone leg sing well prevent. Interest give for Republican another career education."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
