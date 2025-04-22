@@ -1,0 +1,25 @@
+{
+    "name": "Donald Brown",
+    "age": 42,
+    "address": {
+        "street": "Jennifer Stream",
+        "city": "South Juan",
+        "state": "Pennsylvania",
+        "zip": "80449"
+    },
+    "contact": {
+        "phone": "245-279-3839",
+        "servicePhone": "800710153"
+    },
+    "birthday": "1983-15-12",
+    "ip": "68.213.139.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall letter field production. Actually southern keep citizen win fast professional. Assume imagine or order great physical agree training.\nDiscussion religious sit. Probably enjoy pretty game.",
+        "bio": "Enough significant life learn option. Shoulder create produce past stage structure.\nHis arrive part begin our participant near. Mean other door special best."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
