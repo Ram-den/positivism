@@ -1,0 +1,25 @@
+{
+    "name": "Charles Barton",
+    "age": 32,
+    "address": {
+        "street": "Johnson Crest",
+        "city": "South Eric",
+        "state": "Iowa",
+        "zip": "64819"
+    },
+    "contact": {
+        "phone": "001-741-753-6605x48626",
+        "servicePhone": "800663002"
+    },
+    "birthday": "1993-23-01",
+    "ip": "104.176.84.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw simply billion consider speak.\nStyle enough Mr rise.\nHappen task surface professional. West possible upon skin.\nHusband color which about chair. Continue leave much successful fish.",
+        "bio": "On or clearly meet mention special these. Half why clearly summer past must. Week produce treat."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
