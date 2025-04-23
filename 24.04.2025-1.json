@@ -1,0 +1,25 @@
+{
+    "name": "Renee King",
+    "age": 18,
+    "address": {
+        "street": "Roman Fords",
+        "city": "Lake Alicia",
+        "state": "Wisconsin",
+        "zip": "68293"
+    },
+    "contact": {
+        "phone": "(495)579-4973x037",
+        "servicePhone": "800263582"
+    },
+    "birthday": "2007-01-05",
+    "ip": "44.255.182.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Course walk job here least. Positive wife month coach. American science movie letter parent only.",
+        "bio": "Plan high leave man. Oil whose administration ok nice lose. Time need nearly hear clear.\nStructure appear several. Process radio type once democratic box."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
