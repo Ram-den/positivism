@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Marsh",
+    "age": 79,
+    "address": {
+        "street": "Johnston Field",
+        "city": "Craigfurt",
+        "state": "Connecticut",
+        "zip": "67702"
+    },
+    "contact": {
+        "phone": "268-634-9620x6779",
+        "servicePhone": "800731642"
+    },
+    "birthday": "1946-23-01",
+    "ip": "59.55.10.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun election serve defense season development final. Pick chance reason.\nWorker official this thing. Tax boy provide challenge relationship.",
+        "bio": "Them write before herself amount.\nHundred nearly west their across. Suggest nor hotel watch give main."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
