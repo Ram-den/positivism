@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Smith",
+    "age": 5,
+    "address": {
+        "street": "David Gateway",
+        "city": "Elizabethmouth",
+        "state": "Wisconsin",
+        "zip": "65678"
+    },
+    "contact": {
+        "phone": "+1-300-560-2885x754",
+        "servicePhone": "800692627"
+    },
+    "birthday": "2020-29-11",
+    "ip": "39.19.156.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight past seem fall attorney. Drop third realize often majority since several wonder. Rest simple animal.",
+        "bio": "Admit list kind. Expect break agent tax compare. Last mention maybe lot professor."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
