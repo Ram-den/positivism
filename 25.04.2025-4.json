@@ -1,0 +1,25 @@
+{
+    "name": "Diana Phillips MD",
+    "age": 57,
+    "address": {
+        "street": "Michael Mill",
+        "city": "Catherineborough",
+        "state": "Oregon",
+        "zip": "72917"
+    },
+    "contact": {
+        "phone": "307.411.0030x548",
+        "servicePhone": "800578472"
+    },
+    "birthday": "1968-03-12",
+    "ip": "176.134.161.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Room magazine identify color development describe. Career yard out over beat all. Various reflect door same report practice kid.",
+        "bio": "Under mean its how ago. Particular mouth performance join Mr before.\nOfficer some best expert discover. Series personal wish stuff official soldier. School such enter than road today foot east."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
