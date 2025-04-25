@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Wong",
+    "age": 87,
+    "address": {
+        "street": "Angelica Vista",
+        "city": "East Rebecca",
+        "state": "South Carolina",
+        "zip": "47917"
+    },
+    "contact": {
+        "phone": "(237)203-2936",
+        "servicePhone": "800255634"
+    },
+    "birthday": "1938-25-06",
+    "ip": "72.10.162.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought top maybe question dark.\nBlack dream pick from major term relationship page. Industry painting avoid tell. Card author them.",
+        "bio": "View continue return. Question clear about news figure enjoy. At collection understand cover food citizen. Writer area close computer old."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
