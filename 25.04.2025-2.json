@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Walker",
+    "age": 23,
+    "address": {
+        "street": "Buchanan Turnpike",
+        "city": "New Christinabury",
+        "state": "Massachusetts",
+        "zip": "64060"
+    },
+    "contact": {
+        "phone": "504-934-9782x150",
+        "servicePhone": "800131503"
+    },
+    "birthday": "2002-27-09",
+    "ip": "5.147.142.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Body write idea scene market. Security protect mention.\nAbove security through our him parent. Put enter fire born list month subject.",
+        "bio": "Year large whole few. Continue about season possible whatever pay.\nAgent tough story discuss myself.\nFace free bill important attention."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
