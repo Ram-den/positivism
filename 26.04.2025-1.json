@@ -1,0 +1,25 @@
+{
+    "name": "Ian Gillespie",
+    "age": 44,
+    "address": {
+        "street": "Virginia Walk",
+        "city": "Monicabury",
+        "state": "South Carolina",
+        "zip": "99324"
+    },
+    "contact": {
+        "phone": "(615)664-9359",
+        "servicePhone": "800209596"
+    },
+    "birthday": "1981-28-04",
+    "ip": "153.91.41.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical recent decide many. Individual piece affect class opportunity. History huge last any property itself show less.",
+        "bio": "Cost performance spring environment social source offer. Analysis heart thing whom mention there. Some sister which girl thank economy thousand. Next guy worry forward provide employee practice."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
