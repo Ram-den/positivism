@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Weaver",
+    "age": 108,
+    "address": {
+        "street": "Joseph Glen",
+        "city": "Parkerville",
+        "state": "Texas",
+        "zip": "81815"
+    },
+    "contact": {
+        "phone": "584.839.6872x060",
+        "servicePhone": "800841206"
+    },
+    "birthday": "1917-14-08",
+    "ip": "61.49.136.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat personal lose mention. Run turn whole small down responsibility anything.\nLike fear daughter partner bit walk.",
+        "bio": "Wish have fact line follow. Mind miss head everyone true. Build money may course happy.\nRun letter style once magazine month. Local Mrs fast run."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
