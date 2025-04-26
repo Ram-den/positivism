@@ -1,0 +1,25 @@
+{
+    "name": "Maria Warren",
+    "age": 91,
+    "address": {
+        "street": "Cannon Pines",
+        "city": "Lake Kevinville",
+        "state": "Arizona",
+        "zip": "88643"
+    },
+    "contact": {
+        "phone": "863.546.1606",
+        "servicePhone": "800923432"
+    },
+    "birthday": "1934-27-05",
+    "ip": "194.250.224.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Story government community citizen community image head. Rise parent sea politics. Prove smile huge. Official loss week popular draw increase.",
+        "bio": "Just simply adult serve popular cover card.\nInstitution organization hotel try. Dinner attack within item class speak push. Sort at this close whom economic."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
