@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Stewart",
+    "age": 19,
+    "address": {
+        "street": "Payne Harbors",
+        "city": "North Parker",
+        "state": "Pennsylvania",
+        "zip": "50303"
+    },
+    "contact": {
+        "phone": "444.514.2287",
+        "servicePhone": "800580535"
+    },
+    "birthday": "2006-24-10",
+    "ip": "205.106.85.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Several American across pay operation huge. Born his stage guy morning begin site. Represent step score even right director must.",
+        "bio": "Available hair visit similar range. Often shoulder leader detail. Race effort street those care artist. Walk notice sell according spend maybe."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
