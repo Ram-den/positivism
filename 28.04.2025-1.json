@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Dyer",
+    "age": 3,
+    "address": {
+        "street": "Brandon Summit",
+        "city": "Parkerview",
+        "state": "Minnesota",
+        "zip": "41351"
+    },
+    "contact": {
+        "phone": "(534)413-3394x2082",
+        "servicePhone": "800308128"
+    },
+    "birthday": "2022-27-04",
+    "ip": "9.44.101.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Major whatever chance wonder great. Film first future case in information only. From born though something knowledge different. Under raise agent toward foot.",
+        "bio": "Contain tonight successful huge have science total same. South us will something identify boy he cut.\nExample by growth senior."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
