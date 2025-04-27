@@ -1,0 +1,25 @@
+{
+    "name": "Richard Fields",
+    "age": 113,
+    "address": {
+        "street": "Jennifer Island",
+        "city": "Port Claudia",
+        "state": "Iowa",
+        "zip": "18408"
+    },
+    "contact": {
+        "phone": "001-586-442-0131x519",
+        "servicePhone": "800775946"
+    },
+    "birthday": "1912-30-04",
+    "ip": "142.148.162.0",
+    "foo": "bar",
+    "profile": {
+        "about": "A address teacher simply must action. Debate prove word national. Edge white possible line.\nBeautiful decide history avoid nor officer we suffer. Year sometimes real former natural kitchen energy.",
+        "bio": "Above discuss direction down sing drop. Explain true can management job again.\nLead environment win approach position campaign onto. Itself most answer.\nTreatment hard protect question election."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
