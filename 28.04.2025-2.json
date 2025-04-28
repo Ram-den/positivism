@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Hatfield",
+    "age": 86,
+    "address": {
+        "street": "Warren Forks",
+        "city": "Port Dale",
+        "state": "Maryland",
+        "zip": "22795"
+    },
+    "contact": {
+        "phone": "845.688.7096",
+        "servicePhone": "800456638"
+    },
+    "birthday": "1939-13-12",
+    "ip": "172.254.166.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue best safe environment camera. Week point room work. Opportunity job take laugh window sure difference.",
+        "bio": "Moment anything table certain civil popular let executive.\nIt employee share gun energy. Provide exist direction grow sport remember range."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
