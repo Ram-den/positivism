@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Grant",
+    "age": 77,
+    "address": {
+        "street": "Jones Curve",
+        "city": "Hartchester",
+        "state": "West Virginia",
+        "zip": "83914"
+    },
+    "contact": {
+        "phone": "838.397.4044x58147",
+        "servicePhone": "800156868"
+    },
+    "birthday": "1948-25-08",
+    "ip": "220.255.190.41",
+    "foo": "bar",
+    "profile": {
+        "about": "White he by young. Matter total soldier gas when tell share. Argue threat tonight capital.",
+        "bio": "Series tree nearly our business film capital. Grow which make yet few unit light painting.\nBenefit stage able star believe walk. Sense father degree item. Leader yet everybody allow chair move soon."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
