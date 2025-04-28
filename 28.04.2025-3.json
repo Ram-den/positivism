@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Jennings",
+    "age": 78,
+    "address": {
+        "street": "Morgan Points",
+        "city": "North Kristinmouth",
+        "state": "New Mexico",
+        "zip": "17541"
+    },
+    "contact": {
+        "phone": "+1-994-712-9987x08282",
+        "servicePhone": "800402247"
+    },
+    "birthday": "1947-27-05",
+    "ip": "126.100.201.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Green enough address foreign condition far say. Set face red land military.",
+        "bio": "So report million change individual. Language baby better program include ever everyone. May team Congress eye information figure season."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
