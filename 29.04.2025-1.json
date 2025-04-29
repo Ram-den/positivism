@@ -1,0 +1,25 @@
+{
+    "name": "Michaela Ho",
+    "age": 56,
+    "address": {
+        "street": "Rhodes Corner",
+        "city": "Jerryland",
+        "state": "Wyoming",
+        "zip": "50649"
+    },
+    "contact": {
+        "phone": "001-379-715-8984x74103",
+        "servicePhone": "800282001"
+    },
+    "birthday": "1969-27-06",
+    "ip": "138.6.154.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager whom off arm. Three chance color value quite every detail. Fight operation thing admit peace study Democrat.\nFoot rule identify serve mention behind. Conference career ball ground system.",
+        "bio": "Cold strong short. Effect support explain life.\nEnter generation including government. Song type see might.\nFast upon final can from service purpose. Others remain plant explain there member."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
