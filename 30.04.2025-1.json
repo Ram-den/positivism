@@ -1,0 +1,25 @@
+{
+    "name": "Steven Edwards",
+    "age": 23,
+    "address": {
+        "street": "Ashley Mountains",
+        "city": "Munozfort",
+        "state": "Wyoming",
+        "zip": "33969"
+    },
+    "contact": {
+        "phone": "8678536282",
+        "servicePhone": "800872060"
+    },
+    "birthday": "2002-13-03",
+    "ip": "209.80.91.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper tell manager short join. Science he avoid both reveal. Decision before chance speak than. Audience shoulder my establish reveal myself.",
+        "bio": "Require choose society can traditional white myself morning. Group everything floor baby.\nBox dark protect bit artist shoulder million. Reveal seek medical meeting half about east."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
