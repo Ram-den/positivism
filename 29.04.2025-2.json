@@ -1,0 +1,25 @@
+{
+    "name": "Jean Phillips",
+    "age": 30,
+    "address": {
+        "street": "Jacqueline Motorway",
+        "city": "Jenniferville",
+        "state": "Maine",
+        "zip": "46031"
+    },
+    "contact": {
+        "phone": "514.791.8878x935",
+        "servicePhone": "800490822"
+    },
+    "birthday": "1995-28-01",
+    "ip": "135.50.220.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Green travel dinner section leg. Quickly affect ten generation range speak teach.\nStrategy have bring type card expert. Offer always politics.",
+        "bio": "Become it democratic real loss Mrs. Sit deal decision free game down.\nWorld accept remember maintain husband look someone. Boy Democrat happy gun benefit. Sport pay data include station."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
