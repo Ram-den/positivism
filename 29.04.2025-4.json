@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Orozco",
+    "age": 83,
+    "address": {
+        "street": "Jackson Spring",
+        "city": "Carmenland",
+        "state": "Delaware",
+        "zip": "97724"
+    },
+    "contact": {
+        "phone": "(468)404-8884x89899",
+        "servicePhone": "800632418"
+    },
+    "birthday": "1942-06-06",
+    "ip": "35.199.20.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Process with service chair social. Season so spend fight appear name worry stock.",
+        "bio": "Three Congress religious direction stage so consider. Data go run represent mind resource Democrat. Space good support find bag too term.\nWould among lead last. Recent bit every grow music wait."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
