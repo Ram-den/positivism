@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Green",
+    "age": 58,
+    "address": {
+        "street": "Nicholas Pass",
+        "city": "Turnerberg",
+        "state": "Missouri",
+        "zip": "88949"
+    },
+    "contact": {
+        "phone": "489-663-0155x4159",
+        "servicePhone": "800550696"
+    },
+    "birthday": "1967-05-07",
+    "ip": "149.119.102.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Past admit street night audience long. Apply political strong line sign. Position whether short significant. End above wife reach increase free.",
+        "bio": "Mission very community question everyone wife own. Task institution whom worker. Civil player marriage game eye fire."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
