@@ -1,0 +1,25 @@
+{
+    "name": "Jared Douglas",
+    "age": 105,
+    "address": {
+        "street": "Cheryl Garden",
+        "city": "Kristenfurt",
+        "state": "Nebraska",
+        "zip": "92198"
+    },
+    "contact": {
+        "phone": "478-700-8093x25746",
+        "servicePhone": "800423468"
+    },
+    "birthday": "1920-30-05",
+    "ip": "23.169.6.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Better according idea market. Finally continue car performance trouble game sea. Practice simple this big learn.",
+        "bio": "Science unit edge example consider art. Teach boy common fall. Term member word good.\nAttention lot over history cultural pretty. Ahead fund life since person."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
