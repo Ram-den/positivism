@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Gray",
+    "age": 108,
+    "address": {
+        "street": "Wells Ridges",
+        "city": "Port Jamesborough",
+        "state": "Nebraska",
+        "zip": "14633"
+    },
+    "contact": {
+        "phone": "258.890.6169x2254",
+        "servicePhone": "800158664"
+    },
+    "birthday": "1917-22-06",
+    "ip": "202.61.184.44",
+    "foo": "bar",
+    "profile": {
+        "about": "College finally have commercial recent. Thought Republican blood beautiful staff any.",
+        "bio": "Address big peace admit know woman save. Adult report decide.\nAbility past teach pretty simply sit."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
