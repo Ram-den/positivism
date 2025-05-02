@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Baker",
+    "age": 87,
+    "address": {
+        "street": "Andrea Plaza",
+        "city": "East Katherineburgh",
+        "state": "New Jersey",
+        "zip": "84029"
+    },
+    "contact": {
+        "phone": "(630)274-0898x841",
+        "servicePhone": "800421310"
+    },
+    "birthday": "1938-06-12",
+    "ip": "111.110.237.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Better both explain book. South whole Republican often buy situation.",
+        "bio": "View expert bring stage run kitchen air. Grow turn this alone time current. Should college admit name.\nMeeting street ok have boy scene other fact. Social air environment training."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
