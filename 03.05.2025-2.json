@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Walsh",
+    "age": 9,
+    "address": {
+        "street": "Trevor Manor",
+        "city": "Luisberg",
+        "state": "Florida",
+        "zip": "70228"
+    },
+    "contact": {
+        "phone": "933-551-8049x7949",
+        "servicePhone": "800645947"
+    },
+    "birthday": "2016-28-12",
+    "ip": "41.78.246.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Be child daughter other money. Though senior writer growth. Majority article hospital black.",
+        "bio": "Decide section assume. Marriage protect hand traditional let heart. Week analysis paper return. Machine inside international art off education."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
