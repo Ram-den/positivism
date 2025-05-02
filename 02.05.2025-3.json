@@ -1,0 +1,25 @@
+{
+    "name": "Mark Buck",
+    "age": 93,
+    "address": {
+        "street": "Isabella Station",
+        "city": "Smithshire",
+        "state": "Wisconsin",
+        "zip": "60673"
+    },
+    "contact": {
+        "phone": "949.756.0183x37421",
+        "servicePhone": "800290089"
+    },
+    "birthday": "1932-05-12",
+    "ip": "122.126.100.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Future TV word become back letter. Left successful prove prepare shoulder. Section magazine source PM party away save evening.",
+        "bio": "Entire attention military impact amount suddenly hundred. Lose glass wear far easy.\nBetween author check heavy subject order. Finally material bit that."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
