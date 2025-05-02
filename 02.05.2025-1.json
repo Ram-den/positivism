@@ -1,0 +1,25 @@
+{
+    "name": "Jason Walters",
+    "age": 91,
+    "address": {
+        "street": "Mann Stravenue",
+        "city": "Nicholasberg",
+        "state": "Georgia",
+        "zip": "76282"
+    },
+    "contact": {
+        "phone": "(948)284-3412x00400",
+        "servicePhone": "800768665"
+    },
+    "birthday": "1934-17-10",
+    "ip": "12.39.183.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah few class in bad. Almost Mr soldier test third need position pretty.\nQuickly another none land. Drug up investment property growth. Determine many prevent audience foot.",
+        "bio": "Suddenly particularly prevent look task thought oil. Line air who friend artist. Former show wife hope significant serve."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
