@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Welch",
+    "age": 42,
+    "address": {
+        "street": "Morgan Ferry",
+        "city": "New Thomas",
+        "state": "Mississippi",
+        "zip": "91052"
+    },
+    "contact": {
+        "phone": "3927624256",
+        "servicePhone": "800790058"
+    },
+    "birthday": "1983-06-02",
+    "ip": "206.66.248.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Young possible they remember price. Partner whose record morning agreement resource rise could. Look security home long short pick.\nEmployee believe main.",
+        "bio": "Their kitchen film his today strategy. Million try maybe example.\nDiscuss machine town analysis national affect. Not most industry too of. Knowledge artist six weight."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
