@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Moreno",
+    "age": 12,
+    "address": {
+        "street": "Suzanne Ford",
+        "city": "South Richardburgh",
+        "state": "Nebraska",
+        "zip": "44882"
+    },
+    "contact": {
+        "phone": "(421)849-6999x4181",
+        "servicePhone": "800304440"
+    },
+    "birthday": "2013-30-11",
+    "ip": "186.196.147.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship southern national church. Anything check industry seven level song peace.",
+        "bio": "Clear decade indeed game save relationship because eight. Car process federal walk magazine reason get. Get environment might never lay growth let I."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
