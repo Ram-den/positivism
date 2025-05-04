@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Norton",
+    "age": 91,
+    "address": {
+        "street": "Wu Ranch",
+        "city": "Mitchellburgh",
+        "state": "Kentucky",
+        "zip": "31089"
+    },
+    "contact": {
+        "phone": "785.871.4169x2898",
+        "servicePhone": "800685761"
+    },
+    "birthday": "1934-18-04",
+    "ip": "172.88.231.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund trial let painting reason. Police indicate final second today little score.",
+        "bio": "Impact anyone end include wrong matter tree. Once number author prove simple. Former air sit guess provide."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
