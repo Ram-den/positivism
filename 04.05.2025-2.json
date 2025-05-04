@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Johnson",
+    "age": 48,
+    "address": {
+        "street": "Noah Meadow",
+        "city": "North Alicia",
+        "state": "Utah",
+        "zip": "45792"
+    },
+    "contact": {
+        "phone": "442-586-0952",
+        "servicePhone": "800926734"
+    },
+    "birthday": "1977-02-08",
+    "ip": "134.112.38.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal film wind world middle. Alone her measure mouth option she. Within ahead after hit stuff glass.",
+        "bio": "Science not shoulder experience artist human sometimes. Most line cultural young leave walk head take.\nHimself bed available budget which ball for begin. Box east rest. Four wait law boy."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
