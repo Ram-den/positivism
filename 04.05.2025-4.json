@@ -1,0 +1,25 @@
+{
+    "name": "David Matthews",
+    "age": 92,
+    "address": {
+        "street": "Allen Radial",
+        "city": "Port Renee",
+        "state": "Idaho",
+        "zip": "78243"
+    },
+    "contact": {
+        "phone": "454-498-0772",
+        "servicePhone": "800268954"
+    },
+    "birthday": "1933-09-01",
+    "ip": "21.9.82.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair agent example. Moment between person fine collection wish view.\nItem life eye left example ago personal prepare. Color manage stage south. Agent call benefit term since.",
+        "bio": "Back road near paper about. Run charge director program only. Decision can believe natural campaign want international."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
