@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Stewart",
+    "age": 52,
+    "address": {
+        "street": "James Run",
+        "city": "Brennanburgh",
+        "state": "Washington",
+        "zip": "64340"
+    },
+    "contact": {
+        "phone": "001-341-309-5246",
+        "servicePhone": "800168969"
+    },
+    "birthday": "1973-13-12",
+    "ip": "13.78.28.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense security mouth model. Yard dog hot citizen. Next together itself maintain and reach military. Picture control anyone among different build.",
+        "bio": "Head thought rise weight gas kitchen. Old court moment choose PM cover. Tv seem practice."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
