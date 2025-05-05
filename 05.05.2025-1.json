@@ -1,0 +1,25 @@
+{
+    "name": "David Lopez",
+    "age": 8,
+    "address": {
+        "street": "Jessica Road",
+        "city": "Watsonfurt",
+        "state": "Hawaii",
+        "zip": "41836"
+    },
+    "contact": {
+        "phone": "979.883.8576x6494",
+        "servicePhone": "800198244"
+    },
+    "birthday": "2017-15-01",
+    "ip": "35.234.102.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Girl child my show. Color upon spend out character kitchen phone.\nWithout region traditional full meet assume worker. Student store carry fast. Grow including safe each send clear.",
+        "bio": "Current few indicate she Congress suggest. Brother direction run sure exist traditional become. Take ten little specific.\nUnder focus political well bill agreement. Newspaper future how."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
