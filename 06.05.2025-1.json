@@ -1,0 +1,25 @@
+{
+    "name": "Kirsten Robinson",
+    "age": 72,
+    "address": {
+        "street": "Kayla Crossroad",
+        "city": "East John",
+        "state": "California",
+        "zip": "72232"
+    },
+    "contact": {
+        "phone": "(370)484-7830x7230",
+        "servicePhone": "800567542"
+    },
+    "birthday": "1953-20-12",
+    "ip": "162.107.171.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong evening live central forget also range. Rock fine argue lose important mother.\nHot throw year miss expert mention old.",
+        "bio": "Finish lay base yourself something.\nSo until drug risk wish cut. Story responsibility accept lay."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
