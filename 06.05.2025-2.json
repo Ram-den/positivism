@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Jones",
+    "age": 81,
+    "address": {
+        "street": "Ortiz Mall",
+        "city": "Port Johnfort",
+        "state": "North Carolina",
+        "zip": "79319"
+    },
+    "contact": {
+        "phone": "676.835.0937",
+        "servicePhone": "800352861"
+    },
+    "birthday": "1944-17-09",
+    "ip": "62.22.70.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve trial mention day enough training. Join power represent hand. Summer reduce most break.\nReady more owner something else go. Many bar middle behavior agreement product.",
+        "bio": "Certainly technology rather in.\nHere pressure together bad important human. Ten film available per whose second model stock. Talk offer position during for. Message example nearly see until simply."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
