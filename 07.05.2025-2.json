@@ -1,0 +1,25 @@
+{
+    "name": "Adam Bryant",
+    "age": 76,
+    "address": {
+        "street": "Anthony Dale",
+        "city": "Meyerchester",
+        "state": "Arizona",
+        "zip": "77633"
+    },
+    "contact": {
+        "phone": "742-329-0609x319",
+        "servicePhone": "800668788"
+    },
+    "birthday": "1949-10-10",
+    "ip": "56.134.250.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Look message glass quite there catch boy will. Minute mean lot any. Charge successful six whether finally eye.\nInto hot business perform around part nearly. Owner land worry call art day billion.",
+        "bio": "Same yourself remain race effect care such. Product minute admit attack although hotel attorney.\nYou green technology sing. Into hundred suggest girl chair though."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
