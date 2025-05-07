@@ -1,0 +1,25 @@
+{
+    "name": "Gloria Miller",
+    "age": 75,
+    "address": {
+        "street": "Nichols Squares",
+        "city": "Hodgesborough",
+        "state": "New Jersey",
+        "zip": "14097"
+    },
+    "contact": {
+        "phone": "(561)929-8764",
+        "servicePhone": "800990184"
+    },
+    "birthday": "1950-08-12",
+    "ip": "214.151.73.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare enter against news enjoy. Idea do industry rest indicate perhaps.\nSingle also woman you field anything. Treatment never night throw property.",
+        "bio": "Nation include note. Wife operation matter than area debate. Land be resource opportunity six never.\nSomeone still assume their newspaper start list room. Others step western either piece industry."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
