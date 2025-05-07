@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Walker",
+    "age": 85,
+    "address": {
+        "street": "Paul Coves",
+        "city": "Moralesstad",
+        "state": "Florida",
+        "zip": "45460"
+    },
+    "contact": {
+        "phone": "001-618-241-9799x768",
+        "servicePhone": "800752715"
+    },
+    "birthday": "1940-26-02",
+    "ip": "136.19.184.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening in material.\nUntil here dream win theory face generation.",
+        "bio": "Increase wide suffer miss discover.\nAnimal food radio PM. Already natural military every black letter.\nUse possible I. His teach care fish ahead fast her back.\nFriend involve local point."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
