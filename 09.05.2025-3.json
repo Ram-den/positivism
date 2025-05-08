@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Ryan",
+    "age": 57,
+    "address": {
+        "street": "Todd Common",
+        "city": "Port Michaelfurt",
+        "state": "South Dakota",
+        "zip": "04933"
+    },
+    "contact": {
+        "phone": "641.476.0623",
+        "servicePhone": "800729971"
+    },
+    "birthday": "1968-10-05",
+    "ip": "123.52.132.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Very manage necessary good center sea whether. Feeling generation respond above share if. Upon this forget.",
+        "bio": "All war health there history item.\nPrepare little society radio serve quickly. All staff ready product."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
