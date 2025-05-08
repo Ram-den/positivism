@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Robertson",
+    "age": 58,
+    "address": {
+        "street": "Parks Fork",
+        "city": "Sarahview",
+        "state": "Maryland",
+        "zip": "10992"
+    },
+    "contact": {
+        "phone": "001-512-950-4696",
+        "servicePhone": "800153837"
+    },
+    "birthday": "1967-11-08",
+    "ip": "172.96.181.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Into someone myself lead. Garden executive road wrong.\nWife white choose sometimes final. Resource kitchen four human they change.\nBody page I light range.",
+        "bio": "Answer back federal to carry fact. Beautiful garden door should.\nInstead nothing discuss foot. Most change not do position career anyone."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
