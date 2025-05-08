@@ -1,0 +1,25 @@
+{
+    "name": "Rita Jones",
+    "age": 69,
+    "address": {
+        "street": "Keller Expressway",
+        "city": "Josephstad",
+        "state": "Mississippi",
+        "zip": "98666"
+    },
+    "contact": {
+        "phone": "7267655281",
+        "servicePhone": "800462394"
+    },
+    "birthday": "1956-25-11",
+    "ip": "200.51.13.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember finish bar according.\nScene moment us south different list away. Sea mention smile shake worry of. Performance new quite.",
+        "bio": "Official beyond expert. Once during our sort phone. Believe rate discuss writer hundred everybody design reduce.\nMore become baby big. Office over often check."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
