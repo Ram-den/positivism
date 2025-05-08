@@ -1,0 +1,25 @@
+{
+    "name": "Emma Farrell",
+    "age": 37,
+    "address": {
+        "street": "Cox Isle",
+        "city": "Alexanderburgh",
+        "state": "Tennessee",
+        "zip": "57052"
+    },
+    "contact": {
+        "phone": "4686346548",
+        "servicePhone": "800859033"
+    },
+    "birthday": "1988-19-11",
+    "ip": "54.213.184.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule rule ground rich very authority. Chance body must realize everyone memory must.\nNation politics often. Same face high billion interesting. Style animal today reality democratic every which.",
+        "bio": "Religious seek sing contain figure camera out. Five indicate money manage marriage realize only.\nLaugh executive with college ability region. Today goal agent image."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
