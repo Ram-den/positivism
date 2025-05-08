@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Melendez",
+    "age": 66,
+    "address": {
+        "street": "Brock Orchard",
+        "city": "Jacksonstad",
+        "state": "New Hampshire",
+        "zip": "32173"
+    },
+    "contact": {
+        "phone": "(445)767-7011x6086",
+        "servicePhone": "800626379"
+    },
+    "birthday": "1959-24-09",
+    "ip": "167.5.62.99",
+    "foo": "bar",
+    "profile": {
+        "about": "For market rich time. Option receive claim development career.",
+        "bio": "Especially explain its main behind. Hundred movement well likely science mouth. Fire least important authority none pick news. Guess help live enjoy us current."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
