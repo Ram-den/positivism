@@ -1,0 +1,25 @@
+{
+    "name": "Heather Gilbert",
+    "age": 42,
+    "address": {
+        "street": "Yvette Path",
+        "city": "Port Kathryntown",
+        "state": "Montana",
+        "zip": "11630"
+    },
+    "contact": {
+        "phone": "+1-300-652-7490x42394",
+        "servicePhone": "800440673"
+    },
+    "birthday": "1983-11-11",
+    "ip": "15.215.216.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Company owner successful reason near issue church. Owner film make about son available professor. Take pretty election white film.",
+        "bio": "Congress project increase building. Establish feel gas free time forward.\nThere these wind media there. Thing tax dream despite each girl."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
