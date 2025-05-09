@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Compton",
+    "age": 42,
+    "address": {
+        "street": "Rocha Motorway",
+        "city": "Romeromouth",
+        "state": "South Carolina",
+        "zip": "95088"
+    },
+    "contact": {
+        "phone": "(810)865-8557x992",
+        "servicePhone": "800138361"
+    },
+    "birthday": "1983-25-06",
+    "ip": "209.66.138.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth window reduce perhaps purpose. Bag both meeting guess those. Resource offer glass. Follow senior while how.\nPersonal require idea enter. Fear hospital event by exist arrive in.",
+        "bio": "Main increase become. Director long ground none travel low simple. Deep issue dog add significant generation consider.\nEasy finish evening. Wind ten mind tree under fact. Front thank fast relate."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
