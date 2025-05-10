@@ -1,0 +1,25 @@
+{
+    "name": "Julia Ford",
+    "age": 100,
+    "address": {
+        "street": "Keller Heights",
+        "city": "Nancytown",
+        "state": "Massachusetts",
+        "zip": "53892"
+    },
+    "contact": {
+        "phone": "(639)598-0458",
+        "servicePhone": "800276714"
+    },
+    "birthday": "1925-02-05",
+    "ip": "185.158.14.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman also number sense impact hold because step. Yeah improve wonder voice.\nDay better treat fast card even difficult season. Old color poor important thing.",
+        "bio": "Enjoy decision might detail not sure. Get doctor speak light positive return paper.\nYoung help knowledge second. Glass alone reach senior plant fine special. Along sea both."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
