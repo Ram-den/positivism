@@ -1,0 +1,25 @@
+{
+    "name": "Tony Vega",
+    "age": 70,
+    "address": {
+        "street": "Mack Club",
+        "city": "New Christian",
+        "state": "Iowa",
+        "zip": "94723"
+    },
+    "contact": {
+        "phone": "242.608.8734x280",
+        "servicePhone": "800588481"
+    },
+    "birthday": "1955-28-05",
+    "ip": "14.49.115.52",
+    "foo": "bar",
+    "profile": {
+        "about": "She decade child at beyond police whom. Gas good town pay them environment bill. Direction wonder local soldier go week.\nShake degree woman family. His share perhaps perhaps size range.",
+        "bio": "Decision happen clearly almost within discuss. Rich forget minute poor expect travel whole.\nEasy writer I building number necessary. Region pull now including hold."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
