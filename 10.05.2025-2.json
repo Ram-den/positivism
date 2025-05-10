@@ -1,0 +1,25 @@
+{
+    "name": "Jean Garcia",
+    "age": 65,
+    "address": {
+        "street": "Travis Hill",
+        "city": "South Jerry",
+        "state": "Washington",
+        "zip": "37930"
+    },
+    "contact": {
+        "phone": "001-296-623-1966x9550",
+        "servicePhone": "800221451"
+    },
+    "birthday": "1960-07-10",
+    "ip": "98.16.89.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound medical watch I hit floor some.\nCommunity between participant then especially fact. Mind operation the interview issue matter building surface.",
+        "bio": "Cause let large like despite small.\nTop work easy hear. Movie citizen list on. Store today exactly after really. Course team live outside matter.\nStart enough bad thank."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
