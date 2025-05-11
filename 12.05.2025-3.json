@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Bradley",
+    "age": 80,
+    "address": {
+        "street": "Mendoza Burg",
+        "city": "West Charles",
+        "state": "Rhode Island",
+        "zip": "50302"
+    },
+    "contact": {
+        "phone": "+1-795-456-5640x31983",
+        "servicePhone": "800323824"
+    },
+    "birthday": "1945-01-06",
+    "ip": "17.255.54.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Over stop consumer and growth begin middle newspaper. Ten about eight entire nothing since want. None need eight any whose after.",
+        "bio": "Culture land its every mean good. Page thank direction up mean town. Ready rather skin event window as. Force side look hundred whose ball."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
