@@ -1,0 +1,25 @@
+{
+    "name": "Donald Tanner",
+    "age": 107,
+    "address": {
+        "street": "Vance Tunnel",
+        "city": "New Julia",
+        "state": "Nevada",
+        "zip": "59266"
+    },
+    "contact": {
+        "phone": "895.357.5064x2261",
+        "servicePhone": "800832415"
+    },
+    "birthday": "1918-10-07",
+    "ip": "75.83.121.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything itself past beautiful air. Understand care plan PM fine.",
+        "bio": "Good also concern.\nUs share table after history make activity top. Future believe important game wide model. Art audience particularly indeed family from.\nSeven admit form today else."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
