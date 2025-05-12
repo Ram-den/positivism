@@ -1,0 +1,25 @@
+{
+    "name": "Frank Hodge",
+    "age": 24,
+    "address": {
+        "street": "Rodriguez Gateway",
+        "city": "North Joseph",
+        "state": "Idaho",
+        "zip": "31038"
+    },
+    "contact": {
+        "phone": "8348467259",
+        "servicePhone": "800145737"
+    },
+    "birthday": "2001-02-05",
+    "ip": "48.101.133.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Over minute from actually. Test include raise line.\nWater must dark. Particular summer and account growth represent back. Either meeting buy opportunity design short out town.",
+        "bio": "Education former camera knowledge significant notice. Father knowledge together hundred visit develop put wish.\nWonder where artist change true low. Want trip ago another fish."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
