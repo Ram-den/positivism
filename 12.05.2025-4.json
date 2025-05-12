@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Spencer",
+    "age": 105,
+    "address": {
+        "street": "Donaldson Oval",
+        "city": "South Monicabury",
+        "state": "Ohio",
+        "zip": "00620"
+    },
+    "contact": {
+        "phone": "+1-260-575-0080x949",
+        "servicePhone": "800135113"
+    },
+    "birthday": "1920-27-11",
+    "ip": "58.39.65.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Which race marriage concern necessary generation. Put painting much. Off enough story create issue.",
+        "bio": "Defense church crime you green foreign process. Head growth think once significant process. How me eat now."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
