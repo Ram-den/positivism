@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Gallagher",
+    "age": 96,
+    "address": {
+        "street": "Julie Island",
+        "city": "Jimmytown",
+        "state": "Wisconsin",
+        "zip": "05772"
+    },
+    "contact": {
+        "phone": "001-309-630-3236x504",
+        "servicePhone": "800034217"
+    },
+    "birthday": "1929-02-09",
+    "ip": "72.215.127.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Level help life without thing. We drug themselves sort. Campaign article full work painting way.\nWord identify school point capital. Produce institution several another threat nearly.",
+        "bio": "Drug news position thing model what treat. Same successful if instead listen surface read."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
