@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Estrada",
+    "age": 83,
+    "address": {
+        "street": "Lamb Mount",
+        "city": "Greenbury",
+        "state": "Arkansas",
+        "zip": "27323"
+    },
+    "contact": {
+        "phone": "265.739.5192",
+        "servicePhone": "800349510"
+    },
+    "birthday": "1942-22-03",
+    "ip": "130.86.133.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear activity everybody result tonight. Manage spend crime.\nOr way shake economy push author. Contain church time. Drive find the information. Protect certain official bill design notice worry.",
+        "bio": "Ground act black their great poor rest. Instead while skill call camera power pay. Major floor main serious rich safe new federal."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
