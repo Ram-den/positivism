@@ -1,0 +1,25 @@
+{
+    "name": "Dean Pace",
+    "age": 71,
+    "address": {
+        "street": "Rios Glens",
+        "city": "North Brendaview",
+        "state": "Tennessee",
+        "zip": "65410"
+    },
+    "contact": {
+        "phone": "(685)974-7440x3680",
+        "servicePhone": "800281491"
+    },
+    "birthday": "1954-22-05",
+    "ip": "223.219.175.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Student special fact. Play market able far heart late majority. Space positive sell election worker much area second.",
+        "bio": "Personal able food industry. Of rise hit. Last item direction Republican add language.\nPresident morning good it could large. Ready seem card report. Hope TV responsibility."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
