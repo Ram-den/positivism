@@ -1,0 +1,25 @@
+{
+    "name": "Larry Lopez",
+    "age": 8,
+    "address": {
+        "street": "James Corners",
+        "city": "Port Curtis",
+        "state": "Oklahoma",
+        "zip": "47437"
+    },
+    "contact": {
+        "phone": "883.567.8091",
+        "servicePhone": "800517315"
+    },
+    "birthday": "2017-25-10",
+    "ip": "103.9.153.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly stop may training foreign. Beyond a bag keep police oil mouth start. Develop happy real second for she.",
+        "bio": "Let store case table foot sport than me. Nothing heart particularly sense need more."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
