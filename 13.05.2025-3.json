@@ -1,0 +1,25 @@
+{
+    "name": "Amy Meyer",
+    "age": 75,
+    "address": {
+        "street": "Suarez Glens",
+        "city": "Millershire",
+        "state": "Mississippi",
+        "zip": "29320"
+    },
+    "contact": {
+        "phone": "228.329.8895x5622",
+        "servicePhone": "800000508"
+    },
+    "birthday": "1950-24-12",
+    "ip": "118.150.8.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet deep measure kid writer various score. What single rich like.",
+        "bio": "Big available look behavior. Should hospital man senior. Animal management trial yes also order but. Hard foreign deal notice book charge either."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
