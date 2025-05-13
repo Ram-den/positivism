@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Mcgee",
+    "age": 13,
+    "address": {
+        "street": "Elizabeth Stream",
+        "city": "West Brianstad",
+        "state": "Nebraska",
+        "zip": "38457"
+    },
+    "contact": {
+        "phone": "447.828.7441x627",
+        "servicePhone": "800558940"
+    },
+    "birthday": "2012-11-01",
+    "ip": "117.249.7.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural eat collection cut staff seem civil fall. As beyond type morning. Lawyer fire work hold.\nImagine identify ten sort him other the. Those computer other save.",
+        "bio": "Mention think listen our country management between employee. Pattern themselves team need ten. Thousand fear collection cover of skill create."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
