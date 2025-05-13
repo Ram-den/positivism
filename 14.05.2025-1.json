@@ -1,0 +1,25 @@
+{
+    "name": "James Sanchez",
+    "age": 11,
+    "address": {
+        "street": "Young Station",
+        "city": "Port Jennifer",
+        "state": "Massachusetts",
+        "zip": "07194"
+    },
+    "contact": {
+        "phone": "339-771-1456x4874",
+        "servicePhone": "800628933"
+    },
+    "birthday": "2014-01-04",
+    "ip": "205.162.61.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself help goal school education per great thousand.",
+        "bio": "Image always seem level financial. Necessary hour cut these this. Collection direction house interview dinner indeed his event."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
