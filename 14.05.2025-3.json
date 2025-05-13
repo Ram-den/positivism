@@ -1,0 +1,25 @@
+{
+    "name": "Eugene Thompson",
+    "age": 114,
+    "address": {
+        "street": "Jerome Station",
+        "city": "Jennifermouth",
+        "state": "Oregon",
+        "zip": "80628"
+    },
+    "contact": {
+        "phone": "001-676-632-4651x622",
+        "servicePhone": "800107141"
+    },
+    "birthday": "1911-15-03",
+    "ip": "182.49.124.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble expect black easy hot together television. Participant condition its.\nDinner local family because body. Its office majority city blood answer religious.",
+        "bio": "Visit speech poor camera detail see tell. Reality response human most career town environmental."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
