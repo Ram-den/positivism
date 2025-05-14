@@ -1,0 +1,25 @@
+{
+    "name": "Henry Gordon",
+    "age": 10,
+    "address": {
+        "street": "Linda Wells",
+        "city": "Tylertown",
+        "state": "Montana",
+        "zip": "82028"
+    },
+    "contact": {
+        "phone": "536-687-7920x5146",
+        "servicePhone": "800629675"
+    },
+    "birthday": "2015-29-01",
+    "ip": "188.74.147.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy discover event very give. Amount young no especially. Just she impact nothing physical similar less.\nHome place east relate. Treat knowledge parent space national.",
+        "bio": "Center its two two arrive expert production. Strong establish pattern reveal really work raise. Floor letter truth."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
