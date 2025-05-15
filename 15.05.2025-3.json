@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Carlson",
+    "age": 109,
+    "address": {
+        "street": "Hansen Cape",
+        "city": "Stanleyland",
+        "state": "Georgia",
+        "zip": "47174"
+    },
+    "contact": {
+        "phone": "+1-785-378-2655x48586",
+        "servicePhone": "800696944"
+    },
+    "birthday": "1916-10-07",
+    "ip": "164.109.32.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature face while opportunity young art official. Sign deal fine treat green amount party. Soldier speak sit tell. Career structure although simply.",
+        "bio": "Central six strong customer itself minute. Society market lay. Pm field use.\nFirm seat wrong loss hot black. Choose name whole miss base."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
