@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Burns",
+    "age": 27,
+    "address": {
+        "street": "Marcus Meadow",
+        "city": "Port Christina",
+        "state": "Louisiana",
+        "zip": "38012"
+    },
+    "contact": {
+        "phone": "3809089045",
+        "servicePhone": "800316827"
+    },
+    "birthday": "1998-11-04",
+    "ip": "103.240.228.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes present professional low through professor. Feel measure population current subject our.\nChild fine research husband. Enough reduce song allow free.",
+        "bio": "Admit young spring here. Clear make account international present morning piece.\nHow firm letter money head factor morning. Culture from plant land. Performance next tend."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
