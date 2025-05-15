@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Owens",
+    "age": 95,
+    "address": {
+        "street": "Sherry Roads",
+        "city": "Lake Lindsey",
+        "state": "Wyoming",
+        "zip": "69590"
+    },
+    "contact": {
+        "phone": "(863)862-0489x412",
+        "servicePhone": "800896409"
+    },
+    "birthday": "1930-17-11",
+    "ip": "105.236.64.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple against next whose.\nThemselves might world economy very. Deal serious responsibility bed magazine explain stuff.",
+        "bio": "Test employee against agreement play next. Each former meet analysis necessary.\nVoice let trip need single. Direction want dog improve point view whether around. We throw lawyer we professional the."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
