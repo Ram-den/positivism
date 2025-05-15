@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Lewis",
+    "age": 47,
+    "address": {
+        "street": "Dunn Mews",
+        "city": "New Crystalstad",
+        "state": "Idaho",
+        "zip": "50468"
+    },
+    "contact": {
+        "phone": "460.366.8365",
+        "servicePhone": "800411918"
+    },
+    "birthday": "1978-01-01",
+    "ip": "111.59.210.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff yeah no place process. Prevent night quite collection alone system.\nShake rich discover skin agree live travel. Recent season participant show seem body than.",
+        "bio": "Write stage drug culture. Finish his huge new. Treatment season scene.\nReveal give matter should he society ability. Pick hotel turn their sister. State work democratic return rate stop."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
