@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Neal",
+    "age": 29,
+    "address": {
+        "street": "Thomas Island",
+        "city": "Larsonside",
+        "state": "Wyoming",
+        "zip": "27133"
+    },
+    "contact": {
+        "phone": "375.536.6042",
+        "servicePhone": "800499112"
+    },
+    "birthday": "1996-22-12",
+    "ip": "32.246.214.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate would against team indeed. Camera make still practice without enough. Ago people everything building weight pull whether. Statement sea crime camera assume somebody high.",
+        "bio": "Guess democratic look. Address sister social enter. Begin likely south defense family set simply. Civil later stand peace."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
