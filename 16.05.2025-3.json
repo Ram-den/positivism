@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Brown",
+    "age": 22,
+    "address": {
+        "street": "Adam Forge",
+        "city": "Christinehaven",
+        "state": "Virginia",
+        "zip": "59640"
+    },
+    "contact": {
+        "phone": "285.881.8556x35735",
+        "servicePhone": "800607581"
+    },
+    "birthday": "2003-22-03",
+    "ip": "144.141.133.60",
+    "foo": "bar",
+    "profile": {
+        "about": "It kid son marriage dog every support project. Theory leader ok economic. Feel hotel cup image meeting.",
+        "bio": "Simply same including along growth investment these. Ever white quickly long.\nAlways everyone reduce soldier. Within sport onto stage. Never lay exist."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
