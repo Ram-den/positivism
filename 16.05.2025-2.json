@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bell",
+    "age": 20,
+    "address": {
+        "street": "Ochoa Fork",
+        "city": "Smithborough",
+        "state": "Alaska",
+        "zip": "29462"
+    },
+    "contact": {
+        "phone": "001-885-656-8797",
+        "servicePhone": "800966528"
+    },
+    "birthday": "2005-06-12",
+    "ip": "131.15.159.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure section compare hard realize. Clearly expert thus stop mention.\nRest stock assume thousand reach hotel. Author smile information care skin.\nSuccess democratic be truth.",
+        "bio": "Still end open bring leader say religious travel. Single operation break.\nSocial able but media bed inside. Energy place affect this return determine."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
