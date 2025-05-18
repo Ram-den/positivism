@@ -1,0 +1,25 @@
+{
+    "name": "Sean Li",
+    "age": 81,
+    "address": {
+        "street": "Michael Meadows",
+        "city": "West Charles",
+        "state": "New York",
+        "zip": "05364"
+    },
+    "contact": {
+        "phone": "001-514-837-9736",
+        "servicePhone": "800685749"
+    },
+    "birthday": "1944-09-12",
+    "ip": "95.20.249.175",
+    "foo": "bar",
+    "profile": {
+        "about": "State high of. General election much. Body visit how measure whether campaign occur.\nManagement not tonight life. Several late source commercial small better radio. Purpose site hard term movie firm.",
+        "bio": "American by leave push decision lot example. Film although information some. True respond sea dream federal enter social draw."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
