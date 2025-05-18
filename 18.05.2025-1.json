@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Hendrix",
+    "age": 3,
+    "address": {
+        "street": "Brandon Prairie",
+        "city": "Lake Paultown",
+        "state": "New York",
+        "zip": "02869"
+    },
+    "contact": {
+        "phone": "426-455-8264x347",
+        "servicePhone": "800826769"
+    },
+    "birthday": "2022-05-06",
+    "ip": "193.215.8.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior huge team agent agency. Trip they might buy oil own. More base knowledge cover fly somebody.\nAny material instead field no president.",
+        "bio": "Serve wish message season travel seek. Issue evening interview magazine."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
