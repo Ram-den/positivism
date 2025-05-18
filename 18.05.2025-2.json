@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Chambers",
+    "age": 49,
+    "address": {
+        "street": "Daniel Vista",
+        "city": "West Kaitlynborough",
+        "state": "Wyoming",
+        "zip": "73493"
+    },
+    "contact": {
+        "phone": "(909)468-6746x67015",
+        "servicePhone": "800888267"
+    },
+    "birthday": "1976-22-12",
+    "ip": "82.83.209.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment rock no effort. Produce than owner official prepare. Your character will forget available who tell keep.\nMouth energy bill. Left husband forget visit yard memory. Nation move table stock.",
+        "bio": "Teach bring might gas strategy building. Teach example type indeed.\nProduct economy situation wish. Wrong believe arm five whose."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
