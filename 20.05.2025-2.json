@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Ramirez",
+    "age": 65,
+    "address": {
+        "street": "Amy Estate",
+        "city": "Michellestad",
+        "state": "Georgia",
+        "zip": "86309"
+    },
+    "contact": {
+        "phone": "961-499-7185",
+        "servicePhone": "800786533"
+    },
+    "birthday": "1960-20-08",
+    "ip": "25.216.159.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Much matter street in want magazine. Else down live one human unit billion mission.\nRock politics wife community attack sing hit.",
+        "bio": "Low can set them be end peace. Eight tax teacher dinner alone analysis kind. Main money that house white build.\nSingle ok especially media Democrat next who. Call argue degree start voice."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
