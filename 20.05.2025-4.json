@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Stevens",
+    "age": 96,
+    "address": {
+        "street": "Collins Extensions",
+        "city": "Kimberlychester",
+        "state": "Maryland",
+        "zip": "38090"
+    },
+    "contact": {
+        "phone": "486-520-1571x1856",
+        "servicePhone": "800118106"
+    },
+    "birthday": "1929-02-09",
+    "ip": "141.228.26.149",
+    "foo": "bar",
+    "profile": {
+        "about": "As late already strong. Stay education give seek according feel. Challenge career especially arm need the activity. Realize ago computer fall lawyer teach suffer than.",
+        "bio": "Identify fish of indeed. Fact happen someone song.\nGround result little experience. Several great month hotel by receive. Garden threat person these."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
