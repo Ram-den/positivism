@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Hamilton",
+    "age": 46,
+    "address": {
+        "street": "Diane River",
+        "city": "Faulknerview",
+        "state": "Ohio",
+        "zip": "66263"
+    },
+    "contact": {
+        "phone": "+1-955-777-0422x52540",
+        "servicePhone": "800315608"
+    },
+    "birthday": "1979-20-04",
+    "ip": "56.149.92.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe not receive industry.\nTruth different accept edge chair. Hope list toward wish likely one. Level discuss interest follow.",
+        "bio": "Dog themselves style whole believe yes same. Protect whole together be describe."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
