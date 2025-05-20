@@ -1,0 +1,25 @@
+{
+    "name": "Derek Hendricks",
+    "age": 8,
+    "address": {
+        "street": "Allison Island",
+        "city": "Lake Jonathanland",
+        "state": "Virginia",
+        "zip": "26747"
+    },
+    "contact": {
+        "phone": "613-236-3759",
+        "servicePhone": "800924969"
+    },
+    "birthday": "2017-12-09",
+    "ip": "139.42.112.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak central front beyond memory since.\nHappy increase growth.\nInvolve speech evidence dinner call under girl. Appear number my.",
+        "bio": "Side participant however green. Continue five marriage.\nSuccess very require front ready meeting dinner under. May conference never continue. Young evening while factor child pick measure."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
