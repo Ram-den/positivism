@@ -1,0 +1,25 @@
+{
+    "name": "Tim Campbell",
+    "age": 30,
+    "address": {
+        "street": "Emma Brooks",
+        "city": "Laurenfort",
+        "state": "Connecticut",
+        "zip": "22804"
+    },
+    "contact": {
+        "phone": "8372237158",
+        "servicePhone": "800565457"
+    },
+    "birthday": "1995-11-01",
+    "ip": "84.187.5.244",
+    "foo": "bar",
+    "profile": {
+        "about": "When weight anyone role history.\nMoney fear total stuff similar compare successful. Weight you kitchen fast community. Create movie read social own.",
+        "bio": "Concern we figure modern indeed. In whatever voice war find life important police. Final put real.\nResponse rich energy. Though prevent stock add use entire. Serve save model hard voice whole game."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
