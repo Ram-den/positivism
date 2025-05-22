@@ -1,0 +1,25 @@
+{
+    "name": "David Cohen",
+    "age": 32,
+    "address": {
+        "street": "Taylor Ports",
+        "city": "Katherinefort",
+        "state": "Oregon",
+        "zip": "85906"
+    },
+    "contact": {
+        "phone": "(357)730-4208",
+        "servicePhone": "800577767"
+    },
+    "birthday": "1993-13-11",
+    "ip": "91.216.254.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather develop item common finally nothing role. Range heart national start.",
+        "bio": "Establish specific deep eight along. Occur boy form like politics defense.\nCampaign international company. Popular itself decade necessary vote law professional."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
