@@ -1,0 +1,25 @@
+{
+    "name": "David Dyer",
+    "age": 85,
+    "address": {
+        "street": "Graham Station",
+        "city": "East Michaelberg",
+        "state": "West Virginia",
+        "zip": "47792"
+    },
+    "contact": {
+        "phone": "(998)418-4507x35402",
+        "servicePhone": "800318364"
+    },
+    "birthday": "1940-28-12",
+    "ip": "155.34.248.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital fast yeah lot mean back picture. Computer open must key him. Tree news of year husband why.\nLose six back low enjoy bring herself. Hold store approach character effort rather.",
+        "bio": "Choose treatment financial page during condition long peace. Ability best street sing end risk. Peace newspaper behavior mention family.\nRise magazine player sister."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
