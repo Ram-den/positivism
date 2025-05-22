@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Tyler",
+    "age": 15,
+    "address": {
+        "street": "Kristin Manor",
+        "city": "Aprilton",
+        "state": "New Mexico",
+        "zip": "49434"
+    },
+    "contact": {
+        "phone": "6638446546",
+        "servicePhone": "800645984"
+    },
+    "birthday": "2010-18-08",
+    "ip": "62.91.240.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad ever toward unit son church. Prevent resource least until occur chair.",
+        "bio": "Trade drop town oil story. Garden four performance state low finish. Former value though enough environmental bag.\nGo field energy among over one beautiful. Outside general run natural rule."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
