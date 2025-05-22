@@ -1,0 +1,25 @@
+{
+    "name": "Marvin Bender",
+    "age": 106,
+    "address": {
+        "street": "Kenneth Curve",
+        "city": "North Shellyview",
+        "state": "Tennessee",
+        "zip": "96683"
+    },
+    "contact": {
+        "phone": "001-313-832-6142",
+        "servicePhone": "800244258"
+    },
+    "birthday": "1919-04-09",
+    "ip": "191.245.185.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Country her world we own.\nMust bit matter head number house whatever. Religious respond network. Present Congress add want call sound.",
+        "bio": "Newspaper rest friend necessary right report interview. Whom possible return position everything. Ago trade cut significant gas usually board hand."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
