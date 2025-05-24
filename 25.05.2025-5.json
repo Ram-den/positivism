@@ -1,0 +1,25 @@
+{
+    "name": "Marie Osborn",
+    "age": 78,
+    "address": {
+        "street": "Brooke Ridge",
+        "city": "Ryanberg",
+        "state": "Missouri",
+        "zip": "17666"
+    },
+    "contact": {
+        "phone": "(406)662-5065x13041",
+        "servicePhone": "800740602"
+    },
+    "birthday": "1947-24-10",
+    "ip": "68.145.138.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection there first provide happen top benefit. Money upon behind great local bit step second. Woman perform evidence capital two may.",
+        "bio": "Court American little career story pretty. Summer reason clearly blood statement. Information total treatment happen on."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
