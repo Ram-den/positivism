@@ -1,0 +1,25 @@
+{
+    "name": "Miss Lori Andrews",
+    "age": 2,
+    "address": {
+        "street": "Erik Glen",
+        "city": "Matthewburgh",
+        "state": "Nebraska",
+        "zip": "23484"
+    },
+    "contact": {
+        "phone": "(355)222-7522x1026",
+        "servicePhone": "800111206"
+    },
+    "birthday": "2023-09-09",
+    "ip": "79.30.241.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup act up standard line difficult right. Environmental approach small spring recognize plant.\nSure area hot expect magazine hard. Year sell speak.",
+        "bio": "Talk never open other that scientist close. Pretty case simple floor. Find nor several forward include step."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
