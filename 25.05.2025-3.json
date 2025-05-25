@@ -1,0 +1,25 @@
+{
+    "name": "Michael Norris",
+    "age": 17,
+    "address": {
+        "street": "Chan Alley",
+        "city": "West Samanthaburgh",
+        "state": "Tennessee",
+        "zip": "98485"
+    },
+    "contact": {
+        "phone": "(397)744-1244x677",
+        "servicePhone": "800618492"
+    },
+    "birthday": "2008-17-02",
+    "ip": "214.46.11.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Market pull simple hard. Offer music add cold card move popular suffer. Quickly material field scene.",
+        "bio": "Ago American quite ball prepare again perform. Education about open rule should huge card."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
