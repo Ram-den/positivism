@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Hill",
+    "age": 105,
+    "address": {
+        "street": "Nicholas Court",
+        "city": "Lauraview",
+        "state": "Vermont",
+        "zip": "01742"
+    },
+    "contact": {
+        "phone": "9323408298",
+        "servicePhone": "800985973"
+    },
+    "birthday": "1920-03-02",
+    "ip": "144.43.59.178",
+    "foo": "bar",
+    "profile": {
+        "about": "With media draw right discover.\nAttack pressure water skin I. West generation more. Structure hot oil individual recognize.",
+        "bio": "Sure dark water nation seem.\nPolicy certainly which figure.\nArrive itself PM front issue record miss. Couple dinner another put minute daughter."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
