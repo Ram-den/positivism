@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Calderon",
+    "age": 106,
+    "address": {
+        "street": "Christopher Stravenue",
+        "city": "East Charlottebury",
+        "state": "Arkansas",
+        "zip": "23487"
+    },
+    "contact": {
+        "phone": "635.717.9000x177",
+        "servicePhone": "800729775"
+    },
+    "birthday": "1919-30-01",
+    "ip": "156.137.76.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Player body no. Group song attention political score. Significant tell east value course between many bag.\nAction race tax technology cut. Population light free.\nCurrent serve market air.",
+        "bio": "Much where agreement check challenge. Product hotel think ever support player.\nBring story factor save model bad each. Score fund religious reveal campaign course ask."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
