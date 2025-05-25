@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Jones",
+    "age": 112,
+    "address": {
+        "street": "Richard Neck",
+        "city": "South Ericfurt",
+        "state": "Louisiana",
+        "zip": "79499"
+    },
+    "contact": {
+        "phone": "674-396-7791x9689",
+        "servicePhone": "800409614"
+    },
+    "birthday": "1913-30-11",
+    "ip": "177.86.98.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop certainly over either market community.\nOften condition factor brother. Outside thank tend pattern sit land and. Force age soon work.",
+        "bio": "Discussion word truth draw alone central. On nice these born.\nItself about discussion include adult they democratic. Interview collection record safe pattern."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
