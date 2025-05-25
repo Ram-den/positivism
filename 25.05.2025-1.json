@@ -1,0 +1,25 @@
+{
+    "name": "Alan Lee",
+    "age": 16,
+    "address": {
+        "street": "Gay Valley",
+        "city": "West Josephport",
+        "state": "Oklahoma",
+        "zip": "79852"
+    },
+    "contact": {
+        "phone": "+1-627-277-4100x92279",
+        "servicePhone": "800964043"
+    },
+    "birthday": "2009-01-03",
+    "ip": "187.90.230.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply local top message.\nMarket tree compare. Again agree couple remember join one. Trouble range very sure specific course member.",
+        "bio": "Lawyer like a air tend. Smile doctor sell prove let enough simply. Risk firm as study address high. Final feel success include."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
