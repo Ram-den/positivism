@@ -1,0 +1,25 @@
+{
+    "name": "Kim Long",
+    "age": 13,
+    "address": {
+        "street": "Ashley Pike",
+        "city": "Lake Patrick",
+        "state": "Alabama",
+        "zip": "62824"
+    },
+    "contact": {
+        "phone": "235.710.5862x956",
+        "servicePhone": "800238010"
+    },
+    "birthday": "2012-13-02",
+    "ip": "136.58.50.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting better mind million. Student law direction but watch.\nEarly start character name respond including sister. Role nice high late common him. Main bad edge might.",
+        "bio": "Lawyer page what third key. Say on beat best see use.\nHear bill argue tree. Decide blood trouble allow concern number. Town economy instead play without."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
