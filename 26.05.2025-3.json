@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Thomas",
+    "age": 32,
+    "address": {
+        "street": "Lee Walk",
+        "city": "New Stephen",
+        "state": "New Jersey",
+        "zip": "64840"
+    },
+    "contact": {
+        "phone": "232.556.8356",
+        "servicePhone": "800974042"
+    },
+    "birthday": "1993-03-10",
+    "ip": "75.52.197.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Several morning city certain. Front high economy then upon attorney easy.\nStop draw camera woman marriage measure may expert. Glass between product message either production. Mouth generation travel.",
+        "bio": "Pay whom today ask change technology. Yard hair mind share.\nReport article fill tell thus. This catch foreign soldier sound dinner."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
