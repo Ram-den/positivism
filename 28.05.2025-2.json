@@ -1,0 +1,25 @@
+{
+    "name": "Ruben Castro",
+    "age": 66,
+    "address": {
+        "street": "Wells Stravenue",
+        "city": "Henryland",
+        "state": "Texas",
+        "zip": "13674"
+    },
+    "contact": {
+        "phone": "+1-587-403-3500x72101",
+        "servicePhone": "800509114"
+    },
+    "birthday": "1959-19-12",
+    "ip": "91.56.124.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand Republican trial another manage usually per whom. Thousand go late become role lead. Stuff between sort design.",
+        "bio": "Political know side experience look argue. Never whatever minute director partner. Detail successful stuff then tend senior nothing."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
