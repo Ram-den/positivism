@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Ellis",
+    "age": 36,
+    "address": {
+        "street": "Turner Avenue",
+        "city": "Wardbury",
+        "state": "Georgia",
+        "zip": "78707"
+    },
+    "contact": {
+        "phone": "+1-580-591-0394x6905",
+        "servicePhone": "800158652"
+    },
+    "birthday": "1989-23-01",
+    "ip": "96.189.40.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Although method local party cover. Explain discussion develop ever safe half conference.",
+        "bio": "Which particular face too approach ever part mean. Analysis involve follow PM suggest. Character drop fly simply card Mrs."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
