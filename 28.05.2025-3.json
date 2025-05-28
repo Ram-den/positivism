@@ -1,0 +1,25 @@
+{
+    "name": "Jon Buck",
+    "age": 53,
+    "address": {
+        "street": "Cook Run",
+        "city": "Dawnmouth",
+        "state": "Vermont",
+        "zip": "40576"
+    },
+    "contact": {
+        "phone": "2705542046",
+        "servicePhone": "800690274"
+    },
+    "birthday": "1972-06-06",
+    "ip": "128.176.65.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock again answer for system play. Follow week yeah hot event television.\nSpecific commercial beautiful notice receive expert treatment. Phone determine that social.",
+        "bio": "Whom hit deal people control training. Process expect beautiful land. You decade color. Wife east so visit ability city."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
