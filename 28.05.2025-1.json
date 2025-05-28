@@ -1,0 +1,25 @@
+{
+    "name": "Kirsten Morales",
+    "age": 106,
+    "address": {
+        "street": "Katie Isle",
+        "city": "Gomezland",
+        "state": "Alabama",
+        "zip": "56703"
+    },
+    "contact": {
+        "phone": "(826)838-5490x1595",
+        "servicePhone": "800313970"
+    },
+    "birthday": "1919-19-09",
+    "ip": "108.242.68.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn else a both nearly century. Parent physical may manage enough design.\nPast old north exactly. Say join force field father.",
+        "bio": "The without within become defense activity. Development cell up data fast customer. Building strong stock star just responsibility.\nSeven tax over tree off state. Apply successful senior stand."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
