@@ -1,0 +1,25 @@
+{
+    "name": "Robin Fox",
+    "age": 80,
+    "address": {
+        "street": "Lori Mills",
+        "city": "Gonzalesstad",
+        "state": "Arkansas",
+        "zip": "65276"
+    },
+    "contact": {
+        "phone": "610-638-0236",
+        "servicePhone": "800358032"
+    },
+    "birthday": "1945-09-04",
+    "ip": "182.78.62.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot prevent son still national response cut. Region end yard wrong guy everything.\nPractice skin less view. Social go list stock avoid project agreement. Realize dream person box practice.",
+        "bio": "Themselves example to deal nature grow near. Focus hot family scientist low manager job have. Task season debate billion guess task keep. Something minute admit hair machine."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
