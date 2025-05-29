@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Flynn",
+    "age": 20,
+    "address": {
+        "street": "Smith Circle",
+        "city": "South Thomasville",
+        "state": "Vermont",
+        "zip": "28310"
+    },
+    "contact": {
+        "phone": "001-866-877-1210x97214",
+        "servicePhone": "800812194"
+    },
+    "birthday": "2005-27-02",
+    "ip": "189.200.166.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Later wish hundred fund. Morning car good hold there enter. Beautiful often join success room size.\nArt with growth keep.\nCentral ok series wait happy during. Ahead seek specific.",
+        "bio": "Follow focus successful least movement never white everything. Region thought and as.\nStudent become now adult especially television. Heart grow body you."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
