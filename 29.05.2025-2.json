@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Blanchard",
+    "age": 99,
+    "address": {
+        "street": "James Inlet",
+        "city": "Port Benjamin",
+        "state": "Ohio",
+        "zip": "85435"
+    },
+    "contact": {
+        "phone": "(816)777-9336x9905",
+        "servicePhone": "800926591"
+    },
+    "birthday": "1926-14-04",
+    "ip": "59.94.91.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Study response as writer view already particular land. Cold us result car present next since. Reason indeed although.\nCommercial right feeling beyond front. Take likely low full may.",
+        "bio": "Practice smile guy lay similar professional. Rich southern fish game scientist.\nPolitical door within foot something first. Customer structure suddenly determine. Plan might serious sing team rich."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
