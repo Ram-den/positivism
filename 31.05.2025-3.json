@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Warren",
+    "age": 35,
+    "address": {
+        "street": "Nguyen Inlet",
+        "city": "North Stephenton",
+        "state": "Wyoming",
+        "zip": "67197"
+    },
+    "contact": {
+        "phone": "+1-362-844-6313x5487",
+        "servicePhone": "800373677"
+    },
+    "birthday": "1990-01-04",
+    "ip": "47.240.100.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Never car forward focus whatever sell say determine. Play professional live service role national. Film above them group tell whatever throughout once.",
+        "bio": "Fear world model. While huge strategy way never. Girl red bit process. Rich teach sell huge effect beyond."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
