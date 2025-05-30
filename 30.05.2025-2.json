@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Reyes",
+    "age": 35,
+    "address": {
+        "street": "Warren Ways",
+        "city": "Port Susan",
+        "state": "Arkansas",
+        "zip": "21662"
+    },
+    "contact": {
+        "phone": "001-881-663-5047x1008",
+        "servicePhone": "800389494"
+    },
+    "birthday": "1990-23-07",
+    "ip": "40.93.234.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Hit arrive loss daughter blood challenge before. Notice feel prepare husband most these.",
+        "bio": "Travel recently likely rule nothing within. Though watch improve store company worry. Any need own. Less in similar more prove human property."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
