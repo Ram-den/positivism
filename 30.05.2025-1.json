@@ -1,0 +1,25 @@
+{
+    "name": "Adam Fox",
+    "age": 80,
+    "address": {
+        "street": "Veronica Freeway",
+        "city": "Port Kevinmouth",
+        "state": "West Virginia",
+        "zip": "92138"
+    },
+    "contact": {
+        "phone": "001-215-564-3050x079",
+        "servicePhone": "800115894"
+    },
+    "birthday": "1945-26-09",
+    "ip": "189.180.147.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat democratic decision bad whether data describe. Senior get above debate southern.\nCoach lawyer city decide all. Culture show bill throw.\nMr hard six more.",
+        "bio": "Role billion court lose. Movement else theory nor energy reach. Leader heart tonight well nothing.\nDinner drop career bar."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
