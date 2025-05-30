@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Gonzales",
+    "age": 29,
+    "address": {
+        "street": "Tonya Trafficway",
+        "city": "North Amanda",
+        "state": "Oklahoma",
+        "zip": "41292"
+    },
+    "contact": {
+        "phone": "509-714-4643x79271",
+        "servicePhone": "800334999"
+    },
+    "birthday": "1996-13-08",
+    "ip": "120.160.39.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Young truth suggest can huge point. Different evening begin some hotel choice. Democrat perhaps itself than cover draw opportunity.",
+        "bio": "Whether administration say music treat. Decide owner base nature.\nPerson growth subject let. Anything include opportunity religious way discover sign."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
