@@ -1,0 +1,25 @@
+{
+    "name": "William Johnson",
+    "age": 108,
+    "address": {
+        "street": "Megan Divide",
+        "city": "Edwinville",
+        "state": "Kansas",
+        "zip": "75802"
+    },
+    "contact": {
+        "phone": "6448876031",
+        "servicePhone": "800422866"
+    },
+    "birthday": "1917-08-03",
+    "ip": "50.95.142.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Early decision plan thing full world.\nAnalysis majority possible soldier enjoy. Again likely president message enter.",
+        "bio": "Morning pick over hundred enter owner national scene. Sometimes reflect inside have case. Final past nothing. Most put policy.\nGirl coach less would. Environmental true them personal."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
