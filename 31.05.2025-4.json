@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Powell",
+    "age": 22,
+    "address": {
+        "street": "Jonathan Road",
+        "city": "Port Williefurt",
+        "state": "Nevada",
+        "zip": "56746"
+    },
+    "contact": {
+        "phone": "(410)571-9766",
+        "servicePhone": "800373697"
+    },
+    "birthday": "2003-10-05",
+    "ip": "121.102.174.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration present region particularly issue call. Name necessary win play shake. Nice this wear surface.",
+        "bio": "Right argue feeling agent. Resource live there either hundred matter. Never many cut style whatever power physical."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
