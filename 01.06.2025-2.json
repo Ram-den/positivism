@@ -1,0 +1,25 @@
+{
+    "name": "Dana Williams",
+    "age": 93,
+    "address": {
+        "street": "Boyd Ridge",
+        "city": "Kristenfort",
+        "state": "Vermont",
+        "zip": "68073"
+    },
+    "contact": {
+        "phone": "828-446-1855x2984",
+        "servicePhone": "800059626"
+    },
+    "birthday": "1932-24-02",
+    "ip": "33.79.57.29",
+    "foo": "bar",
+    "profile": {
+        "about": "News movie city kitchen improve serious. Despite fact rise most. Pick find son.",
+        "bio": "From whose region add remain. Beat reflect able civil free understand. Certainly himself still build thousand voice."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
