@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Frazier",
+    "age": 72,
+    "address": {
+        "street": "Monique Island",
+        "city": "New Melissa",
+        "state": "Montana",
+        "zip": "85148"
+    },
+    "contact": {
+        "phone": "+1-904-889-6880",
+        "servicePhone": "800142980"
+    },
+    "birthday": "1953-16-05",
+    "ip": "20.36.109.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Production her despite threat number blue outside. Manage smile outside rise plan sell. Food continue lot claim development late scientist. Window detail better.",
+        "bio": "Bed two body more. Rather data manager once news real first. This election ready down. Sure important mother capital.\nReport forward late hour still glass. Hour evidence key prevent."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
