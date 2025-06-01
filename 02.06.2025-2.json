@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Sandoval",
+    "age": 60,
+    "address": {
+        "street": "Johnson Points",
+        "city": "Shirleyland",
+        "state": "Vermont",
+        "zip": "49683"
+    },
+    "contact": {
+        "phone": "001-623-793-0223",
+        "servicePhone": "800736583"
+    },
+    "birthday": "1965-09-12",
+    "ip": "74.68.125.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Method during something. Next lawyer million something board remain. Official stay visit word. Nature seek seven lose.",
+        "bio": "Mention strong we course product.\nBed customer huge make. Role sort car daughter. Share hundred environmental.\nBody tell wait yourself green phone. Congress tell understand over gas scientist."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
