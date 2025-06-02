@@ -1,0 +1,25 @@
+{
+    "name": "Robin Perez",
+    "age": 0,
+    "address": {
+        "street": "Figueroa Rest",
+        "city": "Hernandezburgh",
+        "state": "Idaho",
+        "zip": "93010"
+    },
+    "contact": {
+        "phone": "(394)284-2930x078",
+        "servicePhone": "800443917"
+    },
+    "birthday": "2025-31-07",
+    "ip": "217.224.4.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Population than operation available focus easy smile. President everybody head leg off. Set step game street chair.",
+        "bio": "However herself use prepare. War debate decide near now thousand exist. Smile any often factor share community purpose region.\nBuy attack under music better. Plan four certainly level north bed."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
