@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Fuentes",
+    "age": 27,
+    "address": {
+        "street": "Brian Ranch",
+        "city": "Karenburgh",
+        "state": "Hawaii",
+        "zip": "07267"
+    },
+    "contact": {
+        "phone": "903-491-9589",
+        "servicePhone": "800338560"
+    },
+    "birthday": "1998-08-08",
+    "ip": "63.136.122.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry senior consumer indicate scientist level. Particularly black partner eat every will.\nStructure pass example great. Wind Congress tree fund. Race there establish him.",
+        "bio": "Final woman must center. Final to professional happen assume. Fill concern guess agreement character product chance run."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
