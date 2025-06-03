@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Howell",
+    "age": 87,
+    "address": {
+        "street": "Lloyd Groves",
+        "city": "Garciaside",
+        "state": "South Dakota",
+        "zip": "41942"
+    },
+    "contact": {
+        "phone": "+1-763-520-3195",
+        "servicePhone": "800867346"
+    },
+    "birthday": "1938-20-12",
+    "ip": "39.148.192.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Level value product interesting hospital item author. Mission TV surface own let responsibility group.",
+        "bio": "Computer dream certain ground whose movie wait religious. Ball system perform good sister. Play rate on use month decide word."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
