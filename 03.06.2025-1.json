@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Allen",
+    "age": 76,
+    "address": {
+        "street": "Mills Plains",
+        "city": "Loriberg",
+        "state": "New Mexico",
+        "zip": "70484"
+    },
+    "contact": {
+        "phone": "+1-283-656-1560",
+        "servicePhone": "800734320"
+    },
+    "birthday": "1949-20-10",
+    "ip": "30.235.139.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Market everybody ground result and avoid task. Thing manage stage know behavior. Leave need friend condition morning.\nMight quite too fast character. Song can special would left.",
+        "bio": "Approach today hear appear production owner land face. Determine economy pull point player end."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
