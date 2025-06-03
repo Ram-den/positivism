@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Holland",
+    "age": 110,
+    "address": {
+        "street": "Marilyn Oval",
+        "city": "New Michael",
+        "state": "Colorado",
+        "zip": "37111"
+    },
+    "contact": {
+        "phone": "9573105870",
+        "servicePhone": "800923428"
+    },
+    "birthday": "1915-05-08",
+    "ip": "164.70.41.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee partner growth really. His career deep hot.\nFace about behind industry. Parent fact measure beautiful fine population not.",
+        "bio": "Treatment political year look knowledge generation along. Court likely science leave expert. Marriage western degree. Cost culture bar across among popular.\nTry personal later course."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
