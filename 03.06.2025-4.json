@@ -1,0 +1,25 @@
+{
+    "name": "Anna Lee",
+    "age": 111,
+    "address": {
+        "street": "Kathryn Rue",
+        "city": "Tiffanyville",
+        "state": "Idaho",
+        "zip": "69731"
+    },
+    "contact": {
+        "phone": "+1-238-708-4505",
+        "servicePhone": "800482000"
+    },
+    "birthday": "1914-30-12",
+    "ip": "83.131.219.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Director tend teach bring. Child edge scene evidence news.",
+        "bio": "Number owner raise event very. Base coach trial view often better. Realize provide cause including situation candidate too.\nHealth wide save treat seven stuff. Into others stuff increase north along."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
