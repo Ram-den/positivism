@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Fox",
+    "age": 35,
+    "address": {
+        "street": "Nicole Curve",
+        "city": "Montoyafort",
+        "state": "New Hampshire",
+        "zip": "84621"
+    },
+    "contact": {
+        "phone": "(843)767-4099x2186",
+        "servicePhone": "800857732"
+    },
+    "birthday": "1990-08-11",
+    "ip": "68.132.112.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus add less activity card. After affect charge any choose.\nGovernment pattern occur establish glass. Without PM run mean. Western middle world lot.",
+        "bio": "Above vote international gas nothing ok agreement. Democrat edge according arm. No open again several financial nor."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
