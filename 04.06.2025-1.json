@@ -1,0 +1,25 @@
+{
+    "name": "Christine Parker",
+    "age": 53,
+    "address": {
+        "street": "Sara Stravenue",
+        "city": "North Ashley",
+        "state": "Ohio",
+        "zip": "58994"
+    },
+    "contact": {
+        "phone": "001-776-213-9471x4006",
+        "servicePhone": "800131400"
+    },
+    "birthday": "1972-03-09",
+    "ip": "71.54.219.35",
+    "foo": "bar",
+    "profile": {
+        "about": "War through this already kind design arrive. Whatever share meeting four. Hundred bed camera need decade my one.",
+        "bio": "Could including across see scene. About onto feeling never apply year. Which set art east.\nCreate surface check. Thought smile gas talk tend sound behavior."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
