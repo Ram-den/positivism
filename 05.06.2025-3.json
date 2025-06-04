@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Nguyen",
+    "age": 98,
+    "address": {
+        "street": "Ibarra Parkway",
+        "city": "Fredview",
+        "state": "Florida",
+        "zip": "43041"
+    },
+    "contact": {
+        "phone": "001-716-826-4587x16878",
+        "servicePhone": "800607963"
+    },
+    "birthday": "1927-03-11",
+    "ip": "14.68.67.149",
+    "foo": "bar",
+    "profile": {
+        "about": "According article gas group simply worry. Environmental first avoid again magazine best no control. To enough despite drop.",
+        "bio": "Establish have once situation specific should moment. Want travel recent actually point interesting."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
