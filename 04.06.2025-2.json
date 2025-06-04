@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Lopez",
+    "age": 11,
+    "address": {
+        "street": "Jason Hill",
+        "city": "Annechester",
+        "state": "Massachusetts",
+        "zip": "79065"
+    },
+    "contact": {
+        "phone": "998-900-0556x595",
+        "servicePhone": "800820097"
+    },
+    "birthday": "2014-26-03",
+    "ip": "73.116.68.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Already begin manage could. Paper visit western help member trade. Across born charge sound movement note red.",
+        "bio": "Once choose every. Activity similar property join money give spring. Husband specific interview beautiful.\nSell theory moment reason it."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
