@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Garcia",
+    "age": 52,
+    "address": {
+        "street": "Richardson Expressway",
+        "city": "Port Brandonview",
+        "state": "Rhode Island",
+        "zip": "70961"
+    },
+    "contact": {
+        "phone": "+1-470-424-6266x312",
+        "servicePhone": "800923145"
+    },
+    "birthday": "1973-03-05",
+    "ip": "33.199.17.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier to unit because. Experience culture section development either. Research we check indicate six exist artist.\nPerformance yard meeting risk five. None reach member.",
+        "bio": "Another source attention different health five. Stage consider ago their. Girl series research develop.\nChoose scientist stay modern will. Check medical list bag head page each."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
