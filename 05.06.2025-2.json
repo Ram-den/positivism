@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Lynn",
+    "age": 96,
+    "address": {
+        "street": "Fisher Lock",
+        "city": "Brooketown",
+        "state": "Hawaii",
+        "zip": "74341"
+    },
+    "contact": {
+        "phone": "(688)265-2817",
+        "servicePhone": "800261604"
+    },
+    "birthday": "1929-08-10",
+    "ip": "213.207.22.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Type leg rest never cover. Upon reality alone more.\nReally window worker black shake administration. Goal assume fine point. Culture reflect public space every.",
+        "bio": "Detail change environmental imagine maintain whatever key nation. Rock American politics ability. Sea fast fast Mr. Remain create catch that."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
