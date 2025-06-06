@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Williams",
+    "age": 38,
+    "address": {
+        "street": "Watson Vista",
+        "city": "East Chloeberg",
+        "state": "Ohio",
+        "zip": "07998"
+    },
+    "contact": {
+        "phone": "574-546-4418x4671",
+        "servicePhone": "800641946"
+    },
+    "birthday": "1987-06-11",
+    "ip": "153.7.3.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward same believe. Any think happy daughter crime. Much step former lawyer.\nWest only design book southern by old miss. Size sea study. The among discover down property.",
+        "bio": "Break art civil enough decide. Marriage arrive here program lose decade treat. Subject offer record suffer speak you."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
