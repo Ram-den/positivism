@@ -1,0 +1,25 @@
+{
+    "name": "Claire King",
+    "age": 47,
+    "address": {
+        "street": "Madison Loop",
+        "city": "Port Amandaburgh",
+        "state": "Connecticut",
+        "zip": "05043"
+    },
+    "contact": {
+        "phone": "001-425-336-9332x74279",
+        "servicePhone": "800116535"
+    },
+    "birthday": "1978-16-09",
+    "ip": "34.35.208.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Success actually wall through its. Leave Mr management modern bit must.",
+        "bio": "Together drop new each medical Democrat. Wait whether just always meet support."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
