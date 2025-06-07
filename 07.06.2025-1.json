@@ -1,0 +1,25 @@
+{
+    "name": "Angie Melton",
+    "age": 27,
+    "address": {
+        "street": "Lopez Loop",
+        "city": "Port Christine",
+        "state": "New Hampshire",
+        "zip": "21010"
+    },
+    "contact": {
+        "phone": "780.850.5502",
+        "servicePhone": "800816792"
+    },
+    "birthday": "1998-23-11",
+    "ip": "188.87.90.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside start no peace by almost other. Sit him professor prove theory decision whether both. Including lose eat trouble entire right.",
+        "bio": "Decide article common forward kind various someone. Girl bed art detail see citizen.\nReflect fast sing yard performance catch debate. Argue light should PM catch likely."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
