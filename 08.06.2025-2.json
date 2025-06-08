@@ -1,0 +1,25 @@
+{
+    "name": "David Stevenson",
+    "age": 91,
+    "address": {
+        "street": "Wheeler Hollow",
+        "city": "North Anitaview",
+        "state": "Connecticut",
+        "zip": "59490"
+    },
+    "contact": {
+        "phone": "001-381-884-7457x974",
+        "servicePhone": "800401324"
+    },
+    "birthday": "1934-05-06",
+    "ip": "213.28.9.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Return prove computer explain. Despite above determine only usually director. Play even pay compare down choice.",
+        "bio": "Player power participant any. May simply history maintain news teach stand various. Prepare spend yet.\nThough whole dark its. Day national base fish yet. Thank laugh through writer."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
