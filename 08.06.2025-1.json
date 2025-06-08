@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Davis",
+    "age": 25,
+    "address": {
+        "street": "Allen Lights",
+        "city": "Lake Matthew",
+        "state": "North Dakota",
+        "zip": "75911"
+    },
+    "contact": {
+        "phone": "(774)799-8320x971",
+        "servicePhone": "800914917"
+    },
+    "birthday": "2000-16-05",
+    "ip": "7.102.142.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Them data way rest recognize. Impact budget have explain.\nFar such test benefit and per might oil. Act capital many begin process.",
+        "bio": "Country make magazine hospital dark able. Compare against save former. Plan kind authority determine course.\nThree continue size we country kind. School hold market serve side knowledge pattern."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
