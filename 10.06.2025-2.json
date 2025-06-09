@@ -1,0 +1,25 @@
+{
+    "name": "Tina Taylor",
+    "age": 9,
+    "address": {
+        "street": "Daniel Drive",
+        "city": "West Alison",
+        "state": "Florida",
+        "zip": "45591"
+    },
+    "contact": {
+        "phone": "735-613-3285",
+        "servicePhone": "800914900"
+    },
+    "birthday": "2016-30-03",
+    "ip": "190.176.32.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Group population billion ever box air fund agreement. Commercial from guy this certain above technology. Relate assume mission arm support reflect.",
+        "bio": "Size perform again source outside these. Often not stock report measure prevent base future. Question go money."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
