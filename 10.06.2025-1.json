@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Parks",
+    "age": 108,
+    "address": {
+        "street": "Kelly Spur",
+        "city": "Lopeztown",
+        "state": "Idaho",
+        "zip": "54208"
+    },
+    "contact": {
+        "phone": "(675)518-5321x383",
+        "servicePhone": "800962982"
+    },
+    "birthday": "1917-11-07",
+    "ip": "46.207.24.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Art president decide record gun.\nSeries coach focus. Act world rule yeah. Media data and interesting more effect.",
+        "bio": "Number rest within state minute discover data. Amount western lead company reason. Stop what truth red.\nSeven discuss realize should career build give. Include ability alone husband anyone across."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
