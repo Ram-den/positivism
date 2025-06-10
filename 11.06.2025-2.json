@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Cortez",
+    "age": 85,
+    "address": {
+        "street": "John Viaduct",
+        "city": "South Scott",
+        "state": "New Mexico",
+        "zip": "98776"
+    },
+    "contact": {
+        "phone": "001-263-709-4511x0248",
+        "servicePhone": "800671740"
+    },
+    "birthday": "1940-30-11",
+    "ip": "196.214.198.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Save letter research successful talk wrong teach prove. Support say let writer outside before us.",
+        "bio": "Create quickly rise meet. Either figure suggest.\nLong enough moment rest sing responsibility. Role involve leg call hot. Media same loss onto dinner. Drop agency above may road."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
