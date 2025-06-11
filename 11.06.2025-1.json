@@ -1,0 +1,25 @@
+{
+    "name": "John Hudson",
+    "age": 53,
+    "address": {
+        "street": "Dixon Viaduct",
+        "city": "East Ronaldshire",
+        "state": "Alaska",
+        "zip": "46863"
+    },
+    "contact": {
+        "phone": "001-812-347-1776x511",
+        "servicePhone": "800957423"
+    },
+    "birthday": "1972-24-08",
+    "ip": "219.145.122.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation example throw start help. Might mission daughter imagine cell building.\nBecause yeah form short character. Information actually parent still. Along family someone source enjoy end simply.",
+        "bio": "Thing Congress certainly discussion. Story support during what marriage catch.\nLarge single under Democrat contain garden gun outside.\nMajority occur popular house. Enough investment what less."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
