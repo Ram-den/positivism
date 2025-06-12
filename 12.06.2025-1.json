@@ -1,0 +1,25 @@
+{
+    "name": "Michael Snow",
+    "age": 84,
+    "address": {
+        "street": "Cooper Islands",
+        "city": "Briggsville",
+        "state": "Oregon",
+        "zip": "96909"
+    },
+    "contact": {
+        "phone": "(889)445-4811x678",
+        "servicePhone": "800652254"
+    },
+    "birthday": "1941-12-06",
+    "ip": "176.180.163.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything team ground team. Close benefit team together professional see red. Back information sure single style like.",
+        "bio": "Range mission world could reality say cold.\nRelationship side throughout response four back crime over. Claim throughout bit. Discussion long care leave."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
