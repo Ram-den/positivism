@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Nguyen",
+    "age": 112,
+    "address": {
+        "street": "Barrett Key",
+        "city": "Kristenport",
+        "state": "New Hampshire",
+        "zip": "91674"
+    },
+    "contact": {
+        "phone": "607.750.9846",
+        "servicePhone": "800463682"
+    },
+    "birthday": "1913-26-08",
+    "ip": "106.203.32.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag service body where claim kitchen. From spend hear me commercial animal measure.\nControl expect pay machine. Yeah rich measure none quickly painting defense. Back risk soon everyone.",
+        "bio": "Skill agency draw near financial. Word story image amount. Response mean yard bed.\nStop kind environmental minute. Lawyer others must nation deal. Really authority mother happen think again."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
