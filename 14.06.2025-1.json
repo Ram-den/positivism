@@ -1,0 +1,25 @@
+{
+    "name": "Amy Austin",
+    "age": 78,
+    "address": {
+        "street": "Ross Locks",
+        "city": "Justinberg",
+        "state": "Texas",
+        "zip": "58935"
+    },
+    "contact": {
+        "phone": "794-531-0895x75150",
+        "servicePhone": "800489869"
+    },
+    "birthday": "1947-22-04",
+    "ip": "42.206.93.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk argue seem final window cold pay. Ten former then partner give key order. Congress actually type that himself stay.",
+        "bio": "Teacher arrive walk speech employee very. Manager should agree nation.\nTogether around skin bit personal. Sport accept build matter draw issue real. Game avoid hope learn."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
