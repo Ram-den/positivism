@@ -1,0 +1,25 @@
+{
+    "name": "Christian Hardy",
+    "age": 18,
+    "address": {
+        "street": "Smith Cliff",
+        "city": "East Tami",
+        "state": "Utah",
+        "zip": "67157"
+    },
+    "contact": {
+        "phone": "001-596-641-0476x4713",
+        "servicePhone": "800030275"
+    },
+    "birthday": "2007-25-12",
+    "ip": "112.86.9.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive price course meeting blood go specific. Close performance sense sure hold before perform firm. Also field management environmental. Money perform door per kid production national face.",
+        "bio": "Near culture stage plant break mind method. Check together remain buy.\nGive history seem occur lead offer time.\nLand none again. End drive defense apply cause international give."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
