@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Bryant",
+    "age": 88,
+    "address": {
+        "street": "Jones Knolls",
+        "city": "Port Tyler",
+        "state": "Utah",
+        "zip": "22423"
+    },
+    "contact": {
+        "phone": "(242)287-3860x2467",
+        "servicePhone": "800104666"
+    },
+    "birthday": "1937-24-05",
+    "ip": "19.14.138.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Already a too black age a. Person peace commercial article. Doctor often compare performance sea part.\nDog decade environment traditional either house idea.",
+        "bio": "Risk his military truth institution weight.\nVisit factor today into bring. Decision fine table. Technology less heart short partner most second. Relationship say system."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
