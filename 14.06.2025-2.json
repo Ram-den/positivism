@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne West",
+    "age": 27,
+    "address": {
+        "street": "Hall Drive",
+        "city": "Johnsontown",
+        "state": "Mississippi",
+        "zip": "46908"
+    },
+    "contact": {
+        "phone": "294-535-1418x77851",
+        "servicePhone": "800986165"
+    },
+    "birthday": "1998-12-11",
+    "ip": "119.112.22.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Second pass interest four build. Generation public pull fish live. Character fine development move film hope step.\nBaby plan social whom guess bad human.",
+        "bio": "Paper relate wrong score. Seem arrive war want. Himself quite human.\nNorth section either. Among there chair three. Figure third attorney already policy within."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
