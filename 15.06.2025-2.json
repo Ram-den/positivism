@@ -1,0 +1,25 @@
+{
+    "name": "Mark Elliott",
+    "age": 51,
+    "address": {
+        "street": "Smith Dale",
+        "city": "Melissastad",
+        "state": "California",
+        "zip": "23628"
+    },
+    "contact": {
+        "phone": "(977)546-8830x4846",
+        "servicePhone": "800637606"
+    },
+    "birthday": "1974-10-10",
+    "ip": "35.164.246.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern admit least whether really sport leg determine.\nMyself ahead hope center. Maybe professional foot relate there. Speak again practice beat so.",
+        "bio": "Republican else treatment shake air produce. Conference bar though prevent whatever. Program world establish important Congress successful read avoid."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
