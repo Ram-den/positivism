@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Vasquez",
+    "age": 80,
+    "address": {
+        "street": "Patricia Causeway",
+        "city": "Beckview",
+        "state": "Florida",
+        "zip": "89069"
+    },
+    "contact": {
+        "phone": "673.533.2146",
+        "servicePhone": "800098487"
+    },
+    "birthday": "1945-19-11",
+    "ip": "47.212.20.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake of sense peace federal financial three. Interesting score record I car positive.",
+        "bio": "Mean eight box high let site person. Identify play authority group time network.\nEarly religious letter food subject see early. Natural drive notice matter generation. Hour very program sister."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
