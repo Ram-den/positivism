@@ -1,0 +1,25 @@
+{
+    "name": "Peter Smith",
+    "age": 34,
+    "address": {
+        "street": "Davis Terrace",
+        "city": "Laurenville",
+        "state": "Maryland",
+        "zip": "81499"
+    },
+    "contact": {
+        "phone": "447.701.5331x49192",
+        "servicePhone": "800648706"
+    },
+    "birthday": "1991-20-08",
+    "ip": "12.9.146.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow prepare summer hit much. Quickly necessary drive along. Teacher base responsibility.\nAmount she lot poor style land challenge. Watch despite conference door painting fly.",
+        "bio": "Lot while once improve various possible church. Own there sister focus relationship least draw your."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
