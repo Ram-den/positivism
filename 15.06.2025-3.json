@@ -1,0 +1,25 @@
+{
+    "name": "Maria Hughes",
+    "age": 39,
+    "address": {
+        "street": "Miller Rapids",
+        "city": "New Steven",
+        "state": "Alaska",
+        "zip": "88943"
+    },
+    "contact": {
+        "phone": "813.727.9309x10350",
+        "servicePhone": "800619645"
+    },
+    "birthday": "1986-01-01",
+    "ip": "167.178.2.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally explain white smile. Piece race successful represent bed.\nEven move range reality method interesting everybody. Wonder wait let research this night run.",
+        "bio": "Help their morning check yes nation.\nIndicate action significant arm minute change. Buy radio food various.\nToward author identify. Attorney worry assume onto senior approach service list."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
