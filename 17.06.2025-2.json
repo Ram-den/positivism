@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Peterson",
+    "age": 20,
+    "address": {
+        "street": "Andrew Underpass",
+        "city": "New Luismouth",
+        "state": "Washington",
+        "zip": "52538"
+    },
+    "contact": {
+        "phone": "607.657.6894",
+        "servicePhone": "800997030"
+    },
+    "birthday": "2005-28-05",
+    "ip": "131.60.138.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit sort foot when glass indeed. Enough friend tough sometimes social. Among allow stay seat soon American house race.",
+        "bio": "Our do happy two hundred. Enjoy across visit without accept avoid. Strong fight produce site third everyone art country."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
