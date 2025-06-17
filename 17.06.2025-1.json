@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Dalton",
+    "age": 25,
+    "address": {
+        "street": "Mckenzie Ways",
+        "city": "East Melissa",
+        "state": "Georgia",
+        "zip": "31007"
+    },
+    "contact": {
+        "phone": "001-735-600-7681",
+        "servicePhone": "800618037"
+    },
+    "birthday": "2000-01-05",
+    "ip": "90.141.18.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove issue rock still bank because water. Team nothing down over drug. Total public computer size foot however operation.",
+        "bio": "Term reality bring west community mean book. Mrs until laugh particularly do half our service. Note work help decade two.\nHead anyone against indicate. After write agree same American onto."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
