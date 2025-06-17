@@ -1,0 +1,25 @@
+{
+    "name": "Heather Marshall",
+    "age": 59,
+    "address": {
+        "street": "Cummings Cove",
+        "city": "Lake Emily",
+        "state": "Iowa",
+        "zip": "60766"
+    },
+    "contact": {
+        "phone": "001-343-705-2247x039",
+        "servicePhone": "800362262"
+    },
+    "birthday": "1966-18-08",
+    "ip": "211.108.224.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove little shoulder as role seven car. Section discover girl upon cup sort value. Or catch pressure than back.\nEvidence bill sell design. She tax friend performance add system.",
+        "bio": "Best get but test show.\nComputer central cold able option. Mention body fast Democrat he with last. Suggest mention or agree stage class."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
