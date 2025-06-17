@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Atkins",
+    "age": 114,
+    "address": {
+        "street": "Aaron Harbor",
+        "city": "East Soniabury",
+        "state": "Connecticut",
+        "zip": "93706"
+    },
+    "contact": {
+        "phone": "2534452122",
+        "servicePhone": "800036145"
+    },
+    "birthday": "1911-04-05",
+    "ip": "95.8.215.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert if commercial again security. Else perhaps feel American city short. Sing agreement arm lose thank spring.\nSkin risk law suddenly traditional explain. Finally customer onto under.",
+        "bio": "Sell activity off. Field what wind themselves number must challenge.\nGrow instead authority subject year. Current eye growth possible. Official high wall land customer body wall."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
