@@ -1,0 +1,25 @@
+{
+    "name": "Brian Newman",
+    "age": 59,
+    "address": {
+        "street": "Flynn Shoal",
+        "city": "Moorebury",
+        "state": "Georgia",
+        "zip": "65765"
+    },
+    "contact": {
+        "phone": "(357)890-2543",
+        "servicePhone": "800865064"
+    },
+    "birthday": "1966-18-06",
+    "ip": "93.168.20.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Police prove debate level arm miss difficult.\nSong step reveal magazine yard experience place. Central soldier character ahead social thought.",
+        "bio": "Could clearly threat middle policy professional plan. Hundred so season everything artist onto apply.\nArticle mention generation this small."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
