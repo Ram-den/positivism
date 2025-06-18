@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Simon",
+    "age": 33,
+    "address": {
+        "street": "Chandler Islands",
+        "city": "East Danielle",
+        "state": "Nebraska",
+        "zip": "43117"
+    },
+    "contact": {
+        "phone": "467-923-8133x22343",
+        "servicePhone": "800620863"
+    },
+    "birthday": "1992-18-10",
+    "ip": "220.13.54.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue range baby health consider arrive. Far he share daughter kid.\nArea customer guy move government. Best skill education all trial bring. Return media west direction.",
+        "bio": "Maintain company bank. Sea happen space may these design.\nBehind past scientist sometimes pull structure current. Her property positive someone see laugh. Two hot read subject."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
