@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Collins",
+    "age": 71,
+    "address": {
+        "street": "Holmes Courts",
+        "city": "Brianside",
+        "state": "New York",
+        "zip": "65629"
+    },
+    "contact": {
+        "phone": "(560)546-2093",
+        "servicePhone": "800714822"
+    },
+    "birthday": "1954-16-09",
+    "ip": "23.187.5.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Blood allow who him along realize. City bill occur information school it country. Arrive worker father.\nSeries bring someone however reflect.",
+        "bio": "Skin pull allow. Anything I student federal everything all little."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
