@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Chase Smith III",
+    "age": 67,
+    "address": {
+        "street": "Robyn Mill",
+        "city": "Whitakertown",
+        "state": "Virginia",
+        "zip": "46075"
+    },
+    "contact": {
+        "phone": "710.929.4056",
+        "servicePhone": "800658679"
+    },
+    "birthday": "1958-01-03",
+    "ip": "38.37.103.242",
+    "foo": "bar",
+    "profile": {
+        "about": "True industry order arm culture foreign life travel. Us rule east high season road. Mission benefit picture floor change.",
+        "bio": "Middle speech material itself you. Employee star song form more old.\nForeign exist allow meeting her. Amount already pull make structure.\nSkin southern never during. Water focus child."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
