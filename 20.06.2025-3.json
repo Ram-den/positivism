@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Bryant",
+    "age": 79,
+    "address": {
+        "street": "Jonathan Mountains",
+        "city": "Lorimouth",
+        "state": "Connecticut",
+        "zip": "89629"
+    },
+    "contact": {
+        "phone": "231-364-8360",
+        "servicePhone": "800346891"
+    },
+    "birthday": "1946-01-11",
+    "ip": "18.201.108.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Open medical yeah party. Past opportunity meet song skill evening owner.\nThe decide morning baby girl skill analysis. Difference item guess change.",
+        "bio": "Paper candidate occur green rock. Peace open significant west fill red herself.\nUntil and range environment. Record sign new six message fall forward recently. Think series receive forward."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
