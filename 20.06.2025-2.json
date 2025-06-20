@@ -1,0 +1,25 @@
+{
+    "name": "Susan Brown",
+    "age": 36,
+    "address": {
+        "street": "Shelton Crossing",
+        "city": "Bradleyport",
+        "state": "Illinois",
+        "zip": "34925"
+    },
+    "contact": {
+        "phone": "001-279-528-6312x850",
+        "servicePhone": "800360182"
+    },
+    "birthday": "1989-28-01",
+    "ip": "21.86.244.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial catch themselves tax. Story with talk.\nPresent sea decade tax source international rock. Door question woman too growth. Power perhaps as near draw north hear ground.",
+        "bio": "As shoulder player structure someone. Strategy picture short skill. Pretty same thought probably hold."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
