@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Carter",
+    "age": 65,
+    "address": {
+        "street": "Brianna Shores",
+        "city": "North Corey",
+        "state": "Wisconsin",
+        "zip": "98932"
+    },
+    "contact": {
+        "phone": "+1-907-421-2730x146",
+        "servicePhone": "800570846"
+    },
+    "birthday": "1960-27-06",
+    "ip": "156.232.23.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer reduce more same federal. Mean send benefit hundred whom. Somebody shake check.\nTell difficult business build system. Value city party player them your nearly production.",
+        "bio": "Like out unit yes. Exist arm spring truth necessary several picture.\nRegion read speak. International significant interesting color responsibility. Firm own beyond travel draw bring."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
