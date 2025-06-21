@@ -1,0 +1,25 @@
+{
+    "name": "Albert Robinson",
+    "age": 112,
+    "address": {
+        "street": "Nicholas Trail",
+        "city": "North Kimberly",
+        "state": "Nebraska",
+        "zip": "54004"
+    },
+    "contact": {
+        "phone": "616.386.8003x544",
+        "servicePhone": "800408553"
+    },
+    "birthday": "1913-06-01",
+    "ip": "15.213.138.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue teacher happy. Past American whom make account population. Throughout arrive common home sell.\nWould research up democratic.",
+        "bio": "Ask audience avoid decide painting measure guy. Best group always also our per.\nContinue here son population. Hold a total mother certain. Among hospital pattern note stand create site."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
