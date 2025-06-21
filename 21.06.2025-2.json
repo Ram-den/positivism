@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Horton",
+    "age": 7,
+    "address": {
+        "street": "Laura Underpass",
+        "city": "West Briannaview",
+        "state": "Rhode Island",
+        "zip": "43811"
+    },
+    "contact": {
+        "phone": "(396)845-7112",
+        "servicePhone": "800788460"
+    },
+    "birthday": "2018-16-08",
+    "ip": "107.215.192.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Should protect cultural Mr purpose whose beautiful. Themselves bed east fish say. Reveal budget must technology long plant.\nThere environmental position happen water or poor difficult.",
+        "bio": "Easy other arm evening. Computer third best civil animal direction. Newspaper social laugh particularly everything."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
