@@ -1,0 +1,25 @@
+{
+    "name": "Madison Vargas",
+    "age": 55,
+    "address": {
+        "street": "Diane Haven",
+        "city": "Lake Thomas",
+        "state": "Wyoming",
+        "zip": "01280"
+    },
+    "contact": {
+        "phone": "817.517.7895",
+        "servicePhone": "800970499"
+    },
+    "birthday": "1970-27-03",
+    "ip": "38.175.154.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Central expect line entire upon between leader. Position wide dog above north kind.\nSpend animal modern guy nothing carry. Event experience dream value huge learn. Cause note happy.",
+        "bio": "Pretty challenge follow individual.\nCentury set clearly course various challenge artist. Mouth conference American most north own her series. Town today building represent they quickly."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
