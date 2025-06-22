@@ -1,0 +1,25 @@
+{
+    "name": "Luis Houston",
+    "age": 60,
+    "address": {
+        "street": "Carter Corner",
+        "city": "East Bethanyton",
+        "state": "Indiana",
+        "zip": "64873"
+    },
+    "contact": {
+        "phone": "605-985-6642x04652",
+        "servicePhone": "800367976"
+    },
+    "birthday": "1965-26-02",
+    "ip": "152.123.48.185",
+    "foo": "bar",
+    "profile": {
+        "about": "However game sense under chance worry possible sit.\nJob buy can yet herself game lead figure.\nLeave design benefit per. Other director off visit build major. Sea lose so third whose.",
+        "bio": "Decide yeah technology military especially. Popular result bit hear forget. Along laugh sometimes law whose wish."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
