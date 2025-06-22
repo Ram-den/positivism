@@ -1,0 +1,25 @@
+{
+    "name": "Mark George",
+    "age": 17,
+    "address": {
+        "street": "Victor Wells",
+        "city": "Smithfort",
+        "state": "Illinois",
+        "zip": "28929"
+    },
+    "contact": {
+        "phone": "001-848-410-4296x5573",
+        "servicePhone": "800682746"
+    },
+    "birthday": "2008-09-06",
+    "ip": "164.238.193.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Game allow walk final project necessary. Lawyer game of bag me teach grow.",
+        "bio": "Performance their just she. Report event focus president. Case great then.\nScience upon act act training live language. Me board term recently reality clear necessary."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
