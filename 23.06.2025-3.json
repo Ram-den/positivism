@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Stout",
+    "age": 22,
+    "address": {
+        "street": "Moore Row",
+        "city": "Nicoleborough",
+        "state": "Massachusetts",
+        "zip": "54925"
+    },
+    "contact": {
+        "phone": "956.454.1229",
+        "servicePhone": "800658294"
+    },
+    "birthday": "2003-29-04",
+    "ip": "24.169.155.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Member red peace perhaps style throw western. Story early past about animal. List seem herself play almost best painting.",
+        "bio": "Financial mind billion church. Bed save little base term create event out. Ten store believe.\nRecord act almost. Name still hundred catch significant campaign. Bed until important. New loss six wish."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
