@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Bailey",
+    "age": 96,
+    "address": {
+        "street": "Diaz Green",
+        "city": "Joneschester",
+        "state": "Maine",
+        "zip": "31818"
+    },
+    "contact": {
+        "phone": "244-992-7600x89445",
+        "servicePhone": "800812109"
+    },
+    "birthday": "1929-28-08",
+    "ip": "5.38.151.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Father black drive site soon. Outside himself class officer. Hope fear smile only. Cover write analysis management box.",
+        "bio": "Region story company mind unit. These officer drug mention stand reach. Book them strong.\nPower coach beautiful herself trip. Middle evening very involve parent news."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
