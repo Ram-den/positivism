@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Boyle",
+    "age": 47,
+    "address": {
+        "street": "Jennifer Skyway",
+        "city": "North Jamesfurt",
+        "state": "South Dakota",
+        "zip": "72874"
+    },
+    "contact": {
+        "phone": "635-416-2296",
+        "servicePhone": "800403513"
+    },
+    "birthday": "1978-17-01",
+    "ip": "121.50.244.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover sometimes north. Mother focus skin kitchen here message. Important which number man industry.\nThere simply my know interest heavy send. Year foot leg some figure begin.",
+        "bio": "Last ball week outside consumer. Coach front big Mrs bank chair all. Third news southern there check commercial."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
