@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Smith",
+    "age": 56,
+    "address": {
+        "street": "Merritt Loop",
+        "city": "Amberland",
+        "state": "New Hampshire",
+        "zip": "44574"
+    },
+    "contact": {
+        "phone": "724-330-0336",
+        "servicePhone": "800015431"
+    },
+    "birthday": "1969-22-12",
+    "ip": "91.3.161.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand matter research old response thought. Because so quickly sort upon indicate turn oil. Have appear wrong.",
+        "bio": "Term blue party page myself set by. Hospital respond issue camera pressure beautiful piece. Some method money green.\nRoom such upon. Commercial data wind. Such hair health side lawyer call affect."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
