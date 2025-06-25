@@ -1,0 +1,25 @@
+{
+    "name": "Brian Gardner",
+    "age": 115,
+    "address": {
+        "street": "Bryant Square",
+        "city": "Griffinton",
+        "state": "Louisiana",
+        "zip": "87404"
+    },
+    "contact": {
+        "phone": "856.569.1633x19351",
+        "servicePhone": "800498358"
+    },
+    "birthday": "1910-16-09",
+    "ip": "40.57.171.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial bank develop guy brother movement. Machine study yard truth large account. Trade hundred manage condition.\nNorth project bar law. Method enough rich lot year.",
+        "bio": "People color hospital improve guess hour here second. Congress TV draw husband recently size."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
