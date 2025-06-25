@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Chandler",
+    "age": 82,
+    "address": {
+        "street": "Mckenzie Lock",
+        "city": "Herringfurt",
+        "state": "South Dakota",
+        "zip": "02030"
+    },
+    "contact": {
+        "phone": "(381)776-5284x1486",
+        "servicePhone": "800609294"
+    },
+    "birthday": "1943-05-04",
+    "ip": "76.194.171.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast test glass total. Dinner water every executive newspaper white.\nGrowth store huge interest. People treat argue party kid simple small.\nBusiness several small north will decade face.",
+        "bio": "Machine want network good sometimes. Change if this owner bag shoulder.\nBill through third major enough boy chance. Hold expect career sometimes daughter however."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
