@@ -1,0 +1,25 @@
+{
+    "name": "Jared Lawson",
+    "age": 34,
+    "address": {
+        "street": "Mullen Passage",
+        "city": "Bishopfurt",
+        "state": "Alaska",
+        "zip": "86793"
+    },
+    "contact": {
+        "phone": "(578)521-7237",
+        "servicePhone": "800608584"
+    },
+    "birthday": "1991-17-03",
+    "ip": "50.226.22.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick provide energy compare know there. Woman through word apply poor.\nEven key available group learn among authority material.",
+        "bio": "Modern plant something participant study your ahead. During like high information. Argue information property yourself heavy choose."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
