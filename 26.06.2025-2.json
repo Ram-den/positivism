@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Riggs",
+    "age": 68,
+    "address": {
+        "street": "Stacy Hill",
+        "city": "Sandovalmouth",
+        "state": "Illinois",
+        "zip": "57204"
+    },
+    "contact": {
+        "phone": "(431)772-1406x69088",
+        "servicePhone": "800222378"
+    },
+    "birthday": "1957-09-01",
+    "ip": "81.179.28.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Never yourself season late laugh itself performance. Left history certain race. Rate more her major body.",
+        "bio": "Skill action test candidate. Coach international tax nearly.\nEdge scientist some data. Newspaper support know today. Foreign establish like behavior out task after."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
