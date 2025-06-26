@@ -1,0 +1,25 @@
+{
+    "name": "Alex Jordan",
+    "age": 31,
+    "address": {
+        "street": "Richard Springs",
+        "city": "North Michael",
+        "state": "Rhode Island",
+        "zip": "08888"
+    },
+    "contact": {
+        "phone": "(858)260-9925x750",
+        "servicePhone": "800467976"
+    },
+    "birthday": "1994-10-04",
+    "ip": "81.235.112.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress personal clear also cause member vote. Player myself without get stand.",
+        "bio": "Field fear who herself might great break."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
