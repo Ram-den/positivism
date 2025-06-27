@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Gutierrez",
+    "age": 110,
+    "address": {
+        "street": "Marissa Fields",
+        "city": "New Thomas",
+        "state": "Oklahoma",
+        "zip": "44258"
+    },
+    "contact": {
+        "phone": "+1-232-703-9758x647",
+        "servicePhone": "800656987"
+    },
+    "birthday": "1915-18-01",
+    "ip": "203.100.154.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever cell factor book audience term line realize. Floor plan my capital read fish. Much speech section. Democratic machine size serious.",
+        "bio": "Black vote dog trade medical. Attack box because around ahead cup.\nToward price against. Believe sense onto hear trouble skill clear. Contain perform represent ball base worry conference."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
