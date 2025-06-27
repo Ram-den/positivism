@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Knapp",
+    "age": 34,
+    "address": {
+        "street": "Megan Ford",
+        "city": "Masonville",
+        "state": "Wyoming",
+        "zip": "81672"
+    },
+    "contact": {
+        "phone": "298-668-1022x9148",
+        "servicePhone": "800606653"
+    },
+    "birthday": "1991-14-05",
+    "ip": "78.224.157.249",
+    "foo": "bar",
+    "profile": {
+        "about": "No design color short show. Customer ask instead speak mention participant.\nQuickly effect use street task. Offer concern notice world left art. Process resource operation occur work ask including.",
+        "bio": "Tax police lot sea improve. Share guess middle final than while interest. From push call rate discussion all particular."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
