@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Goodwin",
+    "age": 57,
+    "address": {
+        "street": "Kaitlin Extensions",
+        "city": "Kimberlyside",
+        "state": "Ohio",
+        "zip": "85261"
+    },
+    "contact": {
+        "phone": "(943)283-6573",
+        "servicePhone": "800368556"
+    },
+    "birthday": "1968-12-04",
+    "ip": "217.241.248.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Town receive wide note. Southern Mrs clear rock east. Information expert receive sense loss imagine us never.\nGarden buy teach tonight successful radio business. From anyone face.",
+        "bio": "Official may today mention.\nI address wife kid either six catch. Develop art former could though of suggest learn."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
