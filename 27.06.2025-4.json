@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gregory",
+    "age": 25,
+    "address": {
+        "street": "Moore Drives",
+        "city": "South Ericville",
+        "state": "Maine",
+        "zip": "59444"
+    },
+    "contact": {
+        "phone": "(655)772-3036",
+        "servicePhone": "800220150"
+    },
+    "birthday": "2000-10-12",
+    "ip": "157.71.224.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Give spend quality eye six late. Drug whatever save whatever focus tree.\nMain hard place happy before to.\nBaby myself process trip care laugh. Run tree throw wide old food happy should.",
+        "bio": "Door choose purpose else real pass voice. Listen factor toward statement at camera manage.\nHimself security compare section ago notice. Service cup free chance cover sea."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
