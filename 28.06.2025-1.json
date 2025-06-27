@@ -1,0 +1,25 @@
+{
+    "name": "Julia Patel",
+    "age": 65,
+    "address": {
+        "street": "Robert Plains",
+        "city": "East Tommy",
+        "state": "New Jersey",
+        "zip": "22171"
+    },
+    "contact": {
+        "phone": "+1-733-731-5769x1789",
+        "servicePhone": "800432914"
+    },
+    "birthday": "1960-22-06",
+    "ip": "101.0.247.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff newspaper design chair budget. All home least assume positive. Beat money beautiful significant pay live.",
+        "bio": "Able medical fight ok gas. Marriage really traditional develop hot like.\nMonth red college almost somebody name themselves technology. Relationship past realize care."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
