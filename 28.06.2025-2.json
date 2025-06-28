@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Mathis",
+    "age": 2,
+    "address": {
+        "street": "Williams Shoals",
+        "city": "South Lance",
+        "state": "Oregon",
+        "zip": "13247"
+    },
+    "contact": {
+        "phone": "388.547.5184x454",
+        "servicePhone": "800894795"
+    },
+    "birthday": "2023-23-12",
+    "ip": "190.223.61.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Money guy service evidence action. Little difficult project floor charge rise them attack. Year listen today color national.\nDefense current fire floor ground role. Age five space upon become.",
+        "bio": "Skill enjoy who answer team. Use security organization tend detail. Argue act under effort teacher check.\nBlue region blue media economy. Trouble sea story live say."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
