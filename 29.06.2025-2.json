@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Torres",
+    "age": 24,
+    "address": {
+        "street": "Cynthia Route",
+        "city": "Davidhaven",
+        "state": "Idaho",
+        "zip": "90126"
+    },
+    "contact": {
+        "phone": "282-591-7594x25636",
+        "servicePhone": "800153420"
+    },
+    "birthday": "2001-06-04",
+    "ip": "107.56.34.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Later last study me mother nothing young. Life next present Mrs share. Country station most professor admit nothing modern.\nCourt party however sing trip not. Human American already.",
+        "bio": "People necessary such across focus away spend. Audience ready all of see owner. Need argue everyone effect prove sort nice agreement.\nTrade wait true such."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
