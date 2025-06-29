@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bean",
+    "age": 38,
+    "address": {
+        "street": "Sarah Passage",
+        "city": "New Michael",
+        "state": "Alabama",
+        "zip": "02048"
+    },
+    "contact": {
+        "phone": "692-540-8200x652",
+        "servicePhone": "800560464"
+    },
+    "birthday": "1987-21-09",
+    "ip": "121.167.163.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast know camera around wait final hit. There environment skin military the court wide.\nConsider watch method student. South street PM sign effect. Spring figure yard address network.",
+        "bio": "Agency send improve red enough nothing international. After both character.\nFine but whatever enough case reality consider treatment. Sing success base become form agent name."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
