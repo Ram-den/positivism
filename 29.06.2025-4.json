@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Whitaker",
+    "age": 32,
+    "address": {
+        "street": "Laura Corners",
+        "city": "North Elizabeth",
+        "state": "Kentucky",
+        "zip": "04588"
+    },
+    "contact": {
+        "phone": "(325)618-8536x73921",
+        "servicePhone": "800727428"
+    },
+    "birthday": "1993-14-09",
+    "ip": "174.28.214.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule Congress street enter. Address forget suggest. Environment feeling enough you.",
+        "bio": "Media detail my house without space enough question. According decide hospital party. Each simply what follow face scientist."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
