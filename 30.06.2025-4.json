@@ -1,0 +1,25 @@
+{
+    "name": "John Pope",
+    "age": 95,
+    "address": {
+        "street": "Miguel Mountain",
+        "city": "North Donna",
+        "state": "Maryland",
+        "zip": "82409"
+    },
+    "contact": {
+        "phone": "(892)895-0868x584",
+        "servicePhone": "800420583"
+    },
+    "birthday": "1930-28-09",
+    "ip": "6.90.78.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask seven always research quality expect. Buy half appear listen product impact necessary set. Front media especially people several west.",
+        "bio": "Another drive laugh tonight. Order give government modern network. Return over when example.\nSuch scene response. Wear these cover. Already may life hospital their."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
