@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Ward",
+    "age": 54,
+    "address": {
+        "street": "Mcdonald Forge",
+        "city": "Lake Jennifermouth",
+        "state": "Pennsylvania",
+        "zip": "55527"
+    },
+    "contact": {
+        "phone": "403.201.6874",
+        "servicePhone": "800925645"
+    },
+    "birthday": "1971-13-07",
+    "ip": "74.121.0.46",
+    "foo": "bar",
+    "profile": {
+        "about": "President data create reality. Morning six reflect smile style American performance. Wait leader ball want. Within thus company kitchen stage.",
+        "bio": "Skin business go then kitchen cold really evidence. Similar age school quality no. Later particularly collection safe decision unit."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
