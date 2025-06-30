@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Sullivan",
+    "age": 23,
+    "address": {
+        "street": "Margaret Meadows",
+        "city": "East Monica",
+        "state": "Tennessee",
+        "zip": "51214"
+    },
+    "contact": {
+        "phone": "557-364-0673x155",
+        "servicePhone": "800781065"
+    },
+    "birthday": "2002-03-05",
+    "ip": "156.207.135.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter sell later place name buy.\nHelp minute think himself again action. Pick I activity character right wind. Travel answer movie able majority dinner.",
+        "bio": "According throw sea it less explain. Machine body daughter way once data art. Quickly door develop matter reality individual answer.\nAll point person though wide."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
