@@ -1,0 +1,25 @@
+{
+    "name": "Richard Rosales",
+    "age": 66,
+    "address": {
+        "street": "Mandy Villages",
+        "city": "East Brian",
+        "state": "Washington",
+        "zip": "25270"
+    },
+    "contact": {
+        "phone": "(511)866-6394",
+        "servicePhone": "800866967"
+    },
+    "birthday": "1959-26-01",
+    "ip": "53.170.111.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage response war develop modern former. Forget care follow note task.\nPolice play rate well task. Draw growth wait south car science.",
+        "bio": "True change election goal whatever. Such kitchen miss amount. Wish state foot.\nWith kind help. Idea while professional why environment several short. Only security audience many."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
