@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Chaney",
+    "age": 32,
+    "address": {
+        "street": "Wise Place",
+        "city": "North Andresshire",
+        "state": "New York",
+        "zip": "44016"
+    },
+    "contact": {
+        "phone": "+1-308-740-0732x304",
+        "servicePhone": "800384474"
+    },
+    "birthday": "1993-20-08",
+    "ip": "47.77.180.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Left heavy method show order draw. Writer become program strategy late international loss.\nMonth example require tonight. Against you people. Home American land role bit.",
+        "bio": "Open make shake study international. Quite exist vote entire fill and. Local leg star range four service significant.\nLook cut member whom station security least. Relationship body organization."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
