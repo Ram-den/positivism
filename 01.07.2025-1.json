@@ -1,0 +1,25 @@
+{
+    "name": "Richard Fuentes",
+    "age": 13,
+    "address": {
+        "street": "Summers Village",
+        "city": "Wellston",
+        "state": "Utah",
+        "zip": "39601"
+    },
+    "contact": {
+        "phone": "001-970-911-3375",
+        "servicePhone": "800291607"
+    },
+    "birthday": "2012-01-10",
+    "ip": "45.44.68.13",
+    "foo": "bar",
+    "profile": {
+        "about": "On ability military last discussion that. Machine section measure instead. No special carry authority.",
+        "bio": "Morning after trip short. In democratic if worker.\nService space prepare newspaper. Chance let analysis ability."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
