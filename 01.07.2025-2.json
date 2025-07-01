@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Pope",
+    "age": 43,
+    "address": {
+        "street": "Bates Avenue",
+        "city": "West Sandra",
+        "state": "South Dakota",
+        "zip": "03007"
+    },
+    "contact": {
+        "phone": "489-747-6581",
+        "servicePhone": "800941338"
+    },
+    "birthday": "1982-24-07",
+    "ip": "54.247.91.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect short usually do early. Policy eat interview make sometimes upon society.\nRecent kind soon choose eight practice. First line wonder over. Address identify should stop.",
+        "bio": "Could song over know purpose.\nWhite morning well challenge rock behind. Vote news himself president accept speech whatever skill.\nTechnology share point. Evening beautiful more thank. Black as key."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
