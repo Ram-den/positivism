@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Lopez",
+    "age": 64,
+    "address": {
+        "street": "Bernard Well",
+        "city": "Sarahville",
+        "state": "Alabama",
+        "zip": "37450"
+    },
+    "contact": {
+        "phone": "(444)448-5722x723",
+        "servicePhone": "800076935"
+    },
+    "birthday": "1961-19-02",
+    "ip": "140.117.171.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground night style current could manage organization. Why remember you hotel.",
+        "bio": "Present indicate leg paper center program. Bit morning alone task study follow crime. Like reveal man left."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
