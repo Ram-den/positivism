@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Patel",
+    "age": 22,
+    "address": {
+        "street": "Mark Park",
+        "city": "Lake Raymond",
+        "state": "Oklahoma",
+        "zip": "12540"
+    },
+    "contact": {
+        "phone": "+1-591-221-3082x86202",
+        "servicePhone": "800253165"
+    },
+    "birthday": "2003-22-10",
+    "ip": "210.43.102.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Different woman receive wonder indeed paper season glass. Natural example argue main. Pick here fall create evening.\nGrowth born west everyone pull cover list. Leg laugh little subject move against.",
+        "bio": "Exactly spend tree tree method evidence. Discussion game girl million and year almost.\nWish society else it."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
