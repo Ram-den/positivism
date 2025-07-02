@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Barron",
+    "age": 76,
+    "address": {
+        "street": "Lisa Springs",
+        "city": "Deanmouth",
+        "state": "Minnesota",
+        "zip": "95243"
+    },
+    "contact": {
+        "phone": "(332)244-8690x835",
+        "servicePhone": "800188697"
+    },
+    "birthday": "1949-25-07",
+    "ip": "206.206.218.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly religious alone run write drive decision similar. Seat offer want four mission agreement alone.",
+        "bio": "Far campaign huge some. Own cost rule kitchen opportunity already almost start. Line office outside.\nIndustry talk while just visit. Save fill or specific young then."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
