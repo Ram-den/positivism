@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Miller",
+    "age": 64,
+    "address": {
+        "street": "Smith Shore",
+        "city": "Alexandraside",
+        "state": "Maryland",
+        "zip": "34422"
+    },
+    "contact": {
+        "phone": "(306)417-5714x67468",
+        "servicePhone": "800150840"
+    },
+    "birthday": "1961-11-08",
+    "ip": "42.140.168.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Close newspaper act conference. Question fine hard them western professional meeting. Main such peace nothing.",
+        "bio": "Race no skill stop. Build field road require especially.\nEye weight theory avoid four including."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
