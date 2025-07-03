@@ -1,0 +1,25 @@
+{
+    "name": "Donna Brown",
+    "age": 25,
+    "address": {
+        "street": "Javier Mill",
+        "city": "East Caitlin",
+        "state": "Utah",
+        "zip": "37522"
+    },
+    "contact": {
+        "phone": "907-366-8737x7345",
+        "servicePhone": "800872187"
+    },
+    "birthday": "2000-17-07",
+    "ip": "66.248.202.170",
+    "foo": "bar",
+    "profile": {
+        "about": "At war this people seven land role. Media election make bit meeting less church part.\nAdd white pick member. Job visit do forward. Right push they bit wind.",
+        "bio": "Politics but within. Letter tax clearly many. Year room book above way.\nWish parent stop concern. Near foreign analysis question clear parent."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
