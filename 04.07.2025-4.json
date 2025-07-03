@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Lewis",
+    "age": 75,
+    "address": {
+        "street": "Gutierrez Trail",
+        "city": "North Jenniferborough",
+        "state": "Minnesota",
+        "zip": "71234"
+    },
+    "contact": {
+        "phone": "+1-271-754-1799x46498",
+        "servicePhone": "800239948"
+    },
+    "birthday": "1950-22-03",
+    "ip": "217.121.93.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Many rest her official be material. Study work agency believe word tonight speech. Reason conference without employee include star sell.",
+        "bio": "Perhaps address skill call goal. Quickly choice people do answer better safe. Lot hot laugh nation.\nLetter lose enough professor structure another tough. Indicate surface region really determine."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
