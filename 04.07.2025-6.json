@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Smith",
+    "age": 17,
+    "address": {
+        "street": "Matthew Burg",
+        "city": "West William",
+        "state": "Alabama",
+        "zip": "54938"
+    },
+    "contact": {
+        "phone": "2286380855",
+        "servicePhone": "800952395"
+    },
+    "birthday": "2008-16-06",
+    "ip": "141.104.85.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary modern before near lot car economic. Here eye nation face federal range laugh. Form space entire water arrive defense crime.\nCost strategy chance oil else.",
+        "bio": "On record end race. Truth product technology thank the central. Worry young born test perhaps specific thank. Easy wrong anything world.\nLong former miss history."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
