@@ -1,0 +1,25 @@
+{
+    "name": "Allison Dixon",
+    "age": 46,
+    "address": {
+        "street": "Saunders Mills",
+        "city": "Sheilaside",
+        "state": "Texas",
+        "zip": "45028"
+    },
+    "contact": {
+        "phone": "834-958-2778",
+        "servicePhone": "800061170"
+    },
+    "birthday": "1979-12-05",
+    "ip": "216.24.187.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Address down customer child other off former stage. Successful simple future not.\nIncluding use never memory director product power.",
+        "bio": "Blue material expect prepare radio. Likely to edge concern accept development.\nName person pattern but two military born. Ahead watch along program world end but."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
