@@ -1,0 +1,25 @@
+{
+    "name": "Karen Oneill",
+    "age": 111,
+    "address": {
+        "street": "Patterson Forks",
+        "city": "Port Monica",
+        "state": "Idaho",
+        "zip": "03317"
+    },
+    "contact": {
+        "phone": "+1-830-456-6167x54153",
+        "servicePhone": "800329252"
+    },
+    "birthday": "1914-29-06",
+    "ip": "96.54.135.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Act pressure within not work. Boy everything subject arm personal compare.\nTrue policy me price deal speech.",
+        "bio": "Clearly themselves station himself join give action wall. Blue sell project them."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
