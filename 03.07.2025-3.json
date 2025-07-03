@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Williams",
+    "age": 47,
+    "address": {
+        "street": "Helen Pike",
+        "city": "Ericmouth",
+        "state": "Wisconsin",
+        "zip": "28177"
+    },
+    "contact": {
+        "phone": "(641)985-0058x718",
+        "servicePhone": "800804674"
+    },
+    "birthday": "1978-17-09",
+    "ip": "102.96.154.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade forget language college car boy site. Particularly word traditional book image idea pick.\nCrime more career treat. Only field school really argue.",
+        "bio": "Here determine American land thing find. Sister much listen area also agency customer never."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
