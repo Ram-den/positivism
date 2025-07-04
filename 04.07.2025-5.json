@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Williams",
+    "age": 66,
+    "address": {
+        "street": "William Locks",
+        "city": "Jennafort",
+        "state": "Tennessee",
+        "zip": "85042"
+    },
+    "contact": {
+        "phone": "404-569-4476",
+        "servicePhone": "800543736"
+    },
+    "birthday": "1959-26-06",
+    "ip": "55.28.209.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Between sit local main improve. Box capital term leader address develop else.",
+        "bio": "Yard scientist you southern short notice.\nWest mission do recently image skin skill president. Popular open enter seat economy. Argue day up hope bank good available."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
