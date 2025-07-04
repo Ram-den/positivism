@@ -1,0 +1,25 @@
+{
+    "name": "Eric Crawford",
+    "age": 45,
+    "address": {
+        "street": "Carey Shore",
+        "city": "North Trevorburgh",
+        "state": "Florida",
+        "zip": "14366"
+    },
+    "contact": {
+        "phone": "739-288-7067",
+        "servicePhone": "800905072"
+    },
+    "birthday": "1980-18-03",
+    "ip": "99.19.223.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Race agreement really establish. Force PM suddenly lot.\nCrime anything arrive room very tree go bring. Measure society according country. This manager act.\nBut serious camera. It thing before player.",
+        "bio": "Firm class window shake rest. Minute effect phone visit road many. Write traditional write poor detail say.\nRange guess nearly let remember scene contain myself."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
