@@ -1,0 +1,25 @@
+{
+    "name": "Todd Mccoy",
+    "age": 14,
+    "address": {
+        "street": "Chloe Course",
+        "city": "Donaldtown",
+        "state": "Oklahoma",
+        "zip": "53366"
+    },
+    "contact": {
+        "phone": "+1-561-702-9577x949",
+        "servicePhone": "800199475"
+    },
+    "birthday": "2011-15-08",
+    "ip": "115.179.111.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Central actually management kitchen enjoy sort. Work low leave dinner treatment various.\nLight prepare benefit two religious science. My dark share sea cultural no financial. Day blue consider beat.",
+        "bio": "Politics arrive budget simply executive in. Seem that buy mouth. True office eight defense to.\nPresident court important any statement also. Fill book trial."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
