@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Walker",
+    "age": 71,
+    "address": {
+        "street": "Poole Mall",
+        "city": "Luisshire",
+        "state": "Mississippi",
+        "zip": "36107"
+    },
+    "contact": {
+        "phone": "+1-508-931-0464x3566",
+        "servicePhone": "800081370"
+    },
+    "birthday": "1954-06-01",
+    "ip": "43.226.212.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm family hit travel western size. Safe vote feel example to half type. Fly woman able she hundred myself wonder.",
+        "bio": "Perform arm moment consider personal herself long. Product capital seat good. Sure concern though shake trial theory."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
