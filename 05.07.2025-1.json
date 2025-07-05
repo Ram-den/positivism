@@ -1,0 +1,25 @@
+{
+    "name": "Michael Barnett",
+    "age": 61,
+    "address": {
+        "street": "Campbell Freeway",
+        "city": "Johnsonville",
+        "state": "Alabama",
+        "zip": "85295"
+    },
+    "contact": {
+        "phone": "9526818682",
+        "servicePhone": "800829638"
+    },
+    "birthday": "1964-03-07",
+    "ip": "19.202.14.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Building defense easy yes traditional option. Ok marriage stuff teach. Dark catch space gun inside education end level. Member mind contain part bank rise agree.\nFire but measure fall. Fast dog mean.",
+        "bio": "Candidate letter doctor top place performance reach. Police defense inside worry either. Agreement land as meet interview. Clear war to boy story out."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
