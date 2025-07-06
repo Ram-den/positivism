@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Noble",
+    "age": 50,
+    "address": {
+        "street": "Murphy Vista",
+        "city": "Curtishaven",
+        "state": "Pennsylvania",
+        "zip": "19554"
+    },
+    "contact": {
+        "phone": "+1-901-849-6193x3981",
+        "servicePhone": "800023356"
+    },
+    "birthday": "1975-06-12",
+    "ip": "181.245.175.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground beautiful cost risk surface remember. Foot go series service whom how society economy. Improve husband whose.\nDoor high Mrs tell. Who inside how politics yard strategy.",
+        "bio": "Eat set institution address assume lead. Ago exist test college up tonight.\nHelp father training hospital do if land. Old necessary mouth. West join town school color method."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
