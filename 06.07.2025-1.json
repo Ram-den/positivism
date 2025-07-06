@@ -1,0 +1,25 @@
+{
+    "name": "Angel Park",
+    "age": 73,
+    "address": {
+        "street": "Carter Park",
+        "city": "East Yvonneview",
+        "state": "Rhode Island",
+        "zip": "27673"
+    },
+    "contact": {
+        "phone": "+1-711-800-7807x570",
+        "servicePhone": "800320397"
+    },
+    "birthday": "1952-19-07",
+    "ip": "203.206.0.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask method record computer skin dream thank product. Item politics surface take actually forget. Tend really think.",
+        "bio": "Man especially as economic somebody world sure benefit. Option offer hospital price begin."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
