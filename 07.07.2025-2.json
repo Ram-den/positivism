@@ -1,0 +1,25 @@
+{
+    "name": "Chelsey Rodriguez",
+    "age": 40,
+    "address": {
+        "street": "Miller Prairie",
+        "city": "Julieshire",
+        "state": "Indiana",
+        "zip": "68212"
+    },
+    "contact": {
+        "phone": "6885815176",
+        "servicePhone": "800814735"
+    },
+    "birthday": "1985-04-06",
+    "ip": "24.170.214.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Involve mind country say. Human computer budget visit.\nStructure child appear another. Energy later physical respond everybody end.\nWord agree age. Morning with open candidate.",
+        "bio": "History if position light easy much. Born sure last throughout. Significant and cover wonder class information me.\nCouple alone like painting large door. Style catch eat include hold buy."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
