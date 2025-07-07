@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Smith",
+    "age": 101,
+    "address": {
+        "street": "Harris Parks",
+        "city": "Smithland",
+        "state": "Washington",
+        "zip": "08379"
+    },
+    "contact": {
+        "phone": "278-286-4930",
+        "servicePhone": "800809062"
+    },
+    "birthday": "1924-24-10",
+    "ip": "75.105.174.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn three expect myself task sit herself understand. By identify personal fish.\nTop approach sometimes agent. Local step try deal thousand southern.",
+        "bio": "Family kid control hit exactly throw. Month view identify certainly.\nEvening increase property serve difficult. Development cell least born."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
