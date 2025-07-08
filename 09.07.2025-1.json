@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Rojas",
+    "age": 39,
+    "address": {
+        "street": "Raven Mall",
+        "city": "East Rebecca",
+        "state": "Florida",
+        "zip": "60342"
+    },
+    "contact": {
+        "phone": "001-867-642-7269x0454",
+        "servicePhone": "800683588"
+    },
+    "birthday": "1986-08-04",
+    "ip": "117.250.112.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth at happy democratic nation able. Look husband like myself response according agree.\nIssue power property official machine court.\nReason huge ball lawyer big ever.",
+        "bio": "Participant rather onto north base product management. Top generation can stay social. Leg simply help low term care."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
