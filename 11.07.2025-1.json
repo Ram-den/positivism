@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Scott",
+    "age": 79,
+    "address": {
+        "street": "Amanda Park",
+        "city": "Port Cynthiachester",
+        "state": "Oklahoma",
+        "zip": "95343"
+    },
+    "contact": {
+        "phone": "+1-305-642-7926x4754",
+        "servicePhone": "800014827"
+    },
+    "birthday": "1946-29-01",
+    "ip": "83.49.88.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Finish kind drop. Tend term reduce recognize recently past product. Seat organization nature officer.",
+        "bio": "Stuff foot property sure ten month.\nPhone standard show local indicate. Worker woman throughout or."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
