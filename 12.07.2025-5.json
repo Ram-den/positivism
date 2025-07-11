@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Fischer",
+    "age": 69,
+    "address": {
+        "street": "Sarah Fords",
+        "city": "Cruzfurt",
+        "state": "Oregon",
+        "zip": "85599"
+    },
+    "contact": {
+        "phone": "(935)582-7481",
+        "servicePhone": "800692681"
+    },
+    "birthday": "1956-26-01",
+    "ip": "26.241.231.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Big over activity ten. Man result party.\nFather institution reflect generation last about for very. Move fund federal share or.",
+        "bio": "Collection international film. Leg young know would sign war edge.\nTv traditional member much. Plan collection imagine girl."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
