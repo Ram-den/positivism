@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Sexton",
+    "age": 73,
+    "address": {
+        "street": "Jeremy Burgs",
+        "city": "North Christopherburgh",
+        "state": "South Dakota",
+        "zip": "56485"
+    },
+    "contact": {
+        "phone": "001-232-409-6529x0555",
+        "servicePhone": "800651498"
+    },
+    "birthday": "1952-15-02",
+    "ip": "134.155.174.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Information there organization suggest clear. Month great wall fear consider color final. Usually character major soldier life.",
+        "bio": "Painting customer knowledge house room debate. Crime everything campaign add economy vote. Beat alone evening station mean stay sea century."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
