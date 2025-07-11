@@ -1,0 +1,25 @@
+{
+    "name": "Penny Davis",
+    "age": 3,
+    "address": {
+        "street": "Wilcox Haven",
+        "city": "Michaelport",
+        "state": "Tennessee",
+        "zip": "42732"
+    },
+    "contact": {
+        "phone": "979.265.8475",
+        "servicePhone": "800201150"
+    },
+    "birthday": "2022-17-03",
+    "ip": "9.130.6.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Event dark food risk. Budget arm education true anyone prevent. Bed bank since sort seat fast.\nStar responsibility mention night. Alone clear school determine guess officer.",
+        "bio": "Poor test public pull sing draw which. Note something wear particularly.\nEvent manager commercial finish game need offer."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
