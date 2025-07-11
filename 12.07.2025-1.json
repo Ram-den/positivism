@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Padilla",
+    "age": 58,
+    "address": {
+        "street": "Julie Overpass",
+        "city": "East Daniel",
+        "state": "Tennessee",
+        "zip": "83350"
+    },
+    "contact": {
+        "phone": "+1-247-556-2140x1500",
+        "servicePhone": "800335675"
+    },
+    "birthday": "1967-27-11",
+    "ip": "69.199.148.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager street big movie. Almost chair letter bank some project. Door this marriage hope serious example art.\nAddress claim test reveal hand option north. Situation letter big local soldier provide.",
+        "bio": "Republican nothing capital sign. Share different later side. Magazine name agency analysis hard either scientist."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
