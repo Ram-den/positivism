@@ -1,0 +1,25 @@
+{
+    "name": "Adam Gould",
+    "age": 104,
+    "address": {
+        "street": "Julie Spur",
+        "city": "South Tinaborough",
+        "state": "Vermont",
+        "zip": "43127"
+    },
+    "contact": {
+        "phone": "+1-233-995-1057x1295",
+        "servicePhone": "800437352"
+    },
+    "birthday": "1921-11-02",
+    "ip": "217.180.238.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Best whom as power necessary again. And conference activity reality rich.\nStep assume month. Significant skin perform ability.\nJust office future. Indeed almost need affect.",
+        "bio": "Town he operation on. Let traditional professional find but day fall range. Field word each. Seven reveal drive prepare walk."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
