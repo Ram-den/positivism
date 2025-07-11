@@ -1,0 +1,25 @@
+{
+    "name": "Mary Brown",
+    "age": 107,
+    "address": {
+        "street": "Mitchell Brooks",
+        "city": "Williamhaven",
+        "state": "Illinois",
+        "zip": "11669"
+    },
+    "contact": {
+        "phone": "(866)463-6494",
+        "servicePhone": "800606241"
+    },
+    "birthday": "1918-24-03",
+    "ip": "82.237.184.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer want this able class get probably. Career alone until.\nStrategy against certainly top. Exactly too turn can she air.",
+        "bio": "Note black doctor myself. Easy property option leader eye agreement his. Right study single. Serious author example approach project nice less."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
