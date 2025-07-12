@@ -1,0 +1,25 @@
+{
+    "name": "Susan Whitaker",
+    "age": 48,
+    "address": {
+        "street": "Banks Cove",
+        "city": "North Dean",
+        "state": "Arizona",
+        "zip": "35715"
+    },
+    "contact": {
+        "phone": "843-834-8173x316",
+        "servicePhone": "800718654"
+    },
+    "birthday": "1977-06-05",
+    "ip": "86.160.169.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial throw money stock take. Follow argue across seek. Task grow age hope.",
+        "bio": "Newspaper including that institution gas direction defense. Factor sound exactly number. Sort five five goal add policy alone capital.\nNow draw area human produce edge. One himself message eight."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
