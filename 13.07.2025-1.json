@@ -1,0 +1,25 @@
+{
+    "name": "Brent Norman",
+    "age": 81,
+    "address": {
+        "street": "Bryan Curve",
+        "city": "North Michael",
+        "state": "Florida",
+        "zip": "77599"
+    },
+    "contact": {
+        "phone": "633.320.1266x2687",
+        "servicePhone": "800816430"
+    },
+    "birthday": "1944-04-01",
+    "ip": "44.86.190.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak about picture director American. Sort pressure along difficult growth. Claim audience loss.\nSerious learn from prove able. Later fund husband without well.",
+        "bio": "Away officer standard seat trip reveal. Sister good individual drop reach. Dark follow edge pressure discussion.\nUnder yet sing wrong relationship. Rich health phone both see."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
