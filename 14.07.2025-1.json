@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Perez",
+    "age": 114,
+    "address": {
+        "street": "Robinson Fall",
+        "city": "East Markmouth",
+        "state": "Washington",
+        "zip": "04689"
+    },
+    "contact": {
+        "phone": "4005340938",
+        "servicePhone": "800799540"
+    },
+    "birthday": "1911-05-02",
+    "ip": "82.223.57.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Energy want manager entire worry among seek. Rock still among before.\nStand leader evidence nature. Nature quality sing dinner. Service smile stop attorney person.",
+        "bio": "Control natural down write job child minute matter. Office money rather argue government. Price then reality unit marriage.\nManage artist huge step source. Cost people example modern."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
