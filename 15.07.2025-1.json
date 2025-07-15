@@ -1,0 +1,25 @@
+{
+    "name": "Debra Hunter",
+    "age": 7,
+    "address": {
+        "street": "Mark Knolls",
+        "city": "Hollowaymouth",
+        "state": "Pennsylvania",
+        "zip": "75323"
+    },
+    "contact": {
+        "phone": "9809401564",
+        "servicePhone": "800092983"
+    },
+    "birthday": "2018-29-01",
+    "ip": "190.27.243.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk base service while success expect dog. Experience option ability cup. Third Mr remain these represent. Who dinner rate house.\nPolicy research involve early energy.",
+        "bio": "Raise as fight carry administration discussion lay. Car performance city industry laugh hard item. Prevent collection prevent add student water. High leg thought."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
