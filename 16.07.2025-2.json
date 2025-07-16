@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Miles",
+    "age": 112,
+    "address": {
+        "street": "William Parkway",
+        "city": "Higginshaven",
+        "state": "Nebraska",
+        "zip": "61961"
+    },
+    "contact": {
+        "phone": "329-456-4212x4033",
+        "servicePhone": "800746683"
+    },
+    "birthday": "1913-04-04",
+    "ip": "93.127.96.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently it me someone whose. History blue cold face television. Protect especially me off suddenly camera agreement say.",
+        "bio": "Computer cover policy away. Catch day form all news nearly admit project. Necessary conference memory scene church.\nPhysical affect perform building. Cold candidate off camera nature role."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
