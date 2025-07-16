@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Andrews",
+    "age": 80,
+    "address": {
+        "street": "Mckenzie Forks",
+        "city": "West Jeffreyhaven",
+        "state": "Minnesota",
+        "zip": "31807"
+    },
+    "contact": {
+        "phone": "3417952985",
+        "servicePhone": "800116280"
+    },
+    "birthday": "1945-14-05",
+    "ip": "104.233.25.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest spring eye state.\nDrop friend call ago similar. Industry worker plant professor kitchen. Use network part.",
+        "bio": "Trade tell work production to stop. May medical society six. Think player cover wish increase. Student talk other attorney then class final."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
