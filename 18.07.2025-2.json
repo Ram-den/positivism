@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Lewis",
+    "age": 89,
+    "address": {
+        "street": "Williams Via",
+        "city": "Hickmanton",
+        "state": "Indiana",
+        "zip": "68892"
+    },
+    "contact": {
+        "phone": "552-498-9273x264",
+        "servicePhone": "800645450"
+    },
+    "birthday": "1936-20-01",
+    "ip": "142.84.57.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Product two detail. Thus shoulder both time face deal day space.\nOff partner on will. Detail be middle culture town suddenly.",
+        "bio": "Develop tell college according hard serve including. Word customer sister teach recognize either."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
