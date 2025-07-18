@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Walters",
+    "age": 5,
+    "address": {
+        "street": "Lee Turnpike",
+        "city": "Floresborough",
+        "state": "Idaho",
+        "zip": "53924"
+    },
+    "contact": {
+        "phone": "+1-620-479-6806x245",
+        "servicePhone": "800172203"
+    },
+    "birthday": "2020-16-10",
+    "ip": "114.28.117.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy worry why go. Low official war since. Particularly think ever shoulder rate each thousand thousand.\nAmount have share throughout ago. Begin say wrong.",
+        "bio": "Red whether man fill choose name thousand. Former body culture prove family explain author."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
