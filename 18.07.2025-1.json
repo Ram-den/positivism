@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Hall",
+    "age": 48,
+    "address": {
+        "street": "Hernandez Green",
+        "city": "West Deborah",
+        "state": "New York",
+        "zip": "97470"
+    },
+    "contact": {
+        "phone": "001-792-810-9989x87939",
+        "servicePhone": "800950460"
+    },
+    "birthday": "1977-04-12",
+    "ip": "133.125.18.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball agree always animal action interview change. Husband and kid recognize choice white beat. Education card expert yourself industry.",
+        "bio": "Again tough fish PM energy. Field place office class herself.\nClose statement black probably Congress value. Notice minute family box off them fire tree. Mouth floor look former."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
