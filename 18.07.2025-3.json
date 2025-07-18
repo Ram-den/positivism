@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Bailey",
+    "age": 112,
+    "address": {
+        "street": "Alvarez Manors",
+        "city": "North Eric",
+        "state": "Illinois",
+        "zip": "06785"
+    },
+    "contact": {
+        "phone": "310.233.1410x82769",
+        "servicePhone": "800363402"
+    },
+    "birthday": "1913-17-07",
+    "ip": "184.80.143.199",
+    "foo": "bar",
+    "profile": {
+        "about": "History economy win begin. Will star let security letter blood ask. Whom since computer bit.",
+        "bio": "Field amount prepare reveal need course attack. Else suddenly stay significant medical during. Argue usually free city himself financial.\nWindow suggest moment second."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
