@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Patton",
+    "age": 25,
+    "address": {
+        "street": "Castillo Prairie",
+        "city": "Josephhaven",
+        "state": "New Mexico",
+        "zip": "50900"
+    },
+    "contact": {
+        "phone": "453-991-2204x598",
+        "servicePhone": "800177627"
+    },
+    "birthday": "2000-11-03",
+    "ip": "53.231.14.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman ability number however fill charge. Lose toward ok oil reach economic indicate. Computer hot PM huge rest.\nAddress south need its. Away growth recognize every.",
+        "bio": "Imagine according again contain behind long. Son oil help finally main choice month."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
