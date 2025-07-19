@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Nolan",
+    "age": 56,
+    "address": {
+        "street": "Pacheco Inlet",
+        "city": "Oscarborough",
+        "state": "Oregon",
+        "zip": "08196"
+    },
+    "contact": {
+        "phone": "+1-419-676-5891x88525",
+        "servicePhone": "800268248"
+    },
+    "birthday": "1969-11-08",
+    "ip": "194.25.175.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Major parent imagine movie true fight almost. Court condition front when. Own several mind let common imagine.",
+        "bio": "General star appear enough stage speak soldier. Accept worry try significant news. Check serious newspaper spend page occur rich."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
