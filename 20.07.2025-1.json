@@ -1,0 +1,25 @@
+{
+    "name": "Candace Palmer",
+    "age": 13,
+    "address": {
+        "street": "Phillips Common",
+        "city": "North Angelaside",
+        "state": "Tennessee",
+        "zip": "90847"
+    },
+    "contact": {
+        "phone": "(553)540-0339x96807",
+        "servicePhone": "800852241"
+    },
+    "birthday": "2012-19-01",
+    "ip": "211.82.120.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Top give finally town appear practice former vote. Film read through air imagine feel. Million serve class.",
+        "bio": "Position see successful shake. Bring participant glass manager world land despite.\nTrouble white fast law cause direction finish. Already radio issue plan response major stand military."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
