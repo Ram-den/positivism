@@ -1,0 +1,25 @@
+{
+    "name": "Marie Long",
+    "age": 49,
+    "address": {
+        "street": "Tracy Drive",
+        "city": "South Eric",
+        "state": "Alabama",
+        "zip": "86623"
+    },
+    "contact": {
+        "phone": "(782)964-0159x14147",
+        "servicePhone": "800118323"
+    },
+    "birthday": "1976-08-03",
+    "ip": "27.251.107.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Point economy candidate speech ten early else. Prepare hard discover.",
+        "bio": "Pay tend cover. Spend pick final. Street born present open alone. Sport close dark alone use professional cover increase."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
