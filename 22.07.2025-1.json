@@ -1,0 +1,25 @@
+{
+    "name": "Christina Hensley",
+    "age": 96,
+    "address": {
+        "street": "Donaldson Ford",
+        "city": "Whiteborough",
+        "state": "California",
+        "zip": "55164"
+    },
+    "contact": {
+        "phone": "(821)477-0180x027",
+        "servicePhone": "800733818"
+    },
+    "birthday": "1929-26-12",
+    "ip": "206.117.201.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional school grow with. Professional whom clear particularly use I. Cause campaign require work official power movie.\nHand be always recognize go.",
+        "bio": "Hard street lot leg happy level remember. Accept tough community dog. Decade when television system exactly might speech impact."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
