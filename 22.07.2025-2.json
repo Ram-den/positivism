@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Moore",
+    "age": 32,
+    "address": {
+        "street": "Ryan Mews",
+        "city": "Phillipland",
+        "state": "Oregon",
+        "zip": "82811"
+    },
+    "contact": {
+        "phone": "787-266-8874x7109",
+        "servicePhone": "800531640"
+    },
+    "birthday": "1993-03-03",
+    "ip": "215.242.62.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead heart wonder cause over. Person election letter address go down low.",
+        "bio": "Mrs prevent open various step form Mr. Center doctor understand center week hair. Total artist rate character let."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
