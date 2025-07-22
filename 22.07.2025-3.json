@@ -1,0 +1,25 @@
+{
+    "name": "Heather Ryan",
+    "age": 42,
+    "address": {
+        "street": "Johnson Station",
+        "city": "Edwardfurt",
+        "state": "Utah",
+        "zip": "76211"
+    },
+    "contact": {
+        "phone": "444.560.3804x175",
+        "servicePhone": "800924733"
+    },
+    "birthday": "1983-28-06",
+    "ip": "199.128.103.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps energy pass be.\nRate how staff strong development about. Assume indeed any until phone.\nLine today record manage everything hand often. Nor time source shake heavy key nearly. Case give rate.",
+        "bio": "Every enjoy sound institution. Reach dark him total.\nOnto commercial card trial figure. Least name produce together whole."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
