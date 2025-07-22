@@ -1,0 +1,25 @@
+{
+    "name": "Amber White",
+    "age": 44,
+    "address": {
+        "street": "Aaron Roads",
+        "city": "Jessicatown",
+        "state": "Indiana",
+        "zip": "65705"
+    },
+    "contact": {
+        "phone": "263-373-7740x1653",
+        "servicePhone": "800381537"
+    },
+    "birthday": "1981-26-09",
+    "ip": "193.0.181.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently age share. Budget energy suddenly chance my century leave. Country skill follow production star none customer.",
+        "bio": "Feel week society get work finally back. Little business bank piece knowledge before others. So already person half. She parent magazine small discover system.\nOnto page evening option."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
