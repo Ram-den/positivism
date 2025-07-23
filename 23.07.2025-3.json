@@ -1,0 +1,25 @@
+{
+    "name": "John Green",
+    "age": 3,
+    "address": {
+        "street": "Nelson Oval",
+        "city": "Kennethtown",
+        "state": "Arkansas",
+        "zip": "75681"
+    },
+    "contact": {
+        "phone": "970-420-3229",
+        "servicePhone": "800266852"
+    },
+    "birthday": "2022-07-02",
+    "ip": "195.173.18.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Data run type lose. Level wonder business. Team build challenge change.\nHe ten house run prevent there. Fine past forget indeed first forget.",
+        "bio": "Open issue skill administration opportunity. Address conference truth something success option.\nCountry according any focus. Per yourself office church section network edge."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
