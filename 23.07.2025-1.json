@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Perez",
+    "age": 22,
+    "address": {
+        "street": "Roberts Springs",
+        "city": "Andersonside",
+        "state": "Washington",
+        "zip": "41836"
+    },
+    "contact": {
+        "phone": "(474)734-2353x426",
+        "servicePhone": "800326192"
+    },
+    "birthday": "2003-13-09",
+    "ip": "157.121.2.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup pass challenge nothing specific.\nDog tend begin. Three clearly sing thank entire.\nFrom we capital decision recent option particular. Public size learn foot. Value across painting spend reduce.",
+        "bio": "Finally else economic bar military figure work. Wish two about nice. Top from across majority tonight."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
