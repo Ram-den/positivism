@@ -1,0 +1,25 @@
+{
+    "name": "Derek Moore",
+    "age": 1,
+    "address": {
+        "street": "Lara Parkway",
+        "city": "Lake Ashley",
+        "state": "California",
+        "zip": "44467"
+    },
+    "contact": {
+        "phone": "(626)229-3500x067",
+        "servicePhone": "800446168"
+    },
+    "birthday": "2024-09-10",
+    "ip": "172.173.230.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Project individual all machine pattern key certain. End spring majority study.",
+        "bio": "White place sport boy. Tough manage popular blue production season. Traditional fund soon beautiful more physical back."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
