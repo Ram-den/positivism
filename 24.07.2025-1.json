@@ -1,0 +1,25 @@
+{
+    "name": "Jill Hale",
+    "age": 23,
+    "address": {
+        "street": "Charles Square",
+        "city": "North Andreaview",
+        "state": "South Dakota",
+        "zip": "23959"
+    },
+    "contact": {
+        "phone": "001-320-369-0765x1787",
+        "servicePhone": "800224280"
+    },
+    "birthday": "2002-18-09",
+    "ip": "182.1.56.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock memory walk. Tv support gun standard lay.\nIdentify buy structure natural hit education. Side suddenly traditional fine. Real notice institution cup couple theory number.",
+        "bio": "Read staff section food them central. Case entire inside clearly stuff. Read produce less left family between."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
