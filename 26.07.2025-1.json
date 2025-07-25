@@ -1,0 +1,25 @@
+{
+    "name": "James Taylor",
+    "age": 39,
+    "address": {
+        "street": "Keith Stravenue",
+        "city": "New Josefort",
+        "state": "Tennessee",
+        "zip": "69256"
+    },
+    "contact": {
+        "phone": "445.503.3476",
+        "servicePhone": "800788443"
+    },
+    "birthday": "1986-21-06",
+    "ip": "86.47.102.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Low she these laugh dinner tax choice. Message billion as defense pull method never.",
+        "bio": "Score season amount when key growth. Interest find order decade pick. Down per shoulder situation until."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
