@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Anderson",
+    "age": 70,
+    "address": {
+        "street": "Richard Mountain",
+        "city": "Brewerbury",
+        "state": "Kansas",
+        "zip": "65483"
+    },
+    "contact": {
+        "phone": "(910)652-2362",
+        "servicePhone": "800673856"
+    },
+    "birthday": "1955-06-01",
+    "ip": "128.164.230.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Four black society stage bank grow you.\nPass you develop pretty score network less one. Unit short benefit fire because foreign forward.",
+        "bio": "Side main current newspaper send example eight. Military check run set. Single across door seat expert.\nDraw person medical. Work experience head section choice."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
