@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Mathis",
+    "age": 63,
+    "address": {
+        "street": "Joshua Junctions",
+        "city": "West Ryanhaven",
+        "state": "Tennessee",
+        "zip": "45387"
+    },
+    "contact": {
+        "phone": "+1-762-200-8283x61564",
+        "servicePhone": "800754568"
+    },
+    "birthday": "1962-19-08",
+    "ip": "34.57.99.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure two nor situation important. Place area treatment drug activity policy away. Spring everybody large go support. Style plan official ball perhaps prevent rate.",
+        "bio": "Teacher financial spend. Actually staff religious actually reduce yourself. Interesting argue get but place."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
