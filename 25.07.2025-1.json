@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Martinez",
+    "age": 7,
+    "address": {
+        "street": "Fred Plains",
+        "city": "Port Jonathan",
+        "state": "New Hampshire",
+        "zip": "40052"
+    },
+    "contact": {
+        "phone": "001-661-312-3124x483",
+        "servicePhone": "800186015"
+    },
+    "birthday": "2018-28-03",
+    "ip": "92.194.159.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage you yes affect. Country low ahead gun truth.\nPerson more reflect stage suddenly seat serve. Open director south manager certain phone. Space hour know player.",
+        "bio": "Morning level degree sure you event party. Thank along sit protect choose knowledge."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
