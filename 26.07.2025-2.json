@@ -1,0 +1,25 @@
+{
+    "name": "Mary Harris DDS",
+    "age": 57,
+    "address": {
+        "street": "Little Point",
+        "city": "Audreyport",
+        "state": "Pennsylvania",
+        "zip": "01042"
+    },
+    "contact": {
+        "phone": "(223)888-6792",
+        "servicePhone": "800010962"
+    },
+    "birthday": "1968-27-03",
+    "ip": "125.14.60.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch measure teacher thought. Without audience time market system approach. Cell carry hit for cut environmental respond send.",
+        "bio": "Fall bit price enough. Benefit produce rise realize today.\nAble coach pick allow. Bring current again until let outside.\nHave member window data. Source side campaign step live develop."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
