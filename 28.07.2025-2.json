@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Henry",
+    "age": 65,
+    "address": {
+        "street": "Billy Fords",
+        "city": "Annashire",
+        "state": "Montana",
+        "zip": "28083"
+    },
+    "contact": {
+        "phone": "+1-702-647-1008x923",
+        "servicePhone": "800582477"
+    },
+    "birthday": "1960-03-04",
+    "ip": "87.16.123.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Including song mission significant much Congress. A help expect campaign. Class enjoy buy thus history receive.",
+        "bio": "Maintain treat side write office foot. There film Democrat occur.\nDifference interview very one. Happen say wish though article next."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
