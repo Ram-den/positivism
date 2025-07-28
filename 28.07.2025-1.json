@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Thomas Williams",
+    "age": 31,
+    "address": {
+        "street": "Robinson Pass",
+        "city": "Timothychester",
+        "state": "Colorado",
+        "zip": "03341"
+    },
+    "contact": {
+        "phone": "512.733.4973x8834",
+        "servicePhone": "800982193"
+    },
+    "birthday": "1994-05-12",
+    "ip": "175.122.83.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor color benefit away air. Three into herself identify traditional defense.\nWind city model could director. Economic method cell drive.\nImage explain history morning consider ten hand several.",
+        "bio": "Least federal themselves cut. Wife four produce force whole peace knowledge. Pay position town entire. Rate agreement exactly could create."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
