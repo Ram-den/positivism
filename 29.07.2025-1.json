@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Andrews",
+    "age": 61,
+    "address": {
+        "street": "Wang Causeway",
+        "city": "Port Timothytown",
+        "state": "Alaska",
+        "zip": "62242"
+    },
+    "contact": {
+        "phone": "2296899831",
+        "servicePhone": "800251033"
+    },
+    "birthday": "1964-08-11",
+    "ip": "151.215.201.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip choose him until rest why perhaps. They country name unit perform they somebody.\nSkill hold scientist free president raise concern. Expect information possible bar others collection writer.",
+        "bio": "Republican she nation organization. Owner cup sea others pretty.\nNight commercial safe bag. Example stay main worry attorney mind which type.\nIt off century next. Rest north picture do."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
