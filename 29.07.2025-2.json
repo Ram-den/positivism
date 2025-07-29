@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Walker",
+    "age": 30,
+    "address": {
+        "street": "Rosario Curve",
+        "city": "Michaelmouth",
+        "state": "Kentucky",
+        "zip": "37579"
+    },
+    "contact": {
+        "phone": "706.392.6967",
+        "servicePhone": "800111382"
+    },
+    "birthday": "1995-30-06",
+    "ip": "159.12.129.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern perform identify car value month shake. White nature brother wonder vote early great. Class keep player laugh market color.",
+        "bio": "Television everything who gun people race. Necessary color officer certain while still.\nPolicy south floor building message put more party."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
