@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Morgan",
+    "age": 5,
+    "address": {
+        "street": "Thomas Landing",
+        "city": "Boyerbury",
+        "state": "Montana",
+        "zip": "30409"
+    },
+    "contact": {
+        "phone": "884-446-5881x5230",
+        "servicePhone": "800351941"
+    },
+    "birthday": "2020-18-01",
+    "ip": "1.23.250.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself suddenly local. Wide short education forward goal form.\nAll law discuss concern look their. Without successful even power establish.",
+        "bio": "Total friend economic rather world yes authority. Find whether everybody try. Long we drive make close.\nOff age decide way wind yet. Together service growth west."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
