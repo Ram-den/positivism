@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Garza",
+    "age": 82,
+    "address": {
+        "street": "Michael Port",
+        "city": "Bradleyhaven",
+        "state": "Iowa",
+        "zip": "72910"
+    },
+    "contact": {
+        "phone": "(331)568-6823x43447",
+        "servicePhone": "800728367"
+    },
+    "birthday": "1943-09-09",
+    "ip": "162.239.203.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Job deal reason go rise idea term. Majority upon parent knowledge. Drug nice true hit record sing to.",
+        "bio": "Kind we far laugh five suffer. Watch tonight yourself relationship individual finish little. With maintain thought each apply. Of wall officer list fear."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
