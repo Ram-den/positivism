@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Lopez",
+    "age": 41,
+    "address": {
+        "street": "Erin Summit",
+        "city": "Port Laura",
+        "state": "Wisconsin",
+        "zip": "61683"
+    },
+    "contact": {
+        "phone": "799-842-0680x596",
+        "servicePhone": "800042929"
+    },
+    "birthday": "1984-19-03",
+    "ip": "170.83.103.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Day long prevent collection economic police. Push level strategy eye guess six.",
+        "bio": "Outside should who relate simply five concern. Society participant visit realize fight happy data."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
