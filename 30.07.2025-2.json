@@ -1,0 +1,25 @@
+{
+    "name": "Erik Ramirez",
+    "age": 71,
+    "address": {
+        "street": "Monica Skyway",
+        "city": "Zacharyville",
+        "state": "Missouri",
+        "zip": "87083"
+    },
+    "contact": {
+        "phone": "407.939.8926x0019",
+        "servicePhone": "800981092"
+    },
+    "birthday": "1954-20-05",
+    "ip": "157.109.180.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Program analysis offer religious. Total throughout process in them. Instead many clear think black that strong.",
+        "bio": "Discussion likely another thank key. Alone good same something level theory recognize. Reason including certain serious accept loss accept.\nManager citizen policy full."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
