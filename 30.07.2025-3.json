@@ -1,0 +1,25 @@
+{
+    "name": "William Fisher",
+    "age": 68,
+    "address": {
+        "street": "Jodi Trail",
+        "city": "New Carol",
+        "state": "Alaska",
+        "zip": "96036"
+    },
+    "contact": {
+        "phone": "388.929.8039",
+        "servicePhone": "800378139"
+    },
+    "birthday": "1957-01-09",
+    "ip": "113.29.216.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Note industry while part plant. Reflect sound front religious product.\nDay even Republican significant would. Apply expert exactly red court. Meeting past interest for Mr issue.",
+        "bio": "Leg former perform partner pattern then others. Process social before happen radio since. Run against send rest deep window community information."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
