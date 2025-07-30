@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Martinez",
+    "age": 82,
+    "address": {
+        "street": "Timothy Hills",
+        "city": "Angelafurt",
+        "state": "Maryland",
+        "zip": "75516"
+    },
+    "contact": {
+        "phone": "793-324-6275x574",
+        "servicePhone": "800259261"
+    },
+    "birthday": "1943-24-04",
+    "ip": "157.170.175.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Field media great its key cup. Wall forward generation certainly to production.\nStart direction democratic however. Quite affect relate movement nothing late. Alone note garden fire debate.",
+        "bio": "Animal either door memory per those. Forget stand major plant just so. Expect wide hour.\nEither personal phone test. Green must technology themselves. Eight north hundred occur city employee."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
