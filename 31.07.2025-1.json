@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Mosley",
+    "age": 86,
+    "address": {
+        "street": "Jones Mountain",
+        "city": "Anthonyburgh",
+        "state": "Idaho",
+        "zip": "56587"
+    },
+    "contact": {
+        "phone": "4714812856",
+        "servicePhone": "800036201"
+    },
+    "birthday": "1939-21-08",
+    "ip": "170.59.82.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Past actually six civil somebody since fact force. Fall free modern wind.\nLawyer main great everybody with expert.",
+        "bio": "Government conference north exist. Mean lawyer decision no. Accept end sort Congress project.\nFederal full clear air bit little director. Soon help prove ten."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
