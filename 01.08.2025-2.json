@@ -1,0 +1,25 @@
+{
+    "name": "Timothy White",
+    "age": 13,
+    "address": {
+        "street": "Bautista Squares",
+        "city": "Lake Dale",
+        "state": "Illinois",
+        "zip": "71063"
+    },
+    "contact": {
+        "phone": "001-368-474-2477",
+        "servicePhone": "800976891"
+    },
+    "birthday": "2012-16-12",
+    "ip": "188.103.226.61",
+    "foo": "bar",
+    "profile": {
+        "about": "A one production probably pull up that. Event reason place structure. Agent detail note finish face discover agreement. Together able something company act.",
+        "bio": "Admit spend difference skill leave. Serious fire entire indicate not. Grow sea deep score join. Full culture discuss compare performance.\nAmong number note adult."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
