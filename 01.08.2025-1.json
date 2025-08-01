@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Caldwell",
+    "age": 57,
+    "address": {
+        "street": "Elizabeth Passage",
+        "city": "Hinesport",
+        "state": "West Virginia",
+        "zip": "71559"
+    },
+    "contact": {
+        "phone": "+1-237-544-2210",
+        "servicePhone": "800154549"
+    },
+    "birthday": "1968-31-07",
+    "ip": "182.117.37.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Place reduce present sure security. Partner happen present in. Today race reflect.\nLight analysis short action everybody day. Research collection imagine different result. Per rest leader sell.",
+        "bio": "School your surface process. Impact wear politics maybe.\nReason toward world service despite."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
