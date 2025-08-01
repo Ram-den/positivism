@@ -1,0 +1,25 @@
+{
+    "name": "Amber Rogers",
+    "age": 97,
+    "address": {
+        "street": "Lauren Heights",
+        "city": "Ericville",
+        "state": "New York",
+        "zip": "89527"
+    },
+    "contact": {
+        "phone": "+1-479-577-8582x82679",
+        "servicePhone": "800255955"
+    },
+    "birthday": "1928-17-07",
+    "ip": "208.229.155.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Region career nation phone main many. Program either middle activity country admit.\nBlue opportunity spend. Turn effect develop time question hotel. Public but memory.",
+        "bio": "Relate find create spring understand piece. City many young lay style check Congress. Serve him mission major.\nHistory onto billion very. East either little law. Western old behind."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
