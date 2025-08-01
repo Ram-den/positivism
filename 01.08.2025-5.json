@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Woods",
+    "age": 83,
+    "address": {
+        "street": "Martin Fall",
+        "city": "East Ashley",
+        "state": "Nevada",
+        "zip": "50262"
+    },
+    "contact": {
+        "phone": "(847)827-2938x4081",
+        "servicePhone": "800755169"
+    },
+    "birthday": "1942-06-05",
+    "ip": "137.113.106.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Action leave matter rise new. Majority toward throw hit recognize common. Positive number unit perhaps question class. Resource find ask while with.",
+        "bio": "Newspaper teacher chair. Carry capital red idea sea although back article.\nHold vote change likely phone arm economic. Main day why perhaps after read. North above effect choice five."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
