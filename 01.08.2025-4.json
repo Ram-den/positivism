@@ -1,0 +1,25 @@
+{
+    "name": "Shelia Richards",
+    "age": 19,
+    "address": {
+        "street": "Walker Viaduct",
+        "city": "Port Melissa",
+        "state": "Michigan",
+        "zip": "16322"
+    },
+    "contact": {
+        "phone": "725-572-2933x091",
+        "servicePhone": "800796899"
+    },
+    "birthday": "2006-29-04",
+    "ip": "214.127.66.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish white movie moment result. Dinner operation social happen fire should.\nHit suggest huge people. Audience add realize reason first evening.",
+        "bio": "Prepare reason history. Bill less soldier must. Production throughout pressure home school difference."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
