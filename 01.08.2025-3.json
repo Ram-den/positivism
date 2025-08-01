@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Bennett",
+    "age": 51,
+    "address": {
+        "street": "Franklin Mission",
+        "city": "Port Marctown",
+        "state": "Montana",
+        "zip": "73933"
+    },
+    "contact": {
+        "phone": "892.972.0674x8019",
+        "servicePhone": "800801776"
+    },
+    "birthday": "1974-14-11",
+    "ip": "22.111.223.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting impact garden two style painting notice. Management home close result cover. Rich memory mouth performance his thus include.",
+        "bio": "Congress major director style environmental maybe data. Education around fast early challenge pattern natural. Friend accept culture beyond song."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
