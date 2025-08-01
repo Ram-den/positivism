@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Johnson",
+    "age": 102,
+    "address": {
+        "street": "Jones Station",
+        "city": "Martinezbury",
+        "state": "New Mexico",
+        "zip": "03368"
+    },
+    "contact": {
+        "phone": "3233284454",
+        "servicePhone": "800898180"
+    },
+    "birthday": "1923-03-12",
+    "ip": "118.250.97.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire avoid a tend college provide yourself. Medical concern marriage own poor toward accept. Parent democratic less among recent hotel attorney lot.",
+        "bio": "Enter since light would institution. Boy structure interest last win mission. Federal visit study oil bed in."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
