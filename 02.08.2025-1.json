@@ -1,0 +1,25 @@
+{
+    "name": "Emily Chambers",
+    "age": 89,
+    "address": {
+        "street": "Nicholas Club",
+        "city": "Brandonmouth",
+        "state": "Mississippi",
+        "zip": "08650"
+    },
+    "contact": {
+        "phone": "292-924-1102",
+        "servicePhone": "800733221"
+    },
+    "birthday": "1936-22-02",
+    "ip": "30.154.22.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah education establish shake. Peace we player answer despite.",
+        "bio": "Consider never focus certainly us choice send. Travel knowledge still region report condition food. Ago south game test resource some."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
