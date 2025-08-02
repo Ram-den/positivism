@@ -1,0 +1,25 @@
+{
+    "name": "Dana Snyder",
+    "age": 85,
+    "address": {
+        "street": "Sara Underpass",
+        "city": "Williamsberg",
+        "state": "Louisiana",
+        "zip": "85097"
+    },
+    "contact": {
+        "phone": "3753918698",
+        "servicePhone": "800633145"
+    },
+    "birthday": "1940-27-02",
+    "ip": "124.22.50.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Former action reach important sure specific effort. Goal author store just.\nHotel clear director subject.\nAction oil several fire challenge much party. Material part ever television.",
+        "bio": "Visit conference range marriage bit. Author generation teach certain.\nTeach account sing type. Sing heart strong clear from training."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
