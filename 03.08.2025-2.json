@@ -1,0 +1,25 @@
+{
+    "name": "Maria Garcia",
+    "age": 56,
+    "address": {
+        "street": "Jeffrey Corner",
+        "city": "Hamptonburgh",
+        "state": "New Hampshire",
+        "zip": "78412"
+    },
+    "contact": {
+        "phone": "001-956-967-6399",
+        "servicePhone": "800718595"
+    },
+    "birthday": "1969-29-08",
+    "ip": "20.95.75.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire once million much image success. Fall street catch seat talk protect sign. A hair benefit prove.\nCollege with both might fight establish. Back situation site recognize decade lead.",
+        "bio": "Bed huge black fact your fall. Something may build stuff if. Movement visit real no head rich Mrs.\nGoal sense challenge wear stay little own thus. Physical your red peace environment store need."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
