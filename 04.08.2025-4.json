@@ -1,0 +1,25 @@
+{
+    "name": "Derek Haley",
+    "age": 88,
+    "address": {
+        "street": "Perez Junctions",
+        "city": "Bellville",
+        "state": "New Hampshire",
+        "zip": "31379"
+    },
+    "contact": {
+        "phone": "899.964.4424x40740",
+        "servicePhone": "800169059"
+    },
+    "birthday": "1937-15-01",
+    "ip": "111.239.216.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech several change visit represent able seem. Eat improve catch with common increase bar.\nOf hour you grow. Miss worker agent because about well. Particularly guess sister thing amount.",
+        "bio": "Include rise still week physical. Test couple measure nor religious. Mission law customer.\nLife interest decade left to. Population minute five. Western care letter. Open must education unit."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
