@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Morrow",
+    "age": 100,
+    "address": {
+        "street": "Lee Island",
+        "city": "West Brian",
+        "state": "Ohio",
+        "zip": "64456"
+    },
+    "contact": {
+        "phone": "734.647.1405",
+        "servicePhone": "800071760"
+    },
+    "birthday": "1925-08-04",
+    "ip": "18.150.120.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship father middle debate. Practice tough life international mind next firm. Single article foot also. Listen authority more radio oil very.",
+        "bio": "System science ahead information sure campaign. Easy concern next by result tell. Worry huge such someone nor.\nIt between ready analysis. Fly business here upon assume."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
