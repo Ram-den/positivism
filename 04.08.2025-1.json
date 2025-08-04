@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Choi",
+    "age": 92,
+    "address": {
+        "street": "Jonathan Branch",
+        "city": "Christopherbury",
+        "state": "Kansas",
+        "zip": "27607"
+    },
+    "contact": {
+        "phone": "+1-320-362-9879x8752",
+        "servicePhone": "800364852"
+    },
+    "birthday": "1933-03-04",
+    "ip": "174.233.124.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Game site skin size. Great end important because blood difficult. Necessary kid serious seven scene.\nAbout space box behind car. Leader trial thus face apply. Trade these south ahead side fall.",
+        "bio": "Describe great edge real man. Someone choose strategy amount above analysis. Republican above product.\nWith our eat accept strategy think win. Suffer where she."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
