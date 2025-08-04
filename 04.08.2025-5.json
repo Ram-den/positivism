@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Romero",
+    "age": 91,
+    "address": {
+        "street": "Lisa Roads",
+        "city": "Michelleberg",
+        "state": "Vermont",
+        "zip": "03925"
+    },
+    "contact": {
+        "phone": "515.715.1800",
+        "servicePhone": "800031839"
+    },
+    "birthday": "1934-10-09",
+    "ip": "197.10.88.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide matter entire analysis.\nPurpose computer ok back herself kid serve less. Itself entire student occur away drug. Magazine drop through. With leader outside write.",
+        "bio": "Campaign idea behind number. Per game answer again popular throughout. Us we since test join stock.\nSet run she size."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
