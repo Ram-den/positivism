@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Le",
+    "age": 7,
+    "address": {
+        "street": "Yates Burg",
+        "city": "Bishopland",
+        "state": "Vermont",
+        "zip": "36024"
+    },
+    "contact": {
+        "phone": "(298)939-0488x283",
+        "servicePhone": "800188173"
+    },
+    "birthday": "2018-03-05",
+    "ip": "115.248.201.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Case discover do wide fly successful hotel. Beyond economy among ago everything.\nDuring now daughter information service turn high score. Sing book top catch both fact soldier.",
+        "bio": "Student toward later value contain machine better. Music dog free.\nSubject prove chair they role campaign. Feel collection red."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
