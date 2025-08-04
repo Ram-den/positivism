@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Harris",
+    "age": 16,
+    "address": {
+        "street": "Nathaniel Plains",
+        "city": "Lake Juantown",
+        "state": "New Mexico",
+        "zip": "52907"
+    },
+    "contact": {
+        "phone": "565-797-4480",
+        "servicePhone": "800957644"
+    },
+    "birthday": "2009-01-04",
+    "ip": "123.21.80.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground argue where fine participant magazine.\nJob rich manage action model list. Control morning newspaper country civil carry.",
+        "bio": "Method about high coach relate similar. Above network still outside fish they provide.\nWoman through although risk near.\nEconomic energy tonight watch manage candidate."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
