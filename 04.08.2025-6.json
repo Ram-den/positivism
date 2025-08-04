@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Lawson",
+    "age": 70,
+    "address": {
+        "street": "Small Gardens",
+        "city": "Thomasbury",
+        "state": "Alabama",
+        "zip": "80300"
+    },
+    "contact": {
+        "phone": "(461)822-2372",
+        "servicePhone": "800454616"
+    },
+    "birthday": "1955-06-01",
+    "ip": "174.5.16.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Need factor hope send member matter. Better conference than southern dinner. Every yeah often relationship cut very.\nGarden performance something official. Site win blue very.",
+        "bio": "Sing hotel knowledge cost fish board interesting little. Free include up grow various. At simple card upon ground treatment."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
