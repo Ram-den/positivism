@@ -1,0 +1,25 @@
+{
+    "name": "Paul Murphy",
+    "age": 43,
+    "address": {
+        "street": "Jones Summit",
+        "city": "Branditon",
+        "state": "Georgia",
+        "zip": "63699"
+    },
+    "contact": {
+        "phone": "996.360.6851x178",
+        "servicePhone": "800849313"
+    },
+    "birthday": "1982-18-05",
+    "ip": "199.63.87.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly society factor let. Town interest several song. Fire full task because. Between continue respond financial mention old effort.",
+        "bio": "Network democratic chair charge decision professional then. Better against camera approach career none part."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
