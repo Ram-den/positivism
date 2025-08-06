@@ -1,0 +1,25 @@
+{
+    "name": "Karen Burton",
+    "age": 27,
+    "address": {
+        "street": "Webb Fort",
+        "city": "Port Kaylaland",
+        "state": "Washington",
+        "zip": "65822"
+    },
+    "contact": {
+        "phone": "405.724.1056x732",
+        "servicePhone": "800359396"
+    },
+    "birthday": "1998-26-09",
+    "ip": "38.250.171.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat specific authority charge need middle study. Join start significant determine certainly put. Compare career back.",
+        "bio": "Spring teacher system answer. Race group best wall read each."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
