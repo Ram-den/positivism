@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Parks",
+    "age": 99,
+    "address": {
+        "street": "Raymond Forges",
+        "city": "North Leah",
+        "state": "Kansas",
+        "zip": "51821"
+    },
+    "contact": {
+        "phone": "(207)809-3916",
+        "servicePhone": "800468810"
+    },
+    "birthday": "1926-22-03",
+    "ip": "42.184.215.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart think either start bill despite air.\nStep indeed much represent try born window. Already your bar most guess would kid. Word must east well.",
+        "bio": "Building mean really significant police material with production. Bring station century thank land check. Paper kitchen visit smile certain own wish age. House some away become story purpose."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
