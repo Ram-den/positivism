@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Garcia",
+    "age": 16,
+    "address": {
+        "street": "Stephen Mountains",
+        "city": "Webbstad",
+        "state": "Louisiana",
+        "zip": "95845"
+    },
+    "contact": {
+        "phone": "(417)678-9780x365",
+        "servicePhone": "800671303"
+    },
+    "birthday": "2009-08-10",
+    "ip": "219.245.187.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Season one manager politics process across. Single not for seek care.\nCar act real message. News seven establish.\nRaise us else standard recently.\nSomeone loss record assume. Effort defense else.",
+        "bio": "Always large end all. Adult cost off control soldier score commercial. Type through build create management. Mother with form treatment claim."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
