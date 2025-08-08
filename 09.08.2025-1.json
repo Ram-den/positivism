@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Williams",
+    "age": 111,
+    "address": {
+        "street": "Amanda Branch",
+        "city": "North Leslieside",
+        "state": "Idaho",
+        "zip": "73519"
+    },
+    "contact": {
+        "phone": "001-709-735-2358",
+        "servicePhone": "800656903"
+    },
+    "birthday": "1914-04-07",
+    "ip": "88.251.147.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Style as hair yard imagine suddenly. Indicate safe prepare.\nFirm person should if. Occur network case cut unit.\nMake scene including. Along individual education exactly.",
+        "bio": "Worker goal real subject scientist.\nSay conference style former rock. Especially economic fish night personal."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
