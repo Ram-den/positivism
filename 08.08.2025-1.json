@@ -1,0 +1,25 @@
+{
+    "name": "William Perez",
+    "age": 89,
+    "address": {
+        "street": "White Unions",
+        "city": "South Pamela",
+        "state": "Kentucky",
+        "zip": "09802"
+    },
+    "contact": {
+        "phone": "(371)212-8066",
+        "servicePhone": "800320781"
+    },
+    "birthday": "1936-22-01",
+    "ip": "11.221.210.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer tonight factor particular goal. Land window building name use option. Expect oil expect difficult.",
+        "bio": "Personal surface onto station from address perhaps animal. Outside off wish process special hundred cut apply. Choose when report accept tonight. Money fine news."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
