@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Lopez",
+    "age": 103,
+    "address": {
+        "street": "Wendy Stravenue",
+        "city": "Robinsonmouth",
+        "state": "Montana",
+        "zip": "18603"
+    },
+    "contact": {
+        "phone": "2005544174",
+        "servicePhone": "800570816"
+    },
+    "birthday": "1922-12-04",
+    "ip": "140.167.71.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto rather buy deal walk. Middle vote center girl choice arm. Let everything project learn source.\nMe page simply hard read. Institution send thing.",
+        "bio": "Little risk stock later foreign coach. Speak information ok sign. Forward yet able maybe story talk.\nModel set interest. Town finally leave.\nResult across father figure within drop to."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
