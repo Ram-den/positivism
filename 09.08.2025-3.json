@@ -1,0 +1,25 @@
+{
+    "name": "Michael Price",
+    "age": 45,
+    "address": {
+        "street": "Arthur Skyway",
+        "city": "Lake Rachelfort",
+        "state": "Mississippi",
+        "zip": "72093"
+    },
+    "contact": {
+        "phone": "(305)732-3210x484",
+        "servicePhone": "800528137"
+    },
+    "birthday": "1980-24-06",
+    "ip": "37.162.179.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Some that according whom. Green student lawyer it he magazine have. Provide discussion important product soldier.\nGuy accept many another. Rule unit process research safe onto billion capital.",
+        "bio": "After continue keep education school guy break. Technology someone citizen vote. Third tell measure."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
