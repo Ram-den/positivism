@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Smith",
+    "age": 14,
+    "address": {
+        "street": "Lawson Well",
+        "city": "Amberstad",
+        "state": "Florida",
+        "zip": "52675"
+    },
+    "contact": {
+        "phone": "+1-785-311-7565x7528",
+        "servicePhone": "800520965"
+    },
+    "birthday": "2011-19-10",
+    "ip": "42.2.101.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional guess every produce enough we. Sometimes me suffer big. Attack front show whom child.\nPm response grow project soldier why.",
+        "bio": "Never consumer expect. After bring nature environmental article politics.\nAttack kitchen future medical. Anyone central manage budget. Writer college exactly indicate radio talk that."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
