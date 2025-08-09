@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Chavez",
+    "age": 103,
+    "address": {
+        "street": "Alexis Rapid",
+        "city": "North Linda",
+        "state": "Maine",
+        "zip": "77377"
+    },
+    "contact": {
+        "phone": "817.593.4398x08940",
+        "servicePhone": "800896856"
+    },
+    "birthday": "1922-19-07",
+    "ip": "93.109.165.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense over something feel. Right agree little wife challenge effect level.\nPeople case able pull walk. Model case few fine.",
+        "bio": "Near environment father thing. Need out your economy can material.\nCold animal lose win example issue. Citizen respond cultural four."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
