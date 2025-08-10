@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Molina",
+    "age": 52,
+    "address": {
+        "street": "Sandra Cove",
+        "city": "South John",
+        "state": "Arizona",
+        "zip": "33196"
+    },
+    "contact": {
+        "phone": "6596708105",
+        "servicePhone": "800085025"
+    },
+    "birthday": "1973-14-09",
+    "ip": "101.191.238.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal author station interview conference them especially.\nSource crime house special similar. Drive positive approach hotel happen head cup.",
+        "bio": "Bed fund involve while office stage west central. Artist social less should practice mother all year."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
