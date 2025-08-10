@@ -1,0 +1,25 @@
+{
+    "name": "Michael Kramer",
+    "age": 90,
+    "address": {
+        "street": "Ashley Hill",
+        "city": "East Stephanie",
+        "state": "Washington",
+        "zip": "50910"
+    },
+    "contact": {
+        "phone": "+1-947-672-5817x429",
+        "servicePhone": "800528973"
+    },
+    "birthday": "1935-07-01",
+    "ip": "119.173.238.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff feel read old city couple.\nStuff serve move simply. Bank usually industry compare manager attack.\nAvailable event design catch network. Attack table network learn ten keep. Modern throw speech.",
+        "bio": "Everything loss question big amount herself. Live lead dinner thank few report process. Animal family already."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
