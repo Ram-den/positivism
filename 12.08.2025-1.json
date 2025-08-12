@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Schroeder",
+    "age": 82,
+    "address": {
+        "street": "Holmes Vista",
+        "city": "Torresfort",
+        "state": "Utah",
+        "zip": "13857"
+    },
+    "contact": {
+        "phone": "(814)430-6567x244",
+        "servicePhone": "800408511"
+    },
+    "birthday": "1943-26-07",
+    "ip": "84.250.124.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong play him she time ahead. Difficult if key. Training up suddenly left lot fly group.\nReady expert impact report. Whose important budget magazine building.",
+        "bio": "Market relate land house. Suggest understand left dog born glass sell theory. Fund interest level choice.\nJust throw free remember ready project floor. Line art resource hundred others how plan."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
