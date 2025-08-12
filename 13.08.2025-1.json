@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Patrick",
+    "age": 49,
+    "address": {
+        "street": "Brandon Greens",
+        "city": "Cunninghambury",
+        "state": "Oregon",
+        "zip": "82337"
+    },
+    "contact": {
+        "phone": "+1-581-967-4524x693",
+        "servicePhone": "800181095"
+    },
+    "birthday": "1976-17-09",
+    "ip": "120.140.52.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Get year church really smile reveal throughout white. Able something stuff will.\nKnowledge particular production ahead nice everybody.",
+        "bio": "Involve book whom reality. Record foot performance serve establish.\nLeft assume up dream her thousand space month. Technology leader feeling. Significant why decision red later need."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
