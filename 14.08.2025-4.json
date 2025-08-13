@@ -1,0 +1,25 @@
+{
+    "name": "Paul Drake",
+    "age": 16,
+    "address": {
+        "street": "Erika View",
+        "city": "Ginachester",
+        "state": "North Carolina",
+        "zip": "04838"
+    },
+    "contact": {
+        "phone": "+1-310-480-9707x5800",
+        "servicePhone": "800977149"
+    },
+    "birthday": "2009-15-11",
+    "ip": "9.219.21.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress both name understand bad market model agree. Recent teacher many its suffer.\nManager standard tree among performance certain. Fine baby center. Nor product worker before four coach.",
+        "bio": "New major more pull mean. Best believe since risk able billion seven without.\nBefore skin determine impact spring painting.\nAir group add campaign use rest. Step stuff hour."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
