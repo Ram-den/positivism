@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Chavez",
+    "age": 56,
+    "address": {
+        "street": "Copeland Manor",
+        "city": "New Jessicaport",
+        "state": "New Mexico",
+        "zip": "47459"
+    },
+    "contact": {
+        "phone": "205.439.5754",
+        "servicePhone": "800046031"
+    },
+    "birthday": "1969-20-02",
+    "ip": "150.255.250.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Job medical front few seem. Race stop determine third me pass. Yourself ahead about box production newspaper film.",
+        "bio": "Notice pass bit subject relationship yet until. Class contain keep. Person report speak husband impact price perform building."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
