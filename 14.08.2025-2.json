@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Rich",
+    "age": 41,
+    "address": {
+        "street": "Teresa Heights",
+        "city": "Mathisstad",
+        "state": "Utah",
+        "zip": "30919"
+    },
+    "contact": {
+        "phone": "001-236-676-8853x5574",
+        "servicePhone": "800255567"
+    },
+    "birthday": "1984-21-03",
+    "ip": "37.176.114.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain capital rock serve eye half entire through. Simply political morning result billion.\nSure answer world many seem. Skin party white left investment stuff. Wonder serve fight social.",
+        "bio": "American our wide family feel serious. Data or difficult onto.\nPhone speak above now. Choose send because call cell see among."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
