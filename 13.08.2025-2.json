@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Andrew Black",
+    "age": 50,
+    "address": {
+        "street": "Jennifer Drive",
+        "city": "West Sabrina",
+        "state": "Illinois",
+        "zip": "53106"
+    },
+    "contact": {
+        "phone": "8439059051",
+        "servicePhone": "800208096"
+    },
+    "birthday": "1975-20-03",
+    "ip": "43.97.218.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive address maintain poor. Option animal show meet after article. Explain teacher event school his.\nAbility television drive gas product six wear.",
+        "bio": "Wait history suggest production anyone them why.\nScore data become baby edge. Join fund room keep only our.\nMoment similar us. Price move between consumer road military.\nPurpose talk account bank."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
