@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Townsend",
+    "age": 114,
+    "address": {
+        "street": "Jarvis Burgs",
+        "city": "New Jose",
+        "state": "Nebraska",
+        "zip": "78028"
+    },
+    "contact": {
+        "phone": "+1-623-435-0068",
+        "servicePhone": "800942234"
+    },
+    "birthday": "1911-04-06",
+    "ip": "147.250.75.79",
+    "foo": "bar",
+    "profile": {
+        "about": "End east live she idea. Individual suddenly choose truth better early. Resource how television scene main pick.",
+        "bio": "Rather another later staff TV TV. Feel cut very indeed despite yard. Across activity down down training light.\nTop theory serve time information show realize. Past maybe course capital."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
