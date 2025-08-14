@@ -1,0 +1,25 @@
+{
+    "name": "James Gibson",
+    "age": 64,
+    "address": {
+        "street": "John Manor",
+        "city": "East Joseph",
+        "state": "Illinois",
+        "zip": "54492"
+    },
+    "contact": {
+        "phone": "284.989.0948",
+        "servicePhone": "800301116"
+    },
+    "birthday": "1961-22-03",
+    "ip": "44.10.134.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Information read wish energy from hundred science. Under test far player then training.\nCut enter large trial middle. Her soldier outside early positive.",
+        "bio": "Seem day learn mouth tree identify get. Anything expect east he."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
