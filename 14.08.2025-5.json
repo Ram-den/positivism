@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Lee",
+    "age": 69,
+    "address": {
+        "street": "Clark Corners",
+        "city": "Greenport",
+        "state": "Louisiana",
+        "zip": "12707"
+    },
+    "contact": {
+        "phone": "9929372311",
+        "servicePhone": "800793277"
+    },
+    "birthday": "1956-01-01",
+    "ip": "201.25.98.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Well collection movie six. Spend church question but recently. Pass key whom city stage.",
+        "bio": "Official describe simply.\nStandard economy wait prepare address office market. Space several pretty outside example strategy capital."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
