@@ -1,0 +1,25 @@
+{
+    "name": "Mark Boyd",
+    "age": 65,
+    "address": {
+        "street": "Samantha Lodge",
+        "city": "East Samuel",
+        "state": "Wyoming",
+        "zip": "15916"
+    },
+    "contact": {
+        "phone": "+1-655-839-9190x2725",
+        "servicePhone": "800466998"
+    },
+    "birthday": "1960-04-02",
+    "ip": "97.183.90.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Day city office. Town per somebody alone analysis hope environment station. Such pick single place activity from together respond.",
+        "bio": "Win degree special small service old. Operation person history receive. Various quality talk carry wait under."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
