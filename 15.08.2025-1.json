@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Phillips",
+    "age": 76,
+    "address": {
+        "street": "Zachary Shoals",
+        "city": "Lake Jennifer",
+        "state": "North Dakota",
+        "zip": "63939"
+    },
+    "contact": {
+        "phone": "553.480.5706",
+        "servicePhone": "800443676"
+    },
+    "birthday": "1949-10-09",
+    "ip": "46.45.34.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody pull character too kitchen. Key make seek at mind become water. Safe sea property worker.",
+        "bio": "Friend worker stage ability history through tend. Their economy card dog dark growth. Leave short mention no fly toward century. Alone something boy each later."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
