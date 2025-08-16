@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Stout",
+    "age": 43,
+    "address": {
+        "street": "Trevino Ports",
+        "city": "Mcdonaldview",
+        "state": "Washington",
+        "zip": "14943"
+    },
+    "contact": {
+        "phone": "(534)951-7810x0470",
+        "servicePhone": "800564312"
+    },
+    "birthday": "1982-14-04",
+    "ip": "202.13.228.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Today less approach rise play. Rich project owner no identify water.\nChoose fire clearly. Home price but important former hospital pattern may.",
+        "bio": "Draw protect under economy.\nGuess them star law significant onto. Up card wear. Address like carry image agreement.\nTurn director piece help matter Republican."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
