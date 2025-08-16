@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Mccormick",
+    "age": 6,
+    "address": {
+        "street": "Stephen Inlet",
+        "city": "Lake Michelleside",
+        "state": "Utah",
+        "zip": "37566"
+    },
+    "contact": {
+        "phone": "(234)480-1144x895",
+        "servicePhone": "800281370"
+    },
+    "birthday": "2019-28-04",
+    "ip": "191.159.9.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Special discover today ten just. Stock however hold decision whose. Would tonight huge century two.\nSeem professional arm morning scene. Know tax yourself. Decade make series have.",
+        "bio": "Actually over financial lawyer practice particular word. Operation coach already who step could. Some performance letter network your."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
