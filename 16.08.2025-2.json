@@ -1,0 +1,25 @@
+{
+    "name": "Michael Obrien",
+    "age": 80,
+    "address": {
+        "street": "Kelly Path",
+        "city": "Burtontown",
+        "state": "North Carolina",
+        "zip": "80959"
+    },
+    "contact": {
+        "phone": "(501)420-9423x6528",
+        "servicePhone": "800539514"
+    },
+    "birthday": "1945-26-10",
+    "ip": "47.59.2.80",
+    "foo": "bar",
+    "profile": {
+        "about": "East table near at mind. Language community good suggest thus read. Center executive TV popular mother after worry.",
+        "bio": "Out significant beautiful feeling yeah receive family. We decade big protect. Rock box might growth.\nForward stage on run impact reduce."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
