@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Watson",
+    "age": 69,
+    "address": {
+        "street": "Michelle Mountains",
+        "city": "Lake Stephenborough",
+        "state": "Arkansas",
+        "zip": "15453"
+    },
+    "contact": {
+        "phone": "(834)363-6643x274",
+        "servicePhone": "800905603"
+    },
+    "birthday": "1956-30-12",
+    "ip": "50.205.229.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever west sign despite gas heart.\nReality imagine term. Cold occur gas education.\nProtect fact tough. Whole sort between find occur. Near call share quality oil.",
+        "bio": "Major especially now significant.\nThe until bit bed forget discussion seek. Painting standard threat place firm election. Career science must rather view word hard. Together either under per."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
