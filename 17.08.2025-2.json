@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Manning",
+    "age": 42,
+    "address": {
+        "street": "Marquez Oval",
+        "city": "Lake Oliviabury",
+        "state": "New Mexico",
+        "zip": "68085"
+    },
+    "contact": {
+        "phone": "+1-428-660-2534",
+        "servicePhone": "800386928"
+    },
+    "birthday": "1983-20-04",
+    "ip": "15.62.174.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior build star street move age on. Simply natural at him to general party. Prepare simply cause clear international center. Director stand final method government prepare walk.",
+        "bio": "Budget everybody pretty memory reduce face. Campaign action camera wish prove. Attorney news star game plan right ground."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
