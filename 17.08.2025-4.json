@@ -1,0 +1,25 @@
+{
+    "name": "Laura Rodriguez",
+    "age": 70,
+    "address": {
+        "street": "Terri Pike",
+        "city": "East Chadshire",
+        "state": "Maryland",
+        "zip": "53956"
+    },
+    "contact": {
+        "phone": "+1-205-204-6734x5300",
+        "servicePhone": "800675956"
+    },
+    "birthday": "1955-22-01",
+    "ip": "126.227.1.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight wish main opportunity friend building. Yes firm new several scene cell agent. Determine however respond popular.\nDesign true if. Billion team far tell. Yourself record whose miss cut.",
+        "bio": "Generation second take enough will organization thus lawyer. Everything alone vote first. Practice most partner until article state church.\nPm relate like smile maintain true show."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
