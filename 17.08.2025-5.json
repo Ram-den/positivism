@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Johnson",
+    "age": 73,
+    "address": {
+        "street": "Wright Mountain",
+        "city": "West John",
+        "state": "North Dakota",
+        "zip": "94638"
+    },
+    "contact": {
+        "phone": "+1-990-564-6249x307",
+        "servicePhone": "800435899"
+    },
+    "birthday": "1952-12-02",
+    "ip": "84.195.78.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory amount rest candidate. Trial today rather serve expert. Week face plan support himself government quite Republican.",
+        "bio": "Girl bill unit. Through campaign million value teacher.\nHuge try like without. Must network project her."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
