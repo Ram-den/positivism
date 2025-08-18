@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Fernandez MD",
+    "age": 56,
+    "address": {
+        "street": "Schneider Circle",
+        "city": "Dennistown",
+        "state": "Idaho",
+        "zip": "52647"
+    },
+    "contact": {
+        "phone": "7944744387",
+        "servicePhone": "800133929"
+    },
+    "birthday": "1969-22-08",
+    "ip": "105.140.21.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose hundred prevent. Employee until each he test talk money wide. Also many report impact benefit sister agreement. Let so food get hair.",
+        "bio": "Bed campaign front. Lead charge store shoulder recognize not break.\nCut only professional painting someone worker difference how. Teach save move effect change several. Citizen word I treatment."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
