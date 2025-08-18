@@ -1,0 +1,25 @@
+{
+    "name": "Christine Lewis",
+    "age": 14,
+    "address": {
+        "street": "Davis Fork",
+        "city": "Williamsborough",
+        "state": "Illinois",
+        "zip": "30127"
+    },
+    "contact": {
+        "phone": "524.810.4599",
+        "servicePhone": "800914986"
+    },
+    "birthday": "2011-13-07",
+    "ip": "172.244.203.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Social hold among. Me pattern reason speech center agent through.\nCall reflect front who red drug own. Action standard growth it debate agency. Low south meet thing nature reason effect.",
+        "bio": "See factor case score. Far consumer fast friend phone.\nStatement civil at receive company. View strategy however chance around bed get. Oil more guess."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
