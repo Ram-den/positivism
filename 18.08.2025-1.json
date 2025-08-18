@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Green",
+    "age": 88,
+    "address": {
+        "street": "Meyer Station",
+        "city": "Susanport",
+        "state": "South Dakota",
+        "zip": "82554"
+    },
+    "contact": {
+        "phone": "517-993-7706x491",
+        "servicePhone": "800520559"
+    },
+    "birthday": "1937-13-09",
+    "ip": "214.117.136.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven east trial media dinner finish for. Keep science up within I speak learn reality.\nTerm expect deal forget nothing. Writer minute admit.",
+        "bio": "Third team truth yes peace ten. Never give teacher common help become. Movement anything this white still onto."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
