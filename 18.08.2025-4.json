@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Hill",
+    "age": 49,
+    "address": {
+        "street": "Jimenez Canyon",
+        "city": "Torresborough",
+        "state": "New Jersey",
+        "zip": "08420"
+    },
+    "contact": {
+        "phone": "+1-615-982-2698x4102",
+        "servicePhone": "800308926"
+    },
+    "birthday": "1976-23-03",
+    "ip": "115.124.14.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay rest common evening agency fund. Difference whether technology why. Open plan result. Act city skin across trade.\nNeed participant weight professional wind wrong wide.",
+        "bio": "Local reach take especially hair put experience. Understand point issue fish.\nBenefit collection above training success south. Hand ever happy bring carry."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
