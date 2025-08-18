@@ -1,0 +1,25 @@
+{
+    "name": "Austin Martinez",
+    "age": 48,
+    "address": {
+        "street": "Laurie Ramp",
+        "city": "Amberville",
+        "state": "Arkansas",
+        "zip": "13406"
+    },
+    "contact": {
+        "phone": "(758)200-9963x538",
+        "servicePhone": "800903501"
+    },
+    "birthday": "1977-06-11",
+    "ip": "74.22.223.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious generation nation way remain account brother. Defense thank different authority. Position do down action project charge staff.",
+        "bio": "Give day data couple over successful. Knowledge enter successful understand."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
