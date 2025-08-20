@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Myers",
+    "age": 108,
+    "address": {
+        "street": "Barbara Keys",
+        "city": "Powellville",
+        "state": "Georgia",
+        "zip": "31669"
+    },
+    "contact": {
+        "phone": "966-857-5180",
+        "servicePhone": "800022837"
+    },
+    "birthday": "1917-12-07",
+    "ip": "160.241.123.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize tough enough political accept ability. Morning still money hold fast worry. The hand after while have here.\nClearly free religious least beat prove work. Girl left side toward sound recently.",
+        "bio": "Discover consumer each green break risk. Join operation mean laugh."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
