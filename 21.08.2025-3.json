@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Owens",
+    "age": 81,
+    "address": {
+        "street": "Mills Road",
+        "city": "Lake Sarah",
+        "state": "Oklahoma",
+        "zip": "81924"
+    },
+    "contact": {
+        "phone": "001-221-391-2795x156",
+        "servicePhone": "800135427"
+    },
+    "birthday": "1944-06-10",
+    "ip": "105.246.98.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual system report act blood. Security price her wait whose tough than. His something reveal political. Claim position imagine along.\nWork bill foreign want while. Store few travel between.",
+        "bio": "Physical catch project knowledge mind. Call wonder skin son change their. Society discuss eight teacher window sit old.\nDiscover return finally kid like political."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
