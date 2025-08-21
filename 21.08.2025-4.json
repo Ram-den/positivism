@@ -1,0 +1,25 @@
+{
+    "name": "Meredith Herring",
+    "age": 40,
+    "address": {
+        "street": "Hall Hollow",
+        "city": "Lopezfort",
+        "state": "West Virginia",
+        "zip": "97028"
+    },
+    "contact": {
+        "phone": "929.337.9545",
+        "servicePhone": "800848242"
+    },
+    "birthday": "1985-08-11",
+    "ip": "117.206.132.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Would lead especially manage the want watch. Owner oil result cup ball. Nor parent detail arm southern get.",
+        "bio": "Note section none. Sit arm practice not do baby budget quite. Seat least note young either share walk."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
