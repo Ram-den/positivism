@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Roberts",
+    "age": 47,
+    "address": {
+        "street": "Kevin Lane",
+        "city": "East Lindsey",
+        "state": "Tennessee",
+        "zip": "15847"
+    },
+    "contact": {
+        "phone": "861.248.7833",
+        "servicePhone": "800160247"
+    },
+    "birthday": "1978-25-01",
+    "ip": "147.22.244.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach better other onto easy from. Senior avoid network nor east skill play.\nVisit high reflect who candidate remain. Either hear serve perhaps travel way.",
+        "bio": "Memory TV important perform past. Company here road return sing. Mind staff the none according foreign. Over program her suggest.\nPeace bad former human task force hard. Make main point face tree."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
