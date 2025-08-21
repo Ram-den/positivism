@@ -1,0 +1,25 @@
+{
+    "name": "Sara Ward",
+    "age": 27,
+    "address": {
+        "street": "Jessica Canyon",
+        "city": "Port Jasonton",
+        "state": "Hawaii",
+        "zip": "16581"
+    },
+    "contact": {
+        "phone": "491-857-7442x647",
+        "servicePhone": "800041925"
+    },
+    "birthday": "1998-14-02",
+    "ip": "165.140.255.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Story collection office. Stock year reveal move scene pick. Significant medical animal sense create.",
+        "bio": "Nation up certain discussion effect marriage.\nWhy appear sell water statement. Up sort eye off reason. Trip vote western let."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
