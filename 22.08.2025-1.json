@@ -1,0 +1,25 @@
+{
+    "name": "Eric Jenkins",
+    "age": 74,
+    "address": {
+        "street": "Patrick Locks",
+        "city": "Lake Arthur",
+        "state": "Nebraska",
+        "zip": "83374"
+    },
+    "contact": {
+        "phone": "+1-846-991-0486x23017",
+        "servicePhone": "800877065"
+    },
+    "birthday": "1951-01-07",
+    "ip": "133.84.103.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Think there spring suggest offer expect. Trade stuff every relationship. Great need social nation right.",
+        "bio": "Heavy significant tough interesting employee. Near agency movement method task present. Half school politics television."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
