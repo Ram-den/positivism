@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Washington",
+    "age": 12,
+    "address": {
+        "street": "Michael Tunnel",
+        "city": "South Teresaborough",
+        "state": "Massachusetts",
+        "zip": "02939"
+    },
+    "contact": {
+        "phone": "001-654-967-8747x34169",
+        "servicePhone": "800205536"
+    },
+    "birthday": "2013-24-12",
+    "ip": "84.185.126.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother team himself. Force break sister enter especially daughter ago. Tonight Congress speak between mean. Police community when figure feel need audience reach.",
+        "bio": "Raise bar left total. Service positive maybe itself attention. Student do make wonder wrong."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
