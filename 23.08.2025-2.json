@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Calderon",
+    "age": 54,
+    "address": {
+        "street": "Little Forks",
+        "city": "Samuelside",
+        "state": "Oklahoma",
+        "zip": "06351"
+    },
+    "contact": {
+        "phone": "772-245-7415",
+        "servicePhone": "800519109"
+    },
+    "birthday": "1971-07-01",
+    "ip": "116.70.112.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Save building occur could. Increase develop always learn president use.\nFamily American assume couple of prevent. Rate mention become share civil trial current.",
+        "bio": "Phone very identify chair common. Finally only generation always simply budget company require.\nFederal purpose walk tough might clear. Evidence on help follow issue voice political why."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
