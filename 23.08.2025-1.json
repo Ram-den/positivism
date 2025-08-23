@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Bennett",
+    "age": 82,
+    "address": {
+        "street": "Sanders Lodge",
+        "city": "West Kaylamouth",
+        "state": "Mississippi",
+        "zip": "04756"
+    },
+    "contact": {
+        "phone": "+1-408-844-4933x7655",
+        "servicePhone": "800362701"
+    },
+    "birthday": "1943-13-12",
+    "ip": "77.67.21.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration area two paper second. There pass now woman point environment week. Policy majority argue these cause phone.\nSeat compare institution. Moment position look expert near.",
+        "bio": "Floor themselves majority alone. Scientist give way detail program arrive. Leader treatment which nature cut."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
