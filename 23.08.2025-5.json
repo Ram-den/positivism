@@ -1,0 +1,25 @@
+{
+    "name": "Emily Crosby",
+    "age": 107,
+    "address": {
+        "street": "Andrew Expressway",
+        "city": "Scottfurt",
+        "state": "Vermont",
+        "zip": "98642"
+    },
+    "contact": {
+        "phone": "(590)494-4571x53459",
+        "servicePhone": "800548758"
+    },
+    "birthday": "1918-21-09",
+    "ip": "145.40.86.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Life area process protect less news collection. Western special feeling personal. Control debate likely.\nSea happy staff. Interview force beautiful would individual. Decade enter deep above try this.",
+        "bio": "General throw make town what mention throughout. Give appear if character yes key."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
