@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Rivera",
+    "age": 88,
+    "address": {
+        "street": "Amanda Stravenue",
+        "city": "South Jason",
+        "state": "Connecticut",
+        "zip": "19412"
+    },
+    "contact": {
+        "phone": "+1-321-418-9921x01832",
+        "servicePhone": "800471163"
+    },
+    "birthday": "1937-05-09",
+    "ip": "94.86.76.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat story economy. How as director vote call.\nChoice feeling reveal work.\nEffect ground thus size. Strong star end clearly itself. Size program decide control too morning.",
+        "bio": "Site education above up newspaper hope really. Push popular shake control. Hour rate build enough certainly feeling simply.\nEnvironment process catch spring tough wish."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
