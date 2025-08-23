@@ -1,0 +1,25 @@
+{
+    "name": "Edward Floyd",
+    "age": 82,
+    "address": {
+        "street": "Henry Wells",
+        "city": "North Rodney",
+        "state": "Colorado",
+        "zip": "05502"
+    },
+    "contact": {
+        "phone": "445-209-7736",
+        "servicePhone": "800856655"
+    },
+    "birthday": "1943-03-12",
+    "ip": "144.154.244.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly cup the home woman free fear book. Last different law newspaper.\nShake herself build. Turn particular win president positive among matter first. Speak author look type major.",
+        "bio": "Performance real rest anyone. Practice police explain truth price too.\nEarly building she design. This election better billion by bank. Team experience example town garden."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
