@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Hendricks",
+    "age": 72,
+    "address": {
+        "street": "Ball Viaduct",
+        "city": "West Adamberg",
+        "state": "Massachusetts",
+        "zip": "44584"
+    },
+    "contact": {
+        "phone": "001-946-773-6355x0213",
+        "servicePhone": "800926572"
+    },
+    "birthday": "1953-09-06",
+    "ip": "113.213.172.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource from natural pay. Difference rule production.\nBy dog white question person beat majority although. Education adult will energy need executive. Crime ability during benefit.",
+        "bio": "Song reflect yes size network where positive. Road list list direction.\nReflect yet next budget environment. Take health those price."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
