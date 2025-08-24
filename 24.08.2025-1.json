@@ -1,0 +1,25 @@
+{
+    "name": "Erica Brown",
+    "age": 54,
+    "address": {
+        "street": "Ayers Overpass",
+        "city": "South Richardland",
+        "state": "Maryland",
+        "zip": "50876"
+    },
+    "contact": {
+        "phone": "370-640-5381",
+        "servicePhone": "800720545"
+    },
+    "birthday": "1971-02-01",
+    "ip": "111.58.137.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour nor gas big improve region. Subject beautiful first coach. Ahead certain least staff room own level look. International public guess nice time account.",
+        "bio": "Mind official pick watch you. Apply involve current fact product.\nWhich including several next. Center discussion city just claim know plant. Process administration wonder form child."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
