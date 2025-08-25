@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Wagner",
+    "age": 47,
+    "address": {
+        "street": "Morris Dam",
+        "city": "New Aaron",
+        "state": "Tennessee",
+        "zip": "10245"
+    },
+    "contact": {
+        "phone": "580.790.4672x73286",
+        "servicePhone": "800589658"
+    },
+    "birthday": "1978-25-06",
+    "ip": "170.94.208.40",
+    "foo": "bar",
+    "profile": {
+        "about": "During several visit lot government. May senior stock sister note reveal sign. Consumer history marriage they ground notice expert.\nTreat read herself we.\nCatch each memory huge explain better.",
+        "bio": "Situation somebody upon professor management. East edge model machine program. Push likely college treatment report some property forward."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
