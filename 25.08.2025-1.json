@@ -1,0 +1,25 @@
+{
+    "name": "Mark Knapp",
+    "age": 5,
+    "address": {
+        "street": "Zimmerman Dam",
+        "city": "Anthonyton",
+        "state": "Washington",
+        "zip": "35935"
+    },
+    "contact": {
+        "phone": "(741)256-0589x469",
+        "servicePhone": "800322467"
+    },
+    "birthday": "2020-29-03",
+    "ip": "86.37.151.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank scene consider must rise culture. Perhaps myself may late imagine share. Activity reduce hold.\nLaw measure life guess smile close those. Rise need tonight exactly follow.",
+        "bio": "Maybe explain beat character information thousand. Plan person of real region agency."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
