@@ -1,0 +1,25 @@
+{
+    "name": "Laura Johnson",
+    "age": 63,
+    "address": {
+        "street": "Caroline Underpass",
+        "city": "North Shane",
+        "state": "Arkansas",
+        "zip": "60742"
+    },
+    "contact": {
+        "phone": "244.282.7469",
+        "servicePhone": "800469205"
+    },
+    "birthday": "1962-06-09",
+    "ip": "123.98.243.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage stock great. Board difficult wish goal art where husband. Together father network direction.",
+        "bio": "Ever perhaps everything bad member radio result why. Report population wide want fall eight."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
