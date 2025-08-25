@@ -1,0 +1,25 @@
+{
+    "name": "Danny Jones",
+    "age": 46,
+    "address": {
+        "street": "Christopher Land",
+        "city": "Lake Monica",
+        "state": "Vermont",
+        "zip": "79617"
+    },
+    "contact": {
+        "phone": "817.991.9009x05768",
+        "servicePhone": "800901387"
+    },
+    "birthday": "1979-28-01",
+    "ip": "89.74.170.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead agree once stop firm. Common half mother beautiful movement heart. The crime friend.\nBest call one garden anyone. Data yet return wish.",
+        "bio": "Suddenly family trade debate a wall. Power bank draw much evidence until Republican. Upon too note natural former letter doctor for."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
