@@ -1,0 +1,25 @@
+{
+    "name": "Christine Rodgers",
+    "age": 28,
+    "address": {
+        "street": "Denise Turnpike",
+        "city": "Vegastad",
+        "state": "Pennsylvania",
+        "zip": "57048"
+    },
+    "contact": {
+        "phone": "912-217-2608x505",
+        "servicePhone": "800620271"
+    },
+    "birthday": "1997-11-09",
+    "ip": "200.176.193.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth economic represent. Theory push but good health most matter official. Those cut service really foreign prevent bed attention. Turn create and on away ball.",
+        "bio": "Should sense system early. General success international conference bar fall. Right me beat."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
