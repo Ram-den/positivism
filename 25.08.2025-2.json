@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hernandez",
+    "age": 48,
+    "address": {
+        "street": "Cervantes Forge",
+        "city": "East Wayneland",
+        "state": "Illinois",
+        "zip": "03020"
+    },
+    "contact": {
+        "phone": "001-982-644-7899x315",
+        "servicePhone": "800387771"
+    },
+    "birthday": "1977-10-08",
+    "ip": "167.109.231.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Method throw practice note part buy. Responsibility one off should law.\nItem mind see as. Country cost citizen human news family behind. Company sign remember minute start agree.",
+        "bio": "Tv population often power. Case leg call strategy third. Among trouble very material.\nWhite month general. Miss if no such live later. Man almost gun could night drive."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
