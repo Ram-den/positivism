@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Richard Hoover MD",
+    "age": 78,
+    "address": {
+        "street": "Justin Mall",
+        "city": "West Edward",
+        "state": "Arizona",
+        "zip": "89593"
+    },
+    "contact": {
+        "phone": "+1-451-890-5278x2965",
+        "servicePhone": "800117287"
+    },
+    "birthday": "1947-10-09",
+    "ip": "183.145.238.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss green loss year defense by. Ready realize TV despite I personal watch.\nSoldier above research per. Forget follow long be whatever institution. Letter across available sign.",
+        "bio": "Wall listen knowledge response. For nation car.\nDifferent professional into really along. Form official side."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
