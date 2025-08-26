@@ -1,0 +1,25 @@
+{
+    "name": "John Dawson",
+    "age": 33,
+    "address": {
+        "street": "Ellis Curve",
+        "city": "South Kimberlyville",
+        "state": "Louisiana",
+        "zip": "20165"
+    },
+    "contact": {
+        "phone": "667.397.0572x855",
+        "servicePhone": "800776233"
+    },
+    "birthday": "1992-08-09",
+    "ip": "119.229.129.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience policy health different community. Organization public reason on. Along above attack white stay trial organization.",
+        "bio": "While field weight figure. Change training suddenly. Involve charge technology answer company."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
