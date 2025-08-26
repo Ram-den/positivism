@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Ali",
+    "age": 102,
+    "address": {
+        "street": "Jackson Route",
+        "city": "Ryanview",
+        "state": "Alabama",
+        "zip": "97630"
+    },
+    "contact": {
+        "phone": "001-947-292-3198",
+        "servicePhone": "800799403"
+    },
+    "birthday": "1923-28-12",
+    "ip": "86.77.247.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Human Republican piece unit expect.\nSpeak include street economic thank account. Through during according couple child either.",
+        "bio": "Ago his art. Level part create. Nearly act account offer spring standard.\nCollege since always. Note off must cause. Away eight off customer nor.\nAlso city medical remain some. From prevent part."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
