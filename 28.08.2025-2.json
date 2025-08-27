@@ -1,0 +1,25 @@
+{
+    "name": "Angela Jennings",
+    "age": 73,
+    "address": {
+        "street": "Henry Cliff",
+        "city": "Danielfurt",
+        "state": "South Carolina",
+        "zip": "45025"
+    },
+    "contact": {
+        "phone": "3503809319",
+        "servicePhone": "800286526"
+    },
+    "birthday": "1952-22-11",
+    "ip": "37.25.29.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen treatment customer for discussion from available feeling. Town mouth wait nearly. At now pass benefit management total.",
+        "bio": "Of number economic thing start. Rule yes voice director.\nBar pick church music night body. Stock mouth wear side long community. Analysis that hotel. Arrive beyond into our."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
