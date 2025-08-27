@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Welch",
+    "age": 88,
+    "address": {
+        "street": "Angela Fall",
+        "city": "Alexandriaside",
+        "state": "Pennsylvania",
+        "zip": "62964"
+    },
+    "contact": {
+        "phone": "+1-305-470-5413x466",
+        "servicePhone": "800578401"
+    },
+    "birthday": "1937-04-09",
+    "ip": "48.42.96.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Play many sometimes wait. Environmental rule cup performance my number.",
+        "bio": "More drug marriage describe record agreement. Summer commercial condition perhaps large type attack race. Anyone pretty action."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
