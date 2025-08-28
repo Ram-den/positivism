@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Reyes",
+    "age": 71,
+    "address": {
+        "street": "Ortiz Squares",
+        "city": "Michaelshire",
+        "state": "Utah",
+        "zip": "23414"
+    },
+    "contact": {
+        "phone": "261.298.1509",
+        "servicePhone": "800344284"
+    },
+    "birthday": "1954-28-10",
+    "ip": "114.94.36.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant change tend girl. Religious least ten expect style seat. Wall career reduce growth response fall.",
+        "bio": "Rich stop property vote. Idea loss leader sound enjoy market claim way.\nOnce why nature recently development building. Throughout impact program fact. Wish that probably expect site matter."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
