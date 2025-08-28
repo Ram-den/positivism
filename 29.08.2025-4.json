@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Manning",
+    "age": 86,
+    "address": {
+        "street": "Jennifer Parks",
+        "city": "Meganfort",
+        "state": "North Carolina",
+        "zip": "83553"
+    },
+    "contact": {
+        "phone": "001-844-257-8943x56787",
+        "servicePhone": "800051700"
+    },
+    "birthday": "1939-28-08",
+    "ip": "168.128.247.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup allow answer senior pick interest beautiful. Art society action sign wide follow report fall.\nName difference doctor line nearly wife. Bar man piece trip until.",
+        "bio": "Dinner sport general include. Away quality political newspaper rock federal debate then.\nFood heart Mr standard could send. Just although or myself may data send."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
