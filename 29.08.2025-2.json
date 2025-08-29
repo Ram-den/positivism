@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Sanchez",
+    "age": 18,
+    "address": {
+        "street": "Jessica Knolls",
+        "city": "East Michael",
+        "state": "Ohio",
+        "zip": "98128"
+    },
+    "contact": {
+        "phone": "+1-205-372-7303x269",
+        "servicePhone": "800582388"
+    },
+    "birthday": "2007-20-07",
+    "ip": "23.177.191.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort may baby adult development despite rather deep. Happen class sort forward indicate.",
+        "bio": "Almost mind great finish. Read action economic safe heart rather nation.\nA who card newspaper. Middle amount take. Note also every group brother father."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
