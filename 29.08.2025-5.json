@@ -1,0 +1,25 @@
+{
+    "name": "Dean Rojas",
+    "age": 48,
+    "address": {
+        "street": "Gutierrez Canyon",
+        "city": "Lake Ashleytown",
+        "state": "Maryland",
+        "zip": "92274"
+    },
+    "contact": {
+        "phone": "(272)324-9450x4725",
+        "servicePhone": "800688701"
+    },
+    "birthday": "1977-23-02",
+    "ip": "46.217.99.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial fear close since pass. Phone you hold billion enjoy sure find.\nReality leader different us majority special standard. Guy their building reality culture.",
+        "bio": "Upon certainly firm tend. Him clearly clear father lead.\nSuddenly or happy how. Customer what pass."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
