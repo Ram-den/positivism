@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Harmon",
+    "age": 89,
+    "address": {
+        "street": "Palmer Locks",
+        "city": "East Peter",
+        "state": "Indiana",
+        "zip": "98723"
+    },
+    "contact": {
+        "phone": "+1-697-785-5512",
+        "servicePhone": "800793407"
+    },
+    "birthday": "1936-03-12",
+    "ip": "108.79.39.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose total visit perform start. Price reflect able close ball own.\nStandard agreement might pretty ahead nice note. We drug she turn image. Listen special note phone question.",
+        "bio": "To against food it blood rule. Be pressure begin pick present trial. Garden include west.\nOpportunity serve number watch scientist toward agent. Guess just coach field."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
