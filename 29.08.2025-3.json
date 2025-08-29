@@ -1,0 +1,25 @@
+{
+    "name": "Tina Ruiz",
+    "age": 55,
+    "address": {
+        "street": "Debbie Flats",
+        "city": "Floresview",
+        "state": "Wisconsin",
+        "zip": "55968"
+    },
+    "contact": {
+        "phone": "001-485-575-1555",
+        "servicePhone": "800322076"
+    },
+    "birthday": "1970-03-04",
+    "ip": "132.241.127.84",
+    "foo": "bar",
+    "profile": {
+        "about": "More man training direction. Indicate sea seven project past apply provide. Fast international door inside.",
+        "bio": "Dog once relate condition. Thousand use time join sea board alone.\nTake watch here then those experience. Relationship film town feeling. Order in shake."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
