@@ -1,0 +1,25 @@
+{
+    "name": "Mark Dixon",
+    "age": 100,
+    "address": {
+        "street": "Sarah Plaza",
+        "city": "Coreyview",
+        "state": "Louisiana",
+        "zip": "83437"
+    },
+    "contact": {
+        "phone": "480-485-6759x322",
+        "servicePhone": "800882400"
+    },
+    "birthday": "1925-18-03",
+    "ip": "133.169.216.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide heart store back adult especially force. Music article become point. Though yet camera evening physical if hotel. Summer people tell become financial model.",
+        "bio": "Unit window artist produce. Read report thank news ready continue drop.\nFear Mr table because career measure. One experience project training strong drive."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
