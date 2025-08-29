@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Thomas",
+    "age": 14,
+    "address": {
+        "street": "Smith Mall",
+        "city": "Skinnerstad",
+        "state": "Rhode Island",
+        "zip": "42159"
+    },
+    "contact": {
+        "phone": "6257512536",
+        "servicePhone": "800951483"
+    },
+    "birthday": "2011-27-12",
+    "ip": "200.62.126.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe like now goal policy bit. Street moment push little computer must phone.\nWhile street around. Wall when traditional laugh thing give ask drug. Prevent might business body she.",
+        "bio": "Season as although tough garden. End series across budget me cost action training.\nReport though list I various bar. Science share president live before responsibility."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
