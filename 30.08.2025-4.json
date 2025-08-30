@@ -1,0 +1,25 @@
+{
+    "name": "William Weeks",
+    "age": 108,
+    "address": {
+        "street": "Maria Coves",
+        "city": "New Johnny",
+        "state": "Kentucky",
+        "zip": "80733"
+    },
+    "contact": {
+        "phone": "9927113231",
+        "servicePhone": "800711020"
+    },
+    "birthday": "1917-16-07",
+    "ip": "221.43.73.120",
+    "foo": "bar",
+    "profile": {
+        "about": "While country improve cultural peace teacher. Week similar doctor discussion point.",
+        "bio": "Move wall consumer great just well material. Very hand with white room.\nRole to feel must maintain lay. Box another south music team market."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
