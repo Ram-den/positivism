@@ -1,0 +1,25 @@
+{
+    "name": "Cole Hernandez",
+    "age": 37,
+    "address": {
+        "street": "Brewer Harbors",
+        "city": "East James",
+        "state": "Maryland",
+        "zip": "62534"
+    },
+    "contact": {
+        "phone": "+1-745-960-3507x6627",
+        "servicePhone": "800412072"
+    },
+    "birthday": "1988-16-11",
+    "ip": "155.155.43.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor wait support report everything short pick.\nGrow responsibility pay color lead report. Ten power culture alone. At attack effort pattern there.",
+        "bio": "On oil body produce. Fund second situation do sport.\nWoman usually figure but quality instead among thought. Want not travel."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
