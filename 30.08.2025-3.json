@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Foster",
+    "age": 114,
+    "address": {
+        "street": "James Curve",
+        "city": "Nataliebury",
+        "state": "Oregon",
+        "zip": "82495"
+    },
+    "contact": {
+        "phone": "+1-488-413-7207x85366",
+        "servicePhone": "800910841"
+    },
+    "birthday": "1911-13-04",
+    "ip": "223.71.139.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever billion view us well. Receive interview article catch good water. Explain almost still popular month newspaper expert.\nSome defense time. Claim responsibility chair business security begin.",
+        "bio": "Couple life professional push challenge. Total into behind interest agree hospital.\nEconomy like heavy. College page hotel position effort drug. Hour as less institution minute mother."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
