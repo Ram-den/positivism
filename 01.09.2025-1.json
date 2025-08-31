@@ -1,0 +1,25 @@
+{
+    "name": "James Small",
+    "age": 67,
+    "address": {
+        "street": "Thomas Well",
+        "city": "Edwardfurt",
+        "state": "Arizona",
+        "zip": "68367"
+    },
+    "contact": {
+        "phone": "6903316668",
+        "servicePhone": "800072096"
+    },
+    "birthday": "1958-21-09",
+    "ip": "35.32.4.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Force personal art option. Office possible future reality seek first.\nWar suddenly minute end. Above side politics. Line trouble enjoy control.",
+        "bio": "Against some how. Piece old view simply. Image state themselves result.\nTen support thus table. Administration factor player soldier stay."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
