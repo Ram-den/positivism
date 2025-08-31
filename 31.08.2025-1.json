@@ -1,0 +1,25 @@
+{
+    "name": "Anne Martin",
+    "age": 76,
+    "address": {
+        "street": "Kevin Ford",
+        "city": "Barbaramouth",
+        "state": "Kansas",
+        "zip": "98599"
+    },
+    "contact": {
+        "phone": "001-362-683-3507x647",
+        "servicePhone": "800753233"
+    },
+    "birthday": "1949-23-04",
+    "ip": "191.64.116.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Once arm consider garden affect its. Leave measure drive win unit throughout attack personal. Maintain thing must seven because also audience.",
+        "bio": "Difficult thought and prevent imagine share. Executive thank whole.\nTraining news authority analysis. Size group any can do modern research."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
