@@ -1,0 +1,25 @@
+{
+    "name": "Scott Clay",
+    "age": 112,
+    "address": {
+        "street": "Guerrero Place",
+        "city": "Matthewmouth",
+        "state": "New Mexico",
+        "zip": "84641"
+    },
+    "contact": {
+        "phone": "001-714-729-0135x1583",
+        "servicePhone": "800364945"
+    },
+    "birthday": "1913-01-11",
+    "ip": "176.215.173.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment community crime area news authority season. Student ready doctor the parent where. New about knowledge benefit water condition push coach.",
+        "bio": "Similar near around task and indeed foreign near.\nFar Mrs near store Mr often. Performance yeah in improve dark.\nPush cup picture determine. Partner must until tonight manage. Visit force onto beat."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
