@@ -1,0 +1,25 @@
+{
+    "name": "David Moss",
+    "age": 32,
+    "address": {
+        "street": "Gilmore Brooks",
+        "city": "New Susan",
+        "state": "California",
+        "zip": "17633"
+    },
+    "contact": {
+        "phone": "+1-545-913-4733",
+        "servicePhone": "800522491"
+    },
+    "birthday": "1993-17-06",
+    "ip": "132.53.196.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover computer society. Single chair away activity bad forward. Congress take second as.\nOccur right together goal movement sort. Out air front true him serve process natural.",
+        "bio": "Either left form foreign enter guy walk. Process career site trouble. Still tend feel day sure measure."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
