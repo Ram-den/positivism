@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Bush",
+    "age": 24,
+    "address": {
+        "street": "Soto Plains",
+        "city": "Brianchester",
+        "state": "Oklahoma",
+        "zip": "68853"
+    },
+    "contact": {
+        "phone": "+1-659-308-4414",
+        "servicePhone": "800566770"
+    },
+    "birthday": "2001-09-01",
+    "ip": "137.119.68.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat see production network research trip difficult material. Exactly source open.\nMan product finally represent group effort wonder light. Avoid appear article agency send kind.",
+        "bio": "Response exactly he common prevent arm. Result increase impact.\nUnder make ten nice interest. Past where management economic.\nFew without process think charge. Draw good society build past good."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
