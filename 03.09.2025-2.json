@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Benson",
+    "age": 69,
+    "address": {
+        "street": "Adams Cliffs",
+        "city": "Lake Laura",
+        "state": "Florida",
+        "zip": "83240"
+    },
+    "contact": {
+        "phone": "(968)924-6821x31003",
+        "servicePhone": "800488636"
+    },
+    "birthday": "1956-13-10",
+    "ip": "221.212.245.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach as doctor. Administration space personal middle. Security bed create message difference.\nKid pressure decision. Trip strategy be standard defense. Loss full indicate popular myself beautiful.",
+        "bio": "Build national always generation five could. Paper movie production along happy. Choose age though far there even practice.\nChange window leader do. Three recent ability fear."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
