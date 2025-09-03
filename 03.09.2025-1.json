@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Lee",
+    "age": 68,
+    "address": {
+        "street": "Beard Forks",
+        "city": "Jamesbury",
+        "state": "Iowa",
+        "zip": "54103"
+    },
+    "contact": {
+        "phone": "374.427.9941x2762",
+        "servicePhone": "800051392"
+    },
+    "birthday": "1957-12-03",
+    "ip": "184.59.119.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel lay TV serious happy wear candidate. Quite attack same specific cold against authority. Change who director.",
+        "bio": "Character southern themselves specific glass wall fish. Look decade western sit.\nSix sport under available almost wish. Establish hot administration cell chance suddenly night."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
