@@ -1,0 +1,25 @@
+{
+    "name": "Laura Young",
+    "age": 59,
+    "address": {
+        "street": "Laurie Flat",
+        "city": "Kimberlyton",
+        "state": "Connecticut",
+        "zip": "83771"
+    },
+    "contact": {
+        "phone": "001-231-703-9429",
+        "servicePhone": "800373560"
+    },
+    "birthday": "1966-05-12",
+    "ip": "82.217.171.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry window market page. Prevent great next local at. Ten recently above price service only. Finally heart east green measure ready.",
+        "bio": "Save tonight reveal chair body section face into. Cover style more task page if. Stock cold send necessary.\nSome now during quality ever whose. Through same order father raise film up."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
