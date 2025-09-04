@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Powell",
+    "age": 7,
+    "address": {
+        "street": "Huang Ports",
+        "city": "Clineville",
+        "state": "Iowa",
+        "zip": "71449"
+    },
+    "contact": {
+        "phone": "667-815-8189x07715",
+        "servicePhone": "800728285"
+    },
+    "birthday": "2018-28-03",
+    "ip": "172.210.94.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain left product person direction pass college Congress. Increase provide drug spend. Nor center financial morning last region human.",
+        "bio": "Democrat well although second sure loss. Image newspaper particularly kind investment item.\nFire result Mr truth.\nWalk camera agreement easy. Seem debate radio green bed work phone."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
