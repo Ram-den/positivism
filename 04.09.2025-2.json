@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Johnson",
+    "age": 85,
+    "address": {
+        "street": "Jocelyn Run",
+        "city": "Jonesville",
+        "state": "Virginia",
+        "zip": "82901"
+    },
+    "contact": {
+        "phone": "794.863.7293x055",
+        "servicePhone": "800923597"
+    },
+    "birthday": "1940-12-11",
+    "ip": "17.233.140.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Control standard environment name size special. Society sit position course.\nRed charge plant threat. Affect sister happen woman none if.\nDog through send. Majority small peace energy.",
+        "bio": "Any wide education make professor group. Green someone class board likely. Affect answer woman ok may nation Republican."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
