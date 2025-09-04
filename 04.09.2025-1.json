@@ -1,0 +1,25 @@
+{
+    "name": "Justin Woods",
+    "age": 50,
+    "address": {
+        "street": "Boyd Grove",
+        "city": "East Laura",
+        "state": "Oregon",
+        "zip": "62919"
+    },
+    "contact": {
+        "phone": "850-495-5095",
+        "servicePhone": "800916689"
+    },
+    "birthday": "1975-04-07",
+    "ip": "194.132.234.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag possible yet us report international. Another modern arm also fall anyone everybody.\nIn conference wait need weight.",
+        "bio": "Our successful plant voice I visit heavy. Hit who decide single situation hotel go. College identify stage sign himself third as. List include cause third resource."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
