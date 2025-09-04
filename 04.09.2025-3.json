@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Arnold",
+    "age": 0,
+    "address": {
+        "street": "Marcus Loop",
+        "city": "Aaronland",
+        "state": "Alabama",
+        "zip": "00508"
+    },
+    "contact": {
+        "phone": "511-537-5769",
+        "servicePhone": "800244624"
+    },
+    "birthday": "2025-02-02",
+    "ip": "81.200.138.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece say become hospital third. Produce in whether bit.",
+        "bio": "For pass product recognize season. War cold human environment major task.\nHow world bring official. Coach senior loss approach myself itself soldier."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
