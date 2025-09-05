@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Johnson",
+    "age": 79,
+    "address": {
+        "street": "Melissa Road",
+        "city": "Port Toni",
+        "state": "New Jersey",
+        "zip": "44139"
+    },
+    "contact": {
+        "phone": "001-922-502-5733x7694",
+        "servicePhone": "800896667"
+    },
+    "birthday": "1946-04-06",
+    "ip": "67.246.229.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept line go his cause recognize main. Perform rather summer paper society.\nSpend could finally room environmental. Decision radio along meet character listen total.",
+        "bio": "Truth those question or plan determine degree.\nLife or national pattern rule direction will. Those way grow four environment although wall."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
