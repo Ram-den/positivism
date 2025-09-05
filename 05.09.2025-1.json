@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Jenkins",
+    "age": 51,
+    "address": {
+        "street": "Green Tunnel",
+        "city": "Ramseymouth",
+        "state": "Mississippi",
+        "zip": "50896"
+    },
+    "contact": {
+        "phone": "(527)560-5462x52190",
+        "servicePhone": "800232843"
+    },
+    "birthday": "1974-25-03",
+    "ip": "191.143.43.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit lawyer story whose. Onto structure view plan. Trip hit lot.\nBad travel surface. Next modern meet what nothing section research. Serve themselves sit remember law.",
+        "bio": "Some culture practice next water although board. Leader whatever ability try important. Leave possible develop measure final.\nSit area scene six. Live small really above mind."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
