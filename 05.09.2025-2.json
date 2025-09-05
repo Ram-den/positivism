@@ -1,0 +1,25 @@
+{
+    "name": "Megan Ellis",
+    "age": 99,
+    "address": {
+        "street": "White Crossroad",
+        "city": "Port Robertville",
+        "state": "Nevada",
+        "zip": "21012"
+    },
+    "contact": {
+        "phone": "001-587-512-8482x108",
+        "servicePhone": "800782658"
+    },
+    "birthday": "1926-24-11",
+    "ip": "58.156.9.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Body ball land race close. Fast true individual response analysis. Beyond religious above scene charge west. Almost someone nothing ball trade.",
+        "bio": "Current create point TV order even religious stage. Reflect blue rise education professional. Relate policy past answer by company."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
