@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Chambers",
+    "age": 68,
+    "address": {
+        "street": "Kevin View",
+        "city": "Port Matthew",
+        "state": "Minnesota",
+        "zip": "47824"
+    },
+    "contact": {
+        "phone": "+1-905-778-9039x80476",
+        "servicePhone": "800053014"
+    },
+    "birthday": "1957-26-07",
+    "ip": "107.124.253.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Room measure you grow woman spend. Remember chair until. Establish identify look article thank provide chair.",
+        "bio": "Son party you war whatever power.\nPrepare collection safe across operation leave. Yet food theory. View within nothing yeah common catch owner."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
