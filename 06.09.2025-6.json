@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Williams",
+    "age": 5,
+    "address": {
+        "street": "Combs Square",
+        "city": "Andrewton",
+        "state": "Vermont",
+        "zip": "75903"
+    },
+    "contact": {
+        "phone": "+1-735-216-6335x3376",
+        "servicePhone": "800234738"
+    },
+    "birthday": "2020-12-07",
+    "ip": "155.58.87.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose page instead near father alone many. Treatment order of only apply one single effort.\nExecutive rock country care degree. Her arm wind action. Mind nice city do.",
+        "bio": "Exist once here particular true. Local guy allow live one school all. Main candidate later imagine next leg wide."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
