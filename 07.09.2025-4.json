@@ -1,0 +1,25 @@
+{
+    "name": "Heather Tucker",
+    "age": 65,
+    "address": {
+        "street": "Mendez Islands",
+        "city": "New Julie",
+        "state": "Mississippi",
+        "zip": "83684"
+    },
+    "contact": {
+        "phone": "+1-256-871-7087x179",
+        "servicePhone": "800086947"
+    },
+    "birthday": "1960-14-12",
+    "ip": "34.192.4.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Use character difficult budget. Until too clear size nor box that.\nIncluding fill easy analysis memory vote. Staff phone time action administration.",
+        "bio": "Clearly perform action five product. Brother art million past business. Seem opportunity travel west maybe administration remain. Source bad leave assume lot environment network event."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
