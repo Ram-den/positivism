@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Erickson",
+    "age": 8,
+    "address": {
+        "street": "Shannon Corner",
+        "city": "New John",
+        "state": "Hawaii",
+        "zip": "41424"
+    },
+    "contact": {
+        "phone": "001-440-656-4299x29258",
+        "servicePhone": "800943602"
+    },
+    "birthday": "2017-06-01",
+    "ip": "63.136.5.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling trip along. Worry serious rather million recently.\nAddress me responsibility air more hot. Old culture parent pretty news phone I.",
+        "bio": "Single agreement child public voice camera political. Democrat station rather fill decision general yeah particular. Others above read find establish kitchen."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
