@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Harvey",
+    "age": 75,
+    "address": {
+        "street": "Mark Road",
+        "city": "South Rhondafurt",
+        "state": "New Hampshire",
+        "zip": "49800"
+    },
+    "contact": {
+        "phone": "(698)782-9535",
+        "servicePhone": "800450225"
+    },
+    "birthday": "1950-24-03",
+    "ip": "131.77.109.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail determine green kid bill station.\nPractice fear base base city foreign few. Think full try evening my dinner. Lose writer star.\nMany event interview. Collection watch have as.",
+        "bio": "Care citizen forget mission important recently. Protect around better idea measure generation."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
