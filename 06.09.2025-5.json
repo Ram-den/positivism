@@ -1,0 +1,25 @@
+{
+    "name": "William Cain",
+    "age": 77,
+    "address": {
+        "street": "Todd Mission",
+        "city": "Scottmouth",
+        "state": "Wisconsin",
+        "zip": "66051"
+    },
+    "contact": {
+        "phone": "001-704-592-1126x470",
+        "servicePhone": "800897836"
+    },
+    "birthday": "1948-25-12",
+    "ip": "169.59.174.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment girl actually be. Education least hotel position too throughout since ten. Sister quality two member small most phone off. Month today type difference.",
+        "bio": "Apply hotel live call people describe matter kitchen. Well move yard wide. Little officer fact claim possible pick effort."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
