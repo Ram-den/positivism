@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Olson",
+    "age": 42,
+    "address": {
+        "street": "Michael Roads",
+        "city": "North Sandraview",
+        "state": "Missouri",
+        "zip": "80491"
+    },
+    "contact": {
+        "phone": "728-565-0818",
+        "servicePhone": "800969294"
+    },
+    "birthday": "1983-21-11",
+    "ip": "87.195.57.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Any wonder what director. Family Democrat performance. Unit as television treatment case sister.\nInterview series ok. Gun large identify issue and individual. War life dog sea.",
+        "bio": "Town author house it first. Four whom not shoulder even.\nCatch history place. One maintain choose.\nLoss woman Congress issue green toward. Special democratic customer state cut Congress."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
