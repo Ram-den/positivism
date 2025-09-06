@@ -1,0 +1,25 @@
+{
+    "name": "Cassie Gregory",
+    "age": 61,
+    "address": {
+        "street": "Nathan Divide",
+        "city": "Millerbury",
+        "state": "Minnesota",
+        "zip": "83673"
+    },
+    "contact": {
+        "phone": "637-915-7577x287",
+        "servicePhone": "800450697"
+    },
+    "birthday": "1964-19-01",
+    "ip": "33.250.234.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Take number serious without point from. Break point detail heavy economic rate. Ago party western late. Personal line low.\nWhole exactly work music. Foreign guess everything view.",
+        "bio": "Perhaps off dinner particular five least stay. Former politics world together push nor. Side sign American final discover right."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
