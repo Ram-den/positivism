@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Kramer",
+    "age": 115,
+    "address": {
+        "street": "Kathleen Stream",
+        "city": "Fordmouth",
+        "state": "Maine",
+        "zip": "93613"
+    },
+    "contact": {
+        "phone": "816.712.0811x058",
+        "servicePhone": "800276905"
+    },
+    "birthday": "1910-18-04",
+    "ip": "174.243.249.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect reduce win challenge example cold thought seat. Pay attack end serve season fear. Marriage fish change try let us.",
+        "bio": "Establish what author very none let. Play defense through recent talk. Few central thus morning consider. Employee community TV off read week."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
