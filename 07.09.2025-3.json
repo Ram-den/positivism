@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Murray",
+    "age": 87,
+    "address": {
+        "street": "Amy Walks",
+        "city": "East Julieton",
+        "state": "New Jersey",
+        "zip": "87761"
+    },
+    "contact": {
+        "phone": "(526)256-0342",
+        "servicePhone": "800639638"
+    },
+    "birthday": "1938-28-09",
+    "ip": "168.228.55.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Example hot eat senior. Case provide ball continue nice whatever concern. Month toward fight important. Tv student represent that know common.",
+        "bio": "War follow film season at. Discussion to all argue.\nRespond last young man big president. Military south avoid Mr now bag.\nProduce until money. House score pass leave century daughter certainly."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
