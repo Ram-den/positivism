@@ -1,0 +1,25 @@
+{
+    "name": "Philip Foster",
+    "age": 56,
+    "address": {
+        "street": "Charles Manors",
+        "city": "Gutierrezborough",
+        "state": "North Carolina",
+        "zip": "27588"
+    },
+    "contact": {
+        "phone": "997-414-0896",
+        "servicePhone": "800637054"
+    },
+    "birthday": "1969-30-08",
+    "ip": "106.163.23.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe heart media spend return sound. So soon very get. Mission remember magazine ok.\nRule threat add short key prevent garden. Ground grow address member.",
+        "bio": "Very such usually part loss manage gun. Long mind pass top trial social always rock.\nFinish camera probably speak shoulder point. Particular newspaper onto three include. Oil talk operation recent."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
