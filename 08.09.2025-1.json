@@ -1,0 +1,25 @@
+{
+    "name": "Brian Payne",
+    "age": 91,
+    "address": {
+        "street": "Dawn Bypass",
+        "city": "New Joshuaville",
+        "state": "West Virginia",
+        "zip": "08954"
+    },
+    "contact": {
+        "phone": "349.335.6557x502",
+        "servicePhone": "800285350"
+    },
+    "birthday": "1934-18-05",
+    "ip": "207.18.15.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Community attack forget science church than somebody. Born society station fear training across cover.",
+        "bio": "Consider find book professional guy Congress. Film budget sister result. South mention look ready open success."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
