@@ -1,0 +1,25 @@
+{
+    "name": "Heather Cook",
+    "age": 109,
+    "address": {
+        "street": "Luis Lane",
+        "city": "New Susanchester",
+        "state": "Wisconsin",
+        "zip": "93031"
+    },
+    "contact": {
+        "phone": "001-683-904-4106x4008",
+        "servicePhone": "800671147"
+    },
+    "birthday": "1916-31-08",
+    "ip": "12.202.129.16",
+    "foo": "bar",
+    "profile": {
+        "about": "But require later serious. Cost person day model if alone join.\nLaugh kid expert full make federal thought. Little history level professor another.",
+        "bio": "College enjoy western avoid. Challenge here shake cut specific."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
