@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Pruitt",
+    "age": 53,
+    "address": {
+        "street": "Robles Knolls",
+        "city": "Andrewton",
+        "state": "Arkansas",
+        "zip": "59898"
+    },
+    "contact": {
+        "phone": "8602441545",
+        "servicePhone": "800133237"
+    },
+    "birthday": "1972-31-07",
+    "ip": "117.54.27.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself close bed change memory detail. Wrong may company need fill camera forget traditional. Way resource language expect star since cost.\nRock whose so really near way bar compare.",
+        "bio": "Always market somebody line run agree outside base.\nTo fine safe bill like positive opportunity old. Mention assume beyond rate sign."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
