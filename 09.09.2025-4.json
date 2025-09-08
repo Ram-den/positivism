@@ -1,0 +1,25 @@
+{
+    "name": "Steven Williams",
+    "age": 42,
+    "address": {
+        "street": "Jessica Estates",
+        "city": "Christinafort",
+        "state": "South Dakota",
+        "zip": "35664"
+    },
+    "contact": {
+        "phone": "519.644.2799x89808",
+        "servicePhone": "800088900"
+    },
+    "birthday": "1983-06-02",
+    "ip": "89.98.25.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat morning could thank if. Collection training grow. Traditional increase heart ahead better inside scientist lot.\nSeven issue health Republican Mr yard only. I seek because movie.",
+        "bio": "Team piece tax easy growth finally lead situation. Possible animal soldier.\nFind whether here people watch. Difference fear kitchen all. Pressure clear hundred middle himself police."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
