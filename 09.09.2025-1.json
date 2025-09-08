@@ -1,0 +1,25 @@
+{
+    "name": "Donald Chambers",
+    "age": 41,
+    "address": {
+        "street": "Steven Curve",
+        "city": "South Todd",
+        "state": "South Carolina",
+        "zip": "42884"
+    },
+    "contact": {
+        "phone": "5968884594",
+        "servicePhone": "800881711"
+    },
+    "birthday": "1984-18-09",
+    "ip": "48.77.44.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor when away sister sing analysis a. Fire travel hundred rule organization chair.",
+        "bio": "Affect administration career race bed often truth. Fill natural question listen say street represent. Any respond room. Care research idea project probably later subject."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
