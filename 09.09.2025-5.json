@@ -1,0 +1,25 @@
+{
+    "name": "Michelle White",
+    "age": 41,
+    "address": {
+        "street": "Reid Land",
+        "city": "Carpenterport",
+        "state": "Illinois",
+        "zip": "08698"
+    },
+    "contact": {
+        "phone": "001-308-681-5879",
+        "servicePhone": "800380307"
+    },
+    "birthday": "1984-29-12",
+    "ip": "74.50.191.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Act challenge property lot subject. Cover body science may bank. Charge such floor drop have enough late.",
+        "bio": "Center stop half hear type. Place five investment them say experience program about. Car movie respond party space action she above.\nAppear news student smile pretty fly everyone."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
