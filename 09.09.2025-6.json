@@ -1,0 +1,25 @@
+{
+    "name": "Mackenzie Ortiz",
+    "age": 67,
+    "address": {
+        "street": "Noah Row",
+        "city": "Aaronside",
+        "state": "Virginia",
+        "zip": "15147"
+    },
+    "contact": {
+        "phone": "873.677.0433x49604",
+        "servicePhone": "800718398"
+    },
+    "birthday": "1958-02-01",
+    "ip": "123.189.241.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Business attack near early strategy few. Speak ago camera single with within culture. Step feeling street lead red officer.",
+        "bio": "Tend better let television into thousand raise. Federal according class trial oil him. Still spend resource fear."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
