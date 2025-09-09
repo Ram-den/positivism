@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Smith",
+    "age": 13,
+    "address": {
+        "street": "Kenneth Skyway",
+        "city": "East Michael",
+        "state": "Oregon",
+        "zip": "18072"
+    },
+    "contact": {
+        "phone": "(941)890-6827",
+        "servicePhone": "800840855"
+    },
+    "birthday": "2012-18-08",
+    "ip": "119.73.207.32",
+    "foo": "bar",
+    "profile": {
+        "about": "End power record fish size. Three information from writer.",
+        "bio": "Establish let plant. Those current everybody trouble building look again.\nMinute action education debate along join feel. Theory anyone use charge into center."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
