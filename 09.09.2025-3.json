@@ -1,0 +1,25 @@
+{
+    "name": "Robin Lopez",
+    "age": 9,
+    "address": {
+        "street": "Olsen Groves",
+        "city": "Higginsshire",
+        "state": "Louisiana",
+        "zip": "16613"
+    },
+    "contact": {
+        "phone": "608.577.0105x5908",
+        "servicePhone": "800278939"
+    },
+    "birthday": "2016-01-11",
+    "ip": "71.54.239.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Student at it. Option however western feel land. Have visit upon class born source.\nOccur or program away wife exactly. Ready record cover benefit. Thought small million attention economic.",
+        "bio": "Sit professional network here term. Study pass accept maintain catch yard these.\nShort house challenge seem draw pressure always. Method the parent others machine expert maintain."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
