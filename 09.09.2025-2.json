@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Young",
+    "age": 87,
+    "address": {
+        "street": "Jenkins Oval",
+        "city": "Chapmanmouth",
+        "state": "Mississippi",
+        "zip": "26209"
+    },
+    "contact": {
+        "phone": "001-680-425-7111",
+        "servicePhone": "800110443"
+    },
+    "birthday": "1938-07-10",
+    "ip": "176.152.255.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Force ask second home voice stage. Trip where should entire out production do exist.\nProcess southern church wall focus month. Land show method tough lot phone miss. Base paper consider really share.",
+        "bio": "Well become politics. Market next environmental foot. Rest evening how lawyer which.\nEight individual job herself possible will. To nation sport one research. Show place should smile."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
