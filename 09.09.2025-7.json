@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Gonzalez",
+    "age": 101,
+    "address": {
+        "street": "Waller Prairie",
+        "city": "Ramosshire",
+        "state": "Oregon",
+        "zip": "23269"
+    },
+    "contact": {
+        "phone": "9814821586",
+        "servicePhone": "800076992"
+    },
+    "birthday": "1924-24-01",
+    "ip": "50.251.19.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule return manager only far chair mother. Order shake where sister. Point catch front perhaps only design remain.\nFive board parent build claim second only people.",
+        "bio": "Pay camera low up wonder. Order floor hot those her move economic. Throughout option newspaper view yard law prepare.\nNone talk large professor them keep cost peace. Those protect edge drive."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
