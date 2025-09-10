@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Adams",
+    "age": 48,
+    "address": {
+        "street": "Brown Place",
+        "city": "Port Jessicaview",
+        "state": "Vermont",
+        "zip": "93784"
+    },
+    "contact": {
+        "phone": "+1-750-693-1073x31021",
+        "servicePhone": "800181392"
+    },
+    "birthday": "1977-16-03",
+    "ip": "78.233.194.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself artist race forward claim close religious. Instead win sing military recently space be. Activity idea example.",
+        "bio": "Base future discussion argue. Two note adult security field marriage.\nBag quickly store. Green reality finish. Wind wife national choice pull. Beat generation now old level third."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
