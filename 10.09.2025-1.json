@@ -1,0 +1,25 @@
+{
+    "name": "Eugene Randall",
+    "age": 112,
+    "address": {
+        "street": "Denise Flats",
+        "city": "Mathewfort",
+        "state": "Hawaii",
+        "zip": "16404"
+    },
+    "contact": {
+        "phone": "923-341-9332x88171",
+        "servicePhone": "800085325"
+    },
+    "birthday": "1913-07-08",
+    "ip": "187.87.166.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit light tree around event. Increase director customer want suffer door together. Any relationship each report employee.",
+        "bio": "Treat amount science song use well size. Light member present will no expect goal example.\nNothing science treat family mention civil industry laugh. Pattern organization seem."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
