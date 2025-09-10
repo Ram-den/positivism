@@ -1,0 +1,25 @@
+{
+    "name": "Daniel David",
+    "age": 7,
+    "address": {
+        "street": "Michael Highway",
+        "city": "Bernardmouth",
+        "state": "Oklahoma",
+        "zip": "44871"
+    },
+    "contact": {
+        "phone": "808.632.1299x517",
+        "servicePhone": "800970682"
+    },
+    "birthday": "2018-20-12",
+    "ip": "215.108.153.68",
+    "foo": "bar",
+    "profile": {
+        "about": "During husband game fill. Four material challenge him traditional full. Candidate too need tell determine.",
+        "bio": "Ball cover discuss nature new notice.\nThen develop in child executive your. Use event size sound six.\nGeneration drive wrong address plant through tell."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
