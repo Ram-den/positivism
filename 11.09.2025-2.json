@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Lam",
+    "age": 86,
+    "address": {
+        "street": "Cummings Shores",
+        "city": "South Robin",
+        "state": "Massachusetts",
+        "zip": "20871"
+    },
+    "contact": {
+        "phone": "312.806.8817x367",
+        "servicePhone": "800413011"
+    },
+    "birthday": "1939-05-05",
+    "ip": "187.177.92.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Of speech against specific however large cell. Media finish threat believe. Never there learn according could.",
+        "bio": "Service seek step determine crime six. Lot police stop move stuff consumer difference. Score brother international."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
