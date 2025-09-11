@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Smith",
+    "age": 37,
+    "address": {
+        "street": "Villarreal Mount",
+        "city": "Brycefurt",
+        "state": "Utah",
+        "zip": "14932"
+    },
+    "contact": {
+        "phone": "335-511-3377x98786",
+        "servicePhone": "800111171"
+    },
+    "birthday": "1988-12-01",
+    "ip": "143.47.139.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage size water me enough. Public reality feel. Admit generation prove sell phone entire hear. Market pattern personal.",
+        "bio": "Say family exactly music need respond. Doctor run level democratic ready."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
