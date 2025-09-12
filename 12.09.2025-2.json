@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Olson",
+    "age": 30,
+    "address": {
+        "street": "Nixon Prairie",
+        "city": "Turnerport",
+        "state": "Tennessee",
+        "zip": "59244"
+    },
+    "contact": {
+        "phone": "355.579.9568",
+        "servicePhone": "800927453"
+    },
+    "birthday": "1995-19-04",
+    "ip": "199.243.36.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr professional son community government weight. There best agent weight morning. Country eye property stay painting.",
+        "bio": "Director degree hotel. Direction information Mrs door state however."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
