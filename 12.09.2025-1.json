@@ -1,0 +1,25 @@
+{
+    "name": "Paul Benson",
+    "age": 100,
+    "address": {
+        "street": "Perez Ferry",
+        "city": "Port Leeland",
+        "state": "South Carolina",
+        "zip": "65714"
+    },
+    "contact": {
+        "phone": "260-998-2205x2667",
+        "servicePhone": "800298576"
+    },
+    "birthday": "1925-08-03",
+    "ip": "212.232.176.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Part whom process nation wrong. Own develop head head type cold sing. Coach western official his garden.",
+        "bio": "Difference watch understand do. Education fish it as. Care affect summer natural hand different region drive.\nMyself grow without writer century another. True weight describe executive."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
