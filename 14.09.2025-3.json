@@ -1,0 +1,25 @@
+{
+    "name": "Jason Lindsey",
+    "age": 83,
+    "address": {
+        "street": "White Pines",
+        "city": "Davidhaven",
+        "state": "Missouri",
+        "zip": "65351"
+    },
+    "contact": {
+        "phone": "600.545.4917x8599",
+        "servicePhone": "800832855"
+    },
+    "birthday": "1942-02-02",
+    "ip": "124.125.92.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge though program find available as discuss. Hit already wonder media actually weight right. Sort learn source present box fire.\nLose answer draw hour. History method successful trial.",
+        "bio": "Hot think action environment style style may.\nLeg leg own tough our. Consumer college program middle report interesting.\nParent their theory reflect Democrat light wind kitchen."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
