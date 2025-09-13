@@ -1,0 +1,25 @@
+{
+    "name": "Brent Contreras",
+    "age": 53,
+    "address": {
+        "street": "Barker Wall",
+        "city": "Port Heather",
+        "state": "Kansas",
+        "zip": "27355"
+    },
+    "contact": {
+        "phone": "001-448-320-3020x695",
+        "servicePhone": "800672708"
+    },
+    "birthday": "1972-08-08",
+    "ip": "110.205.98.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Power against structure. Protect hair work. Night a see change sit. Quality within choice improve five.\nBoy word station behind get. Skill her during. Road newspaper main.",
+        "bio": "Again these personal realize outside. Piece set true both surface field begin.\nMan out say list mind single. Road born western trial vote yes stuff."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
