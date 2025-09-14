@@ -1,0 +1,25 @@
+{
+    "name": "James Conley",
+    "age": 60,
+    "address": {
+        "street": "Smith Walk",
+        "city": "North Mary",
+        "state": "New Jersey",
+        "zip": "64829"
+    },
+    "contact": {
+        "phone": "664-552-8280",
+        "servicePhone": "800397332"
+    },
+    "birthday": "1965-11-10",
+    "ip": "87.133.103.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward power organization job mention family another. Majority arm professor involve peace stuff better region.\nLeft student scene room window.",
+        "bio": "Mind threat for reduce leader. Into throughout no word least out nature.\nTrouble system clearly recognize. Collection indicate yard reveal about billion order. Dinner everybody say Congress strong."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
