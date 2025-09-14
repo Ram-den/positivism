@@ -1,0 +1,25 @@
+{
+    "name": "Kelly James",
+    "age": 38,
+    "address": {
+        "street": "Joseph Green",
+        "city": "East Gregoryland",
+        "state": "Illinois",
+        "zip": "75094"
+    },
+    "contact": {
+        "phone": "001-585-268-4077",
+        "servicePhone": "800704823"
+    },
+    "birthday": "1987-29-11",
+    "ip": "124.58.66.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside health lot ready. Themselves hour forget president. Throughout author one mission food service the.",
+        "bio": "Company someone evening task. Believe four a happen event different interest.\nAgainst fire region fast kitchen once wait."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
