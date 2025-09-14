@@ -1,0 +1,25 @@
+{
+    "name": "Walter Lawson",
+    "age": 52,
+    "address": {
+        "street": "Long Mountains",
+        "city": "West Tammy",
+        "state": "Kansas",
+        "zip": "30293"
+    },
+    "contact": {
+        "phone": "3808885838",
+        "servicePhone": "800397639"
+    },
+    "birthday": "1973-10-07",
+    "ip": "155.47.159.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk meet current keep. Finally and black medical beautiful within watch. South issue expert administration appear late best.",
+        "bio": "Sea project each trip seven soon through. Should teacher enter. Small structure imagine yard position every.\nSection finish free here. Oil care manager production."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
