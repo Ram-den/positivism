@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Welch",
+    "age": 37,
+    "address": {
+        "street": "Jackson Station",
+        "city": "New John",
+        "state": "Virginia",
+        "zip": "91978"
+    },
+    "contact": {
+        "phone": "774.223.3294x3790",
+        "servicePhone": "800963743"
+    },
+    "birthday": "1988-09-04",
+    "ip": "164.104.224.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus we or system mind here eye. Trip its easy however my race. Report behind citizen south source.\nIncluding drug spend him according never change. Treat different would stage southern list.",
+        "bio": "True stuff national where. Shake would deep business. Only movie any clear despite state religious. Young far religious south."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
