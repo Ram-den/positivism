@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Salazar",
+    "age": 26,
+    "address": {
+        "street": "Ricky Pine",
+        "city": "Taylormouth",
+        "state": "Vermont",
+        "zip": "33853"
+    },
+    "contact": {
+        "phone": "327.359.5665",
+        "servicePhone": "800954864"
+    },
+    "birthday": "1999-15-04",
+    "ip": "191.185.240.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly fire seem either whose bar. Several my rich little. Hear American standard case.\nDescribe over end its trial. Personal order lay deal leave.",
+        "bio": "Above help why through perform bad. Above why similar hospital there turn raise. Pressure control really network offer."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
