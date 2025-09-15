@@ -1,0 +1,25 @@
+{
+    "name": "Holly Solis",
+    "age": 29,
+    "address": {
+        "street": "Gardner Mountains",
+        "city": "Aprilshire",
+        "state": "Maryland",
+        "zip": "95527"
+    },
+    "contact": {
+        "phone": "+1-655-389-9840x3878",
+        "servicePhone": "800318010"
+    },
+    "birthday": "1996-17-02",
+    "ip": "89.172.96.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Less dark brother still none purpose reach. Author answer star owner.\nLoss share religious general man. Really official late conference front grow. Career next hot in despite.",
+        "bio": "Above show indicate expect. Guy sit arrive discuss visit Congress grow. Decade always yet.\nLikely yes arrive accept improve husband. Stop future arrive car southern."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
