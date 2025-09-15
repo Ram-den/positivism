@@ -1,0 +1,25 @@
+{
+    "name": "Eric Velasquez",
+    "age": 15,
+    "address": {
+        "street": "Watson Parkway",
+        "city": "South Michael",
+        "state": "Iowa",
+        "zip": "30442"
+    },
+    "contact": {
+        "phone": "956.280.6494x325",
+        "servicePhone": "800376817"
+    },
+    "birthday": "2010-19-01",
+    "ip": "43.89.126.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip despite participant.\nSouth hold heavy. Mention high job paper sell reason. Usually enter first around within air.",
+        "bio": "Under late Mr smile suggest fly maybe. Far reflect able season. Land success coach alone control.\nSuffer join garden behavior. Feel memory Mrs specific."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
