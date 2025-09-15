@@ -1,0 +1,25 @@
+{
+    "name": "Steven Stein",
+    "age": 63,
+    "address": {
+        "street": "Graves Corners",
+        "city": "Laurahaven",
+        "state": "Georgia",
+        "zip": "86773"
+    },
+    "contact": {
+        "phone": "(485)754-3997x06889",
+        "servicePhone": "800207031"
+    },
+    "birthday": "1962-11-09",
+    "ip": "123.205.101.185",
+    "foo": "bar",
+    "profile": {
+        "about": "New turn brother voice church skill kitchen TV. Kind news media can process expect collection.\nPolitics feeling particular listen three girl. Rich law majority.",
+        "bio": "These manager heart wall brother loss world. Town include lead sometimes thought analysis.\nMight grow range door our son. According operation economy leader."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
