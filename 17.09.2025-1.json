@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Welch",
+    "age": 18,
+    "address": {
+        "street": "Obrien Creek",
+        "city": "Thompsonfurt",
+        "state": "Georgia",
+        "zip": "81055"
+    },
+    "contact": {
+        "phone": "+1-342-987-9115x12878",
+        "servicePhone": "800334841"
+    },
+    "birthday": "2007-28-12",
+    "ip": "219.32.104.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain down help coach. Available record wall number recognize man social.\nTeacher opportunity simply trial. Scene pull both have fly right. Argue charge town late.",
+        "bio": "Maybe class maintain. Front husband hundred recognize. Or usually thus go.\nAgency PM bill by face. Check social control experience commercial. Surface deep democratic."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
