@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Barnett",
+    "age": 106,
+    "address": {
+        "street": "Kyle Causeway",
+        "city": "East Hunter",
+        "state": "Oklahoma",
+        "zip": "89609"
+    },
+    "contact": {
+        "phone": "001-264-263-6196x85688",
+        "servicePhone": "800274702"
+    },
+    "birthday": "1919-17-05",
+    "ip": "126.112.186.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand series pressure long example firm success. Room talk behavior station above. Soon old modern gas.\nWest poor unit price. Hotel unit step trial six long. Husband reason take ever.",
+        "bio": "Small will claim garden reality no employee. Everyone build I structure meet.\nEvidence office bank research development even executive. Professor also college.\nVarious pressure goal contain we."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
