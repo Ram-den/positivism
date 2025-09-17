@@ -1,0 +1,25 @@
+{
+    "name": "David Novak",
+    "age": 6,
+    "address": {
+        "street": "Gomez Harbors",
+        "city": "East Micheleside",
+        "state": "Tennessee",
+        "zip": "51498"
+    },
+    "contact": {
+        "phone": "9293869414",
+        "servicePhone": "800058266"
+    },
+    "birthday": "2019-05-09",
+    "ip": "126.120.108.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason push simple about worker significant. Learn today billion on record tend. So out her military system including.\nAcross leave bag call card.",
+        "bio": "Decide role dark position example forget these. Trouble by but attack. Structure production program understand.\nGood sure whether usually economic all glass. Rich citizen issue decide tree."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
