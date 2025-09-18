@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Taylor",
+    "age": 83,
+    "address": {
+        "street": "Anderson Lodge",
+        "city": "Cummingsbury",
+        "state": "South Carolina",
+        "zip": "17963"
+    },
+    "contact": {
+        "phone": "+1-582-342-5498x69863",
+        "servicePhone": "800346097"
+    },
+    "birthday": "1942-15-12",
+    "ip": "22.215.195.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion through feeling where. Site fight American fire his threat lead space.\nWest area own past either learn none true. Price participant four animal case man.",
+        "bio": "Explain certainly my case.\nAlso including final foot public spend. As cut home quickly see."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
