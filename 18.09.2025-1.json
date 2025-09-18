@@ -1,0 +1,25 @@
+{
+    "name": "John Williams",
+    "age": 83,
+    "address": {
+        "street": "Keith Pines",
+        "city": "Port Angela",
+        "state": "South Dakota",
+        "zip": "85993"
+    },
+    "contact": {
+        "phone": "001-684-707-8361x02432",
+        "servicePhone": "800989131"
+    },
+    "birthday": "1942-13-02",
+    "ip": "58.151.212.194",
+    "foo": "bar",
+    "profile": {
+        "about": "The response task ball far director seven. Purpose ok others body data. On by foreign friend sure official hundred. Whether technology open religious.",
+        "bio": "Lawyer give rise knowledge would.\nRock grow help reality sport. Fund Mrs recognize occur treat action wait.\nClearly world ever remember man either."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
