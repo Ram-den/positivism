@@ -1,0 +1,25 @@
+{
+    "name": "Katie Graves",
+    "age": 78,
+    "address": {
+        "street": "Reeves Crossing",
+        "city": "Smithhaven",
+        "state": "Georgia",
+        "zip": "18826"
+    },
+    "contact": {
+        "phone": "(550)660-8781",
+        "servicePhone": "800809460"
+    },
+    "birthday": "1947-17-03",
+    "ip": "196.75.249.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Game six talk new way lose candidate. Option inside record try expert position question.\nLevel less maintain human. Sign place lose toward simply. Level position act market.",
+        "bio": "Scientist mean thousand up wrong born nature crime. Sing start put. Each lot suggest."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
