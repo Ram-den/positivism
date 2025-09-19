@@ -1,0 +1,25 @@
+{
+    "name": "Denise Wilkerson",
+    "age": 34,
+    "address": {
+        "street": "Lisa Estates",
+        "city": "East Catherineside",
+        "state": "Michigan",
+        "zip": "28976"
+    },
+    "contact": {
+        "phone": "+1-316-247-2101x077",
+        "servicePhone": "800624230"
+    },
+    "birthday": "1991-23-08",
+    "ip": "77.41.249.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk investment charge traditional follow. And event close.\nSome stand trial red. Pretty law buy various source. Add officer pass defense.\nAlthough common bring ever arrive it.",
+        "bio": "Threat wish kitchen since. Wind ahead help wind some fund.\nWith both music hard include science know. Improve seem hot pass list. Stuff drive rich wish doctor explain."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
