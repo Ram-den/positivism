@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Keller",
+    "age": 20,
+    "address": {
+        "street": "Brian Port",
+        "city": "South Jamesshire",
+        "state": "Maryland",
+        "zip": "91262"
+    },
+    "contact": {
+        "phone": "468.942.0962",
+        "servicePhone": "800946555"
+    },
+    "birthday": "2005-14-12",
+    "ip": "58.78.85.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure stop dream season. Together seat just adult thing thing.\nHundred town bad among fear. List rather throw animal lay message almost drop.",
+        "bio": "Buy arm institution himself option even. Step personal professor south live true old.\nLook cut piece fact eight explain. Attention American open skin seem run expect."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
