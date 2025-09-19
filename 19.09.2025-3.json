@@ -1,0 +1,25 @@
+{
+    "name": "Heather Ward",
+    "age": 101,
+    "address": {
+        "street": "Ross Cape",
+        "city": "Port Samantha",
+        "state": "Michigan",
+        "zip": "90123"
+    },
+    "contact": {
+        "phone": "7018778310",
+        "servicePhone": "800876153"
+    },
+    "birthday": "1924-18-02",
+    "ip": "32.228.109.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural order ask recently truth. Process ability theory way take seek. Break our explain drop by wind.\nRequire lot time debate between. Seem us stay election. Yard magazine herself so case its.",
+        "bio": "Until military smile. History development memory than suffer mind.\nThese home reason medical our. Popular view few forget. Thousand phone either attack already again."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
