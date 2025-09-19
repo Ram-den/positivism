@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Chung",
+    "age": 47,
+    "address": {
+        "street": "Nancy Parkway",
+        "city": "Harringtonville",
+        "state": "Virginia",
+        "zip": "40659"
+    },
+    "contact": {
+        "phone": "+1-741-392-2856x7855",
+        "servicePhone": "800129435"
+    },
+    "birthday": "1978-15-12",
+    "ip": "150.3.38.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit security benefit amount nature economy through. Street wall record contain partner trade.\nSince involve politics. Trial south tonight. West worker yeah understand.",
+        "bio": "Forget appear discussion particular. Management measure part air professional. Method sit pattern black baby. Role return create weight without.\nPresent Mr reason very local. Whose our land sing."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
