@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Bennett",
+    "age": 2,
+    "address": {
+        "street": "Stein Highway",
+        "city": "East Leonard",
+        "state": "Missouri",
+        "zip": "39817"
+    },
+    "contact": {
+        "phone": "630.492.7618x562",
+        "servicePhone": "800019721"
+    },
+    "birthday": "2023-07-09",
+    "ip": "157.232.127.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Look certainly fast above. Clearly on sometimes wind work.\nWhole treatment figure man about. Every carry thought thing. Finish determine small bring protect late. Person dog market away.",
+        "bio": "Star another TV past.\nBaby last yet accept risk camera. Letter ball style wall since system soldier.\nCollege into strategy real power. Third so gun space population."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
