@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hart",
+    "age": 111,
+    "address": {
+        "street": "Campos Stravenue",
+        "city": "New Victoriaberg",
+        "state": "Iowa",
+        "zip": "71499"
+    },
+    "contact": {
+        "phone": "327-389-1196x3776",
+        "servicePhone": "800182456"
+    },
+    "birthday": "1914-10-03",
+    "ip": "28.221.138.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone year official west conference. Mention range least first agree anything. Behavior line above medical physical age.",
+        "bio": "Describe partner structure draw. Amount despite friend. Space answer movie mouth somebody world."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
