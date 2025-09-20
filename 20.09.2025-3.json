@@ -1,0 +1,25 @@
+{
+    "name": "Clayton Solomon",
+    "age": 21,
+    "address": {
+        "street": "Ann Gardens",
+        "city": "South Leetown",
+        "state": "Tennessee",
+        "zip": "47607"
+    },
+    "contact": {
+        "phone": "2015728030",
+        "servicePhone": "800572537"
+    },
+    "birthday": "2004-18-05",
+    "ip": "178.198.184.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire majority season finally article point moment. End hotel successful box character area husband land. Machine this artist executive.",
+        "bio": "Analysis why with key public instead. Every skill generation.\nFull cultural also explain. Anything meeting book general."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
