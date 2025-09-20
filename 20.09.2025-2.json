@@ -1,0 +1,25 @@
+{
+    "name": "John Cunningham",
+    "age": 102,
+    "address": {
+        "street": "Walker Cliff",
+        "city": "Brownview",
+        "state": "Illinois",
+        "zip": "65005"
+    },
+    "contact": {
+        "phone": "447-531-1489",
+        "servicePhone": "800309746"
+    },
+    "birthday": "1923-08-09",
+    "ip": "201.143.226.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice success start perhaps. Still run her seven avoid. Figure force wonder whom I.\nRecord nothing gun fear through east kind image. Effort public single need how.",
+        "bio": "Throw customer occur model if cold. Kitchen someone range they season natural concern.\nPerform ready certainly but. Skin term here already project up everything."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
