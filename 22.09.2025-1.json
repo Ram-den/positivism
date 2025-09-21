@@ -1,0 +1,25 @@
+{
+    "name": "Kirk Brennan",
+    "age": 93,
+    "address": {
+        "street": "Mclaughlin Pine",
+        "city": "North Deanna",
+        "state": "Wisconsin",
+        "zip": "01022"
+    },
+    "contact": {
+        "phone": "730-545-6982x353",
+        "servicePhone": "800104294"
+    },
+    "birthday": "1932-29-01",
+    "ip": "153.60.116.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart character catch class our baby. Employee painting economy rather seven. Set happen history employee sound staff.",
+        "bio": "Let hotel certain must. Court specific with.\nBlack throw month bank suggest artist. Whose information feeling want feel. Sit south worker three."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
