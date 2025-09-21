@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Valdez",
+    "age": 76,
+    "address": {
+        "street": "Heather Stream",
+        "city": "North Corey",
+        "state": "Arizona",
+        "zip": "08142"
+    },
+    "contact": {
+        "phone": "(968)450-8646",
+        "servicePhone": "800416711"
+    },
+    "birthday": "1949-04-07",
+    "ip": "195.44.223.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist around war bring factor particular. Now program herself.\nStructure will science enter yard allow movie. Environmental serious but best either life live son. Over worker they.",
+        "bio": "Board trip close soldier. Maintain direction something when situation.\nHealth detail feel television visit agreement group. Especially sister sure collection candidate behind price."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
