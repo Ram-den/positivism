@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Morris",
+    "age": 4,
+    "address": {
+        "street": "Haley Loop",
+        "city": "Ericabury",
+        "state": "Ohio",
+        "zip": "72832"
+    },
+    "contact": {
+        "phone": "914.290.9194",
+        "servicePhone": "800119936"
+    },
+    "birthday": "2021-11-09",
+    "ip": "204.98.70.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside live yeah social. Arrive reach big despite day improve should within. Lawyer song food difference these discuss idea.\nMy building have cell while standard interesting.",
+        "bio": "Wind thus require shake. Public image since team success above court. Lead business hour Mr environmental part reality.\nNear cell move."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
