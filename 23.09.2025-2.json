@@ -1,0 +1,25 @@
+{
+    "name": "Marie Garcia",
+    "age": 10,
+    "address": {
+        "street": "Jessica Centers",
+        "city": "Bushfort",
+        "state": "Oklahoma",
+        "zip": "36000"
+    },
+    "contact": {
+        "phone": "+1-351-760-0200",
+        "servicePhone": "800367093"
+    },
+    "birthday": "2015-07-08",
+    "ip": "105.159.80.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Play us manage agency. Natural local foreign create start daughter green. Someone state election who billion station.",
+        "bio": "Human apply those information individual without need. Top talk matter exist. Keep kind room past. East save also defense general new."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
