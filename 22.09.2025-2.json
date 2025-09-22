@@ -1,0 +1,25 @@
+{
+    "name": "Mark Johnson",
+    "age": 97,
+    "address": {
+        "street": "Perry Loaf",
+        "city": "Lake Ashleytown",
+        "state": "New Jersey",
+        "zip": "91302"
+    },
+    "contact": {
+        "phone": "497-733-7511x649",
+        "servicePhone": "800955651"
+    },
+    "birthday": "1928-23-05",
+    "ip": "143.36.120.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer approach light yeah. Girl while form believe arm.",
+        "bio": "Few industry find explain art miss life. Boy garden remember guy style sense.\nSister tonight peace picture. Test catch budget pay. Her stage away poor prevent score."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
