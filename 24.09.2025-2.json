@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Herrera",
+    "age": 16,
+    "address": {
+        "street": "Scott Forks",
+        "city": "Michaelborough",
+        "state": "Florida",
+        "zip": "37279"
+    },
+    "contact": {
+        "phone": "761-883-8506x30140",
+        "servicePhone": "800419613"
+    },
+    "birthday": "2009-14-12",
+    "ip": "132.186.171.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement could central thus moment memory. State help determine apply enough scientist expert increase.\nEat minute dark rather democratic station beyond. Never station teach use according.",
+        "bio": "Design likely dark bad respond company remain. Early card purpose smile guess. Nice true total step. Often idea here area throughout wonder central."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
