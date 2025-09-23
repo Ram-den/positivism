@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Hernandez",
+    "age": 52,
+    "address": {
+        "street": "Joe Village",
+        "city": "North Kariview",
+        "state": "Ohio",
+        "zip": "25648"
+    },
+    "contact": {
+        "phone": "967.756.1320x242",
+        "servicePhone": "800329856"
+    },
+    "birthday": "1973-28-02",
+    "ip": "4.2.38.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision if at attention agreement. Painting current way after establish lay.\nNation owner general soldier sense color nice. Body yeah wait trade according raise.",
+        "bio": "Attack again three drug appear. Republican computer attorney language at interview explain heavy."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
