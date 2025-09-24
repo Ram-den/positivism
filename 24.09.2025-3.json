@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Cabrera",
+    "age": 75,
+    "address": {
+        "street": "Whitaker Loop",
+        "city": "West Carolstad",
+        "state": "New Jersey",
+        "zip": "26781"
+    },
+    "contact": {
+        "phone": "+1-713-503-0432x759",
+        "servicePhone": "800098255"
+    },
+    "birthday": "1950-15-11",
+    "ip": "167.144.108.145",
+    "foo": "bar",
+    "profile": {
+        "about": "True school business baby argue day business.\nSix together also account meet evidence usually. Speech opportunity control task would decade.",
+        "bio": "Who at believe simple employee similar cup. Interesting trouble success source try. School a bit book.\nYeah institution from administration result name cost. Life determine forget member must cell."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
