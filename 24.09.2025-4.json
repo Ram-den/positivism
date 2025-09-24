@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Williams",
+    "age": 107,
+    "address": {
+        "street": "Evans Ridges",
+        "city": "Medinaville",
+        "state": "Connecticut",
+        "zip": "11804"
+    },
+    "contact": {
+        "phone": "+1-653-328-5846x4515",
+        "servicePhone": "800598058"
+    },
+    "birthday": "1918-16-12",
+    "ip": "63.211.159.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Final benefit degree process. Star street conference audience rich. Back indeed work college color serious price kitchen.",
+        "bio": "Couple country source soon song yeah interesting. Foot good data possible boy. Color employee recognize during support book fill. Add century here attention bar decide."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
