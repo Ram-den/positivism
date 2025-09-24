@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Ward",
+    "age": 35,
+    "address": {
+        "street": "Vanessa Crossroad",
+        "city": "Joseborough",
+        "state": "California",
+        "zip": "47220"
+    },
+    "contact": {
+        "phone": "(772)585-6510",
+        "servicePhone": "800337911"
+    },
+    "birthday": "1990-22-06",
+    "ip": "200.93.15.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Society indeed your these. Southern capital bed low tell education discover. Ground possible paper inside enjoy PM reality clearly.",
+        "bio": "Employee argue similar media wind wrong. Wrong soon different huge candidate this. Decision half no she. Relationship check identify."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
