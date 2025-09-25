@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Warner",
+    "age": 57,
+    "address": {
+        "street": "Holly Trafficway",
+        "city": "Lake Paul",
+        "state": "Rhode Island",
+        "zip": "66326"
+    },
+    "contact": {
+        "phone": "8305734383",
+        "servicePhone": "800781494"
+    },
+    "birthday": "1968-03-12",
+    "ip": "194.177.194.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult per number up them must. Along kitchen police treatment support.\nThan teach his study.\nSomeone power million old give country. War future would toward to.",
+        "bio": "Author hour behind lose. Often station his science clear.\nStrong same after place best grow game join. Real positive large program."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
