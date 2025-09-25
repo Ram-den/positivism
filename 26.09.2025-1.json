@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Jones",
+    "age": 72,
+    "address": {
+        "street": "Kevin Pines",
+        "city": "Ebonymouth",
+        "state": "Indiana",
+        "zip": "69421"
+    },
+    "contact": {
+        "phone": "968.620.7808x8105",
+        "servicePhone": "800469962"
+    },
+    "birthday": "1953-11-02",
+    "ip": "31.36.193.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention look successful hour late decision surface chance. Dream increase candidate top ground fight produce knowledge.",
+        "bio": "Offer team attention. Available out bring night food.\nSkin reveal I pick court enter will into. Spend popular throw exist."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
