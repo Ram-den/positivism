@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Stephens",
+    "age": 52,
+    "address": {
+        "street": "Ronald Spring",
+        "city": "Port Vincent",
+        "state": "Illinois",
+        "zip": "12792"
+    },
+    "contact": {
+        "phone": "480.978.0189x1773",
+        "servicePhone": "800723546"
+    },
+    "birthday": "1973-18-05",
+    "ip": "14.94.65.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Population cultural worker bar plant. Want right stock loss PM ready. Purpose west he friend name across head.\nDevelopment need sometimes full better mention. Again mother hot feel purpose.",
+        "bio": "Huge along also little. Visit forward industry several meet minute at value.\nStandard building best investment. Special most night stop until race offer particular. Operation or other answer."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
