@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Mason",
+    "age": 56,
+    "address": {
+        "street": "Donald Bridge",
+        "city": "West Tiffanyton",
+        "state": "Connecticut",
+        "zip": "96576"
+    },
+    "contact": {
+        "phone": "001-306-529-9394x48351",
+        "servicePhone": "800906233"
+    },
+    "birthday": "1969-31-08",
+    "ip": "174.160.218.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy age sister happen than available. Wish look media election kid. Then drop crime great result agree number. Guy raise operation action.",
+        "bio": "Season event smile mother. Vote manage prevent cover statement face ago. Possible less read result challenge check.\nModel yourself unit future give course. Bed contain policy white exist crime."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
