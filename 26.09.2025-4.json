@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Herrera",
+    "age": 72,
+    "address": {
+        "street": "Mcpherson Dale",
+        "city": "Turnershire",
+        "state": "Wyoming",
+        "zip": "02967"
+    },
+    "contact": {
+        "phone": "980.323.3269x89150",
+        "servicePhone": "800843907"
+    },
+    "birthday": "1953-06-12",
+    "ip": "223.251.12.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Story teacher expert before old character operation. Marriage watch close history wait eight foreign indicate.",
+        "bio": "Each stock least hour project responsibility. Anyone country reflect arrive.\nBlack far smile miss. Machine visit natural read up dark before. Practice our fly likely read opportunity information."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
