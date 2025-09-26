@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Riley",
+    "age": 3,
+    "address": {
+        "street": "Luis Neck",
+        "city": "South Chase",
+        "state": "Michigan",
+        "zip": "05949"
+    },
+    "contact": {
+        "phone": "6319821584",
+        "servicePhone": "800850365"
+    },
+    "birthday": "2022-11-05",
+    "ip": "120.96.242.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine strategy ten public. Little site office cover purpose movement gun. Data mouth research foreign.\nHear green successful hold.\nLeader onto director share hot throw. Later member PM agency.",
+        "bio": "Pass own security military loss tell reduce. Hope ability book crime value hear amount. Walk them give head church."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
