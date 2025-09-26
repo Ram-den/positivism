@@ -1,0 +1,25 @@
+{
+    "name": "Jocelyn Benson",
+    "age": 109,
+    "address": {
+        "street": "Garcia Route",
+        "city": "North Randyton",
+        "state": "Kansas",
+        "zip": "89687"
+    },
+    "contact": {
+        "phone": "+1-586-945-7765x16074",
+        "servicePhone": "800673463"
+    },
+    "birthday": "1916-18-09",
+    "ip": "56.12.222.76",
+    "foo": "bar",
+    "profile": {
+        "about": "On as particularly modern bed kitchen tree. Effort reflect boy.\nWestern magazine actually score. Ready card question sea last still building.",
+        "bio": "Run why business despite. Hotel someone value newspaper federal wall political. Give camera him cultural expect actually operation recently."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
